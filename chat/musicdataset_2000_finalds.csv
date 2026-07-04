@@ -1,0 +1,2001 @@
+track_name,artist,album,Emotion,danceability,energy,valence,tempo,loudness,speechiness,acousticness,instrumentalness
+Break Stuff,Limp Bizkit,Significant Other,anger,0.64,0.7,0.44,96,-5.1,0.1,0.18,0.02
+Let It Go,Idina Menzel,Frozen,neutral,0.78,0.54,0.64,132,-4.4,0.08,0.41,0.04
+Believer,Imagine Dragons,Evolve,anger,0.57,0.87,0.74,104,-4.6,0.05,0.73,0.03
+Someone Like You,Adele,21,sadness,0.65,0.72,0.71,85,-6.2,0.02,0.76,0.02
+Faded,Alan Walker,Faded,neutral,0.54,0.56,0.41,124,0,0.07,0.61,0.03
+Counting Stars,OneRepublic,Native,neutral,0.66,0.8,0.57,141,-5.8,0.03,0.71,0.02
+Happy,Pharrell Williams,G I R L,happy,0.85,0.94,0.49,155,-5.6,0.04,0.6,0.05
+Shape of You,Ed Sheeran,Divide,happy,0.56,0.78,0.65,107,-6.4,0.05,0.78,0
+Boulevard of Broken Dreams,Green Day,American Idiot,fear,0.63,0.85,0.67,87,-6.6,0.12,0.39,0.01
+Perfect,Ed Sheeran,Divide,love,0.52,0.41,0.69,115,-6.1,0.02,0.39,0.04
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Pillowtalk,Zayn,Mind of Mine,Seductive,0.8,0.84,0.89,118,-3.9,0.1,0.29,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Lovely,"Billie Eilish, Khalid",Single,Melancholic,0.68,0.72,0.76,102,-5.4,0.05,0.4,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Melodic,0.76,0.8,0.84,112,-4.5,0.09,0.31,0
+Perfect,Ed Sheeran,Divide,Romantic,0.75,0.78,0.83,110,-4.6,0.07,0.35,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Marana Mass,Anirudh Ravichander,Petta,Hype,0.85,0.88,0.92,138,-2.9,0.13,0.22,0
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Rowdy Baby,"Dhanush, Dhee",Maari 2,Energetic,0.88,0.9,0.94,140,-2.7,0.14,0.2,0
+Bekhayali,Arijit Singh,Kabir Singh,Sad,0.7,0.74,0.78,106,-5,0.06,0.38,0.02
+Thalli Pogathey,A.R. Rahman,Achcham Yenbadhu Madamaiyada,Emotional,0.74,0.78,0.82,110,-4.7,0.08,0.33,0.01
+Naatu Naatu,"Rahul Sipligunj, Kaala Bhairava",RRR,Festive,0.9,0.93,0.97,145,-2.5,0.15,0.18,0
+Agar Tum Saath Ho,"Alka Yagnik, Arijit Singh",Tamasha,Heartfelt,0.72,0.76,0.8,104,-5.2,0.07,0.36,0.02

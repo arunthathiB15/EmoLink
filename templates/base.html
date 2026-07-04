@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}EmoLink{% endblock %}</title>
+
+    <!-- Load static files -->
+    {% load static %}
+
+    <!-- Base CSS for EmoLink -->
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    {% block extra_css %}
+    
+    <!-- Tailwind CSS for Modern Styling -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+    <!-- EmoLink Custom Styles -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(to right, #f8f9fa, #e3f2fd);
+        }
+
+        .navbar {
+            background: linear-gradient(90deg, #007bff, #6610f2);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            margin: 0 10px;
+            color: #3581b7;
+            transition: color 0.3s ease-in-out;
+        }
+
+        .footer-links a:hover {
+            color: #820fb8;
+        }
+    </style>
+    {% endblock %}
+    
+    <!-- Favicon -->
+    <link rel="icon" href="{% static 'images/LOGO_1.jpeg' %}">
+</head>
+
+<body>
+    <div class="flex flex-col min-h-screen">
+        <!-- Navbar -->
+        <header>
+            <nav class="navbar p-4 text-white">
+                <div class="container mx-auto flex justify-between items-center">
+                    <a href="/" class="flex items-center">
+                        <img src="{% static 'images/LOGO_1.jpeg' %}" alt="EmoLink Logo" class="h-10">
+                        <span class="ml-3 text-2xl font-bold">EmoLink</span>
+                    </a>
+                    <div class="hidden md:flex space-x-4">
+                        <a href="/home_reload/" class="hover:underline">Home</a>
+                        <a href="/chatbot/" class="hover:underline">Chatbot</a>
+                        <a href="/profile/" class="hover:underline">Profile</a>
+                        <a href="/contact/" class="hover:underline">Contact</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-fill">
+
+            {% block content %}
+            {% endblock %}
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white py-6">
+            <div class="container mx-auto text-center">
+                <div class="footer-content">
+                    <div>
+                        <h5 class="text-lg font-bold">EmoLink</h5>
+                        <p class="mt-2">&copy; 2024 EmoLink. All rights reserved.</p>
+                    </div>
+                    <div class="footer-links mt-2">
+                        <a href="/about/">About Us</a>
+                        <a href="/privacy/">Privacy Policy</a>
+                        <a href="/terms/">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Tailwind JS -->
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.10.3/dist/cdn.min.js" defer></script>
+    {% block extra_js %}
+    {% endblock %}
+</body>
+</html>

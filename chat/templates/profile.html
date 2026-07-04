@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+
+{% block title %}Profile - EmoLink{% endblock %}
+
+{% block content %}
+<!-- Profile Section -->
+<section id="profile" class="py-16 bg-gray-900 text-white">
+    <div class="container mx-auto">
+        <h1 class="text-5xl font-bold text-center mb-8">Your Profile</h1>
+        <p class="text-center text-gray-400 mb-10">
+            Manage your details and explore personalized suggestions.
+        </p>
+
+        <!-- Profile Card -->
+        <div class="bg-gray-800 rounded-lg shadow-lg p-8 max-w-4xl mx-auto">
+          <!-- Profile Info -->
+<div class="flex items-center mb-8">
+    <div class="w-24 h-24 bg-yellow-500 rounded-full flex items-center justify-center text-gray-900 text-3xl font-bold">
+        {{ user.first_name|slice:":1" }}{{ user.last_name|slice:":1" }}
+    </div>
+    <div class="ml-6">
+        <h2 class="text-3xl font-bold">{{ user}} {{ user.last_name }}</h2>
+        <p class="text-gray-400">{{ user.email }}</p>
+    </div>
+</div>
+
+<!-- Additional User Details -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+    <div>
+        <h3 class="text-xl font-semibold">Phone Number</h3>
+        <p class="text-gray-400">{{ profile.phone }}</p>
+    </div>
+    <div>
+        <h3 class="text-xl font-semibold">Date of Birth</h3>
+        <p class="text-gray-400">{{ profile.dob }}</p>
+    </div>
+    <div>
+        <h3 class="text-xl font-semibold">Address</h3>
+        <p class="text-gray-400">{{ profile.location }}</p>
+    </div>
+</div>
+
+<!-- User Preferences -->
+<div>
+    <h3 class="text-2xl font-bold mb-4">Your Preferences</h3>
+    <ul class="list-disc list-inside text-gray-400 ml-4">
+        <li><b>Favorite Movie generes: {{ preferences.fav_movie_genres }}</b></li>
+        <li><b>Preferred Song: {{ preferences.fav_music_albums }}</b></li>
+        <li><b>Dietary Preference: {{ preferences.food_preferences }}</b></li>
+        <li><b>Hobbies: {{ preferences.hobbies }}</b></li>
+    </ul>
+</div>
+
+
+<!--     print(profile.phone)
+    print(profile.location)
+    print(profile.dob) -->
+
+            <!-- Edit Profile Button -->
+            <div class="text-center mt-10">
+                <a href="/edit-profile" class="bg-yellow-500 text-gray-900 font-bold py-3 px-6 rounded-lg hover:bg-yellow-600 transition">
+                    Edit Profile
+                </a>
+            </div>
+        </div>
+
+        <!-- Recommendations Section -->
+        <div class="mt-16">
+            <h2 class="text-4xl font-bold text-center mb-6">Your Recommendations</h2>
+            <p class="text-center text-gray-400 mb-8">
+                Tailored suggestions just for you!
+            </p>
+
+            <!-- Recommendations Carousel -->
+            <div class="relative overflow-hidden">
+                <div class="flex transition-transform duration-300" id="recommendation-slider">
+                    {% for recommendation in recommendations %}
+                    <div class="w-full md:w-1/3 p-4 bg-gray-800 rounded-lg shadow-lg mx-2 text-center">
+                        <h3 class="text-xl font-semibold mb-2">{{ recommendation.title }}</h3>
+                        <p class="text-gray-400">{{ recommendation.description }}</p>
+                    </div>
+                    {% empty %}
+                    <p class="text-center text-gray-400 col-span-3">No recommendations available at the moment.</p>
+                    {% endfor %}
+                </div>
+
+                <!-- Carousel Navigation -->
+                <button
+                    class="absolute top-1/2 left-2 transform -translate-y-1/2 bg-gray-700 text-white p-2 rounded-full"
+                    onclick="slideCarousel(-1)">
+                    &#10094;
+                </button>
+                <button
+                    class="absolute top-1/2 right-2 transform -translate-y-1/2 bg-gray-700 text-white p-2 rounded-full"
+                    onclick="slideCarousel(1)">
+                    &#10095;
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Carousel Logic
+    let currentSlide = 0;
+    const slider = document.getElementById('recommendation-slider');
+    const slides = slider.children.length;
+
+    function slideCarousel(direction) {
+        currentSlide = (currentSlide + direction + slides) % slides;
+        slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+    }
+</script>
+{% endblock %}

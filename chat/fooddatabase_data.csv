@@ -1,0 +1,2301 @@
+Food Name,Cuisine,Main Ingredients,Calories,Best Eaten During,Taste Profile,Recommended Emotion
+Burger,American,"Bread, Cheese, Vegetables",865,Dinner,"Spicy, Umami","Comforting, Relaxed"
+Dumplings,Chinese,"Flour, Sugar, Butter",475,Dinner,"Aromatic, Sweet","Content, Excited"
+Sushi,Japanese,"Eggs, Milk, Sugar",572,Dinner,"Creamy, Tangy","Content, Relaxed"
+Pizza,Italian,"Rice, Meat, Spices",507,Lunch,"Sweet, Savory","Satisfied, Comforting"
+Chocolate Cake,French,"Seafood, Herbs, Sauce",835,Snack,"Sweet, Aromatic","Happy, Nostalgic"
+Fried Rice,Fried Rice,"Rice, Meat, Spices",452,Breakfast,"Tangy, Creamy","Relaxed, Nostalgic"
+Chicken Biryani,Chicken Biryani,"Vegetables, Dressing",174,Lunch,"Savory, Creamy","Energized, Satisfied"
+Chocolate Cake,French,"Noodles, Broth, Meat",800,Breakfast,"Aromatic, Tangy","Relaxed, Content"
+Steak,Steak,"Seafood, Herbs, Sauce",441,Breakfast,"Fluffy, Savory","Comforting, Relaxed"
+Tom Yum Soup,Tom Yum Soup,"Rice, Meat, Spices",371,Snack,"Savory, Creamy","Excited, Adventurous"
+Chicken Biryani,Chicken Biryani,"Seafood, Herbs, Sauce",316,Dinner,"Creamy, Tangy","Adventurous, Relaxed"
+Ramen,Ramen,"Pasta, Cheese, Meat",259,Dinner,"Umami, Crunchy","Happy, Content"
+Hot Dog,Hot Dog,"Rice, Meat, Spices",689,Lunch,"Sweet, Umami","Happy, Relaxed"
+Chocolate Cake,French,"Flour, Sugar, Butter",485,Lunch,"Savory, Creamy","Relaxed, Satisfied"
+Ice Cream,Ice Cream,"Noodles, Broth, Meat",160,Breakfast,"Tangy, Spicy","Relaxed, Excited"
+French Fries,French Fries,"Seafood, Herbs, Sauce",593,Snack,"Fluffy, Creamy","Satisfied, Nostalgic"
+Pizza,Italian,"Pasta, Cheese, Meat",463,Breakfast,"Sweet, Creamy","Energized, Content"
+French Fries,French Fries,"Seafood, Herbs, Sauce",256,Lunch,"Umami, Sweet","Satisfied, Adventurous"
+Hot Dog,Hot Dog,"Bread, Cheese, Vegetables",793,Lunch,"Umami, Tangy","Energized, Satisfied"
+Steak,Steak,"Noodles, Broth, Meat",275,Lunch,"Umami, Aromatic","Comforting, Cozy"
+Hot Dog,Hot Dog,"Seafood, Herbs, Sauce",621,Breakfast,"Aromatic, Tangy","Nostalgic, Content"
+Dumplings,Chinese,"Flour, Sugar, Butter",647,Breakfast,"Aromatic, Sweet","Happy, Comforting"
+Sushi,Japanese,"Rice, Meat, Spices",230,Dinner,"Sweet, Spicy","Relaxed, Happy"
+Sushi,Japanese,"Rice, Meat, Spices",425,Snack,"Aromatic, Crunchy","Relaxed, Comforting"
+Chicken Biryani,Chicken Biryani,"Seafood, Herbs, Sauce",943,Breakfast,"Spicy, Fluffy","Satisfied, Cozy"
+Lasagna,Lasagna,"Bread, Cheese, Vegetables",345,Lunch,"Tangy, Aromatic","Happy, Energized"
+Spaghetti Carbonara,Spaghetti Carbonara,"Pasta, Cheese, Meat",558,Breakfast,"Umami, Savory","Content, Adventurous"
+Spaghetti Carbonara,Spaghetti Carbonara,"Flour, Sugar, Butter",998,Dinner,"Crunchy, Spicy","Content, Energized"
+Burger,American,"Vegetables, Dressing",310,Dinner,"Savory, Aromatic","Adventurous, Excited"
+Spaghetti Carbonara,Spaghetti Carbonara,"Vegetables, Dressing",926,Lunch,"Sweet, Umami","Energized, Excited"
+Avocado Toast,Avocado Toast,"Noodles, Broth, Meat",399,Lunch,"Aromatic, Sweet","Excited, Comforting"
+Dumplings,Chinese,"Rice, Meat, Spices",445,Snack,"Creamy, Savory","Nostalgic, Cozy"
+Chicken Biryani,Chicken Biryani,"Rice, Meat, Spices",390,Lunch,"Umami, Sour","Happy, Nostalgic"
+Chocolate Cake,French,"Vegetables, Dressing",360,Dinner,"Spicy, Aromatic","Excited, Content"
+Burger,American,"Eggs, Milk, Sugar",867,Snack,"Sweet, Spicy","Nostalgic, Adventurous"
+Hot Dog,Hot Dog,"Seafood, Herbs, Sauce",339,Dinner,"Spicy, Fluffy","Nostalgic, Content"
+Steak,Steak,"Noodles, Broth, Meat",532,Breakfast,"Savory, Creamy","Happy, Cozy"
+Salad,Salad,"Bread, Cheese, Vegetables",585,Lunch,"Sour, Fluffy","Nostalgic, Energized"
+Fried Rice,Fried Rice,"Bread, Cheese, Vegetables",771,Snack,"Sweet, Sour","Nostalgic, Satisfied"
+Pancakes,Pancakes,"Eggs, Milk, Sugar",557,Breakfast,"Sweet, Savory","Comforting, Cozy"
+Pancakes,Pancakes,"Noodles, Broth, Meat",328,Snack,"Crunchy, Umami","Relaxed, Adventurous"
+Avocado Toast,Avocado Toast,"Vegetables, Dressing",160,Snack,"Savory, Tangy","Excited, Satisfied"
+Pizza,Italian,"Pasta, Cheese, Meat",270,Dinner,"Aromatic, Umami","Cozy, Satisfied"
+Chicken Biryani,Chicken Biryani,"Seafood, Herbs, Sauce",873,Lunch,"Sour, Fluffy","Energized, Happy"
+Salad,Salad,"Rice, Meat, Spices",348,Snack,"Sweet, Spicy","Nostalgic, Content"
+Chicken Biryani,Chicken Biryani,"Pasta, Cheese, Meat",996,Lunch,"Fluffy, Sweet","Satisfied, Adventurous"
+Hot Dog,Hot Dog,"Rice, Meat, Spices",896,Breakfast,"Tangy, Fluffy","Satisfied, Happy"
+Ice Cream,Ice Cream,"Flour, Sugar, Butter",341,Lunch,"Crunchy, Sweet","Excited, Energized"
+Fried Rice,Fried Rice,"Pasta, Cheese, Meat",205,Breakfast,"Sour, Fluffy","Nostalgic, Cozy"
+Sushi,Japanese,"Noodles, Broth, Meat",367,Breakfast,"Spicy, Fluffy","Excited, Relaxed"
+Chocolate Cake,French,"Bread, Cheese, Vegetables",440,Breakfast,"Crunchy, Aromatic","Excited, Energized"
+Burger,American,"Noodles, Broth, Meat",814,Dinner,"Tangy, Fluffy","Excited, Happy"
+French Fries,French Fries,"Seafood, Herbs, Sauce",491,Breakfast,"Tangy, Sour","Adventurous, Happy"
+Tom Yum Soup,Tom Yum Soup,"Bread, Cheese, Vegetables",899,Breakfast,"Spicy, Crunchy","Content, Happy"
+Fried Rice,Fried Rice,"Pasta, Cheese, Meat",494,Breakfast,"Savory, Sweet","Adventurous, Comforting"
+Pancakes,Pancakes,"Eggs, Milk, Sugar",220,Snack,"Savory, Tangy","Excited, Comforting"
+Chicken Biryani,Chicken Biryani,"Noodles, Broth, Meat",405,Dinner,"Savory, Crunchy","Cozy, Energized"
+Hot Dog,Hot Dog,"Pasta, Cheese, Meat",491,Lunch,"Sour, Creamy","Happy, Nostalgic"
+Burger,American,"Bread, Cheese, Vegetables",188,Breakfast,"Sour, Savory","Relaxed, Nostalgic"
+Cheesecake,Cheesecake,"Vegetables, Dressing",438,Breakfast,"Fluffy, Umami","Energized, Satisfied"
+Ice Cream,Ice Cream,"Bread, Cheese, Vegetables",230,Lunch,"Savory, Creamy","Relaxed, Content"
+Avocado Toast,Avocado Toast,"Flour, Sugar, Butter",421,Lunch,"Sweet, Tangy","Happy, Excited"
+Spaghetti Carbonara,Spaghetti Carbonara,"Flour, Sugar, Butter",690,Lunch,"Sweet, Savory","Happy, Adventurous"
+French Fries,French Fries,"Eggs, Milk, Sugar",159,Breakfast,"Savory, Aromatic","Energized, Excited"
+Lasagna,Lasagna,"Rice, Meat, Spices",463,Snack,"Sweet, Sour","Nostalgic, Excited"
+French Fries,French Fries,"Eggs, Milk, Sugar",988,Lunch,"Fluffy, Creamy","Happy, Cozy"
+Sushi,Japanese,"Pasta, Cheese, Meat",771,Dinner,"Spicy, Creamy","Happy, Nostalgic"
+Salad,Salad,"Pasta, Cheese, Meat",329,Snack,"Sweet, Umami","Relaxed, Cozy"
+Ramen,Ramen,"Bread, Cheese, Vegetables",204,Lunch,"Savory, Sweet","Energized, Nostalgic"
+Cheesecake,Cheesecake,"Bread, Cheese, Vegetables",648,Dinner,"Crunchy, Aromatic","Energized, Content"
+French Fries,French Fries,"Bread, Cheese, Vegetables",564,Snack,"Creamy, Umami","Comforting, Happy"
+Chicken Biryani,Chicken Biryani,"Bread, Cheese, Vegetables",839,Snack,"Fluffy, Creamy","Content, Satisfied"
+Steak,Steak,"Bread, Cheese, Vegetables",924,Snack,"Creamy, Spicy","Cozy, Relaxed"
+Lasagna,Lasagna,"Noodles, Broth, Meat",447,Snack,"Sour, Fluffy","Energized, Cozy"
+French Fries,French Fries,"Seafood, Herbs, Sauce",273,Snack,"Fluffy, Spicy","Excited, Content"
+Cheesecake,Cheesecake,"Seafood, Herbs, Sauce",478,Lunch,"Crunchy, Tangy","Cozy, Satisfied"
+Pizza,Italian,"Pasta, Cheese, Meat",807,Snack,"Umami, Fluffy","Adventurous, Happy"
+Dumplings,Chinese,"Noodles, Broth, Meat",700,Lunch,"Fluffy, Sweet","Adventurous, Nostalgic"
+Pizza,Italian,"Seafood, Herbs, Sauce",858,Lunch,"Creamy, Fluffy","Adventurous, Happy"
+Hot Dog,Hot Dog,"Eggs, Milk, Sugar",424,Dinner,"Aromatic, Tangy","Energized, Comforting"
+Steak,Steak,"Eggs, Milk, Sugar",695,Lunch,"Creamy, Tangy","Satisfied, Nostalgic"
+Pizza,Italian,"Seafood, Herbs, Sauce",677,Lunch,"Sweet, Savory","Nostalgic, Adventurous"
+Salad,Salad,"Pasta, Cheese, Meat",877,Lunch,"Fluffy, Sweet","Satisfied, Happy"
+Chocolate Cake,French,"Eggs, Milk, Sugar",979,Snack,"Crunchy, Tangy","Happy, Satisfied"
+Dumplings,Chinese,"Bread, Cheese, Vegetables",298,Dinner,"Aromatic, Creamy","Cozy, Nostalgic"
+Ice Cream,Ice Cream,"Bread, Cheese, Vegetables",867,Breakfast,"Savory, Tangy","Satisfied, Happy"
+Chocolate Cake,French,"Pasta, Cheese, Meat",485,Breakfast,"Crunchy, Savory","Satisfied, Excited"
+Fried Rice,Fried Rice,"Flour, Sugar, Butter",481,Lunch,"Tangy, Fluffy","Satisfied, Energized"
+Pancakes,Pancakes,"Noodles, Broth, Meat",367,Snack,"Sweet, Fluffy","Satisfied, Happy"
+Hot Dog,Hot Dog,"Vegetables, Dressing",421,Lunch,"Sour, Creamy","Relaxed, Cozy"
+Steak,Steak,"Noodles, Broth, Meat",581,Lunch,"Sweet, Spicy","Excited, Adventurous"
+Avocado Toast,Avocado Toast,"Rice, Meat, Spices",312,Breakfast,"Umami, Creamy","Adventurous, Content"
+Hot Dog,Hot Dog,"Vegetables, Dressing",358,Snack,"Spicy, Sour","Cozy, Energized"
+Chocolate Cake,French,"Vegetables, Dressing",464,Snack,"Tangy, Creamy","Relaxed, Satisfied"
+Cheesecake,Cheesecake,"Bread, Cheese, Vegetables",216,Snack,"Creamy, Crunchy","Cozy, Adventurous"
+Spaghetti Carbonara,Spaghetti Carbonara,"Eggs, Milk, Sugar",630,Snack,"Crunchy, Fluffy","Satisfied, Excited"
+Salad,Salad,"Pasta, Cheese, Meat",626,Snack,"Savory, Crunchy","Satisfied, Nostalgic"
+Burger,American,"Noodles, Broth, Meat",461,Breakfast,"Creamy, Sweet","Satisfied, Happy"
+Spaghetti Carbonara,Spaghetti Carbonara,"Pasta, Cheese, Meat",361,Breakfast,"Crunchy, Aromatic","Nostalgic, Relaxed"
+Steak,Steak,"Seafood, Herbs, Sauce",165,Breakfast,"Crunchy, Sour","Relaxed, Happy"
+Burger,American,"Vegetables, Dressing",438,Breakfast,"Crunchy, Sweet","Comforting, Happy"
+Steak,Steak,"Rice, Meat, Spices",218,Dinner,"Crunchy, Umami","Cozy, Relaxed"
+Tacos,Tacos,"Noodles, Broth, Meat",305,Lunch,"Umami, Sweet","Nostalgic, Energized"
+Chicken Biryani,Chicken Biryani,"Eggs, Milk, Sugar",782,Lunch,"Spicy, Savory","Happy, Comforting"
+Ramen,Ramen,"Vegetables, Dressing",966,Lunch,"Umami, Aromatic","Excited, Satisfied"
+Salad,Salad,"Bread, Cheese, Vegetables",975,Lunch,"Aromatic, Umami","Energized, Happy"
+Dumplings,Chinese,"Pasta, Cheese, Meat",502,Snack,"Umami, Aromatic","Content, Cozy"
+Salad,Salad,"Vegetables, Dressing",367,Dinner,"Fluffy, Tangy","Content, Excited"
+Sushi,Japanese,"Bread, Cheese, Vegetables",844,Snack,"Umami, Creamy","Excited, Energized"
+Chocolate Cake,French,"Bread, Cheese, Vegetables",732,Snack,"Umami, Fluffy","Happy, Content"
+Chicken Biryani,Chicken Biryani,"Rice, Meat, Spices",694,Breakfast,"Sweet, Spicy","Excited, Cozy"
+Dumplings,Chinese,"Vegetables, Dressing",684,Lunch,"Sour, Crunchy","Happy, Energized"
+French Fries,French Fries,"Vegetables, Dressing",641,Lunch,"Savory, Spicy","Satisfied, Happy"
+Avocado Toast,Avocado Toast,"Seafood, Herbs, Sauce",811,Lunch,"Spicy, Tangy","Content, Energized"
+Sushi,Japanese,"Bread, Cheese, Vegetables",493,Lunch,"Savory, Aromatic","Relaxed, Adventurous"
+Steak,Steak,"Seafood, Herbs, Sauce",474,Dinner,"Tangy, Savory","Comforting, Cozy"
+Fried Rice,Fried Rice,"Vegetables, Dressing",409,Breakfast,"Sour, Creamy","Nostalgic, Excited"
+Burger,American,"Noodles, Broth, Meat",703,Dinner,"Spicy, Sour","Nostalgic, Happy"
+Cheesecake,Cheesecake,"Flour, Sugar, Butter",696,Breakfast,"Aromatic, Spicy","Happy, Nostalgic"
+Burger,American,"Eggs, Milk, Sugar",969,Lunch,"Savory, Creamy","Content, Excited"
+French Fries,French Fries,"Rice, Meat, Spices",663,Lunch,"Tangy, Savory","Adventurous, Content"
+Tom Yum Soup,Tom Yum Soup,"Eggs, Milk, Sugar",753,Lunch,"Fluffy, Spicy","Relaxed, Energized"
+Burger,American,"Eggs, Milk, Sugar",383,Breakfast,"Sweet, Sour","Comforting, Satisfied"
+Fried Rice,Fried Rice,"Seafood, Herbs, Sauce",979,Lunch,"Tangy, Savory","Nostalgic, Happy"
+Burger,American,"Seafood, Herbs, Sauce",687,Lunch,"Creamy, Aromatic","Relaxed, Nostalgic"
+Chocolate Cake,French,"Bread, Cheese, Vegetables",746,Breakfast,"Crunchy, Umami","Nostalgic, Adventurous"
+Ramen,Ramen,"Flour, Sugar, Butter",326,Snack,"Savory, Fluffy","Nostalgic, Cozy"
+Lasagna,Lasagna,"Vegetables, Dressing",615,Breakfast,"Sweet, Creamy","Adventurous, Content"
+Cheesecake,Cheesecake,"Flour, Sugar, Butter",866,Dinner,"Creamy, Tangy","Adventurous, Satisfied"
+Sushi,Japanese,"Flour, Sugar, Butter",987,Snack,"Creamy, Aromatic","Adventurous, Content"
+Pancakes,Pancakes,"Pasta, Cheese, Meat",511,Lunch,"Sweet, Sour","Content, Excited"
+Lasagna,Lasagna,"Rice, Meat, Spices",361,Snack,"Aromatic, Sweet","Content, Happy"
+Cheesecake,Cheesecake,"Pasta, Cheese, Meat",413,Dinner,"Sweet, Umami","Energized, Satisfied"
+Chocolate Cake,French,"Pasta, Cheese, Meat",158,Dinner,"Tangy, Crunchy","Satisfied, Excited"
+Hot Dog,Hot Dog,"Rice, Meat, Spices",329,Dinner,"Tangy, Creamy","Content, Satisfied"
+Avocado Toast,Avocado Toast,"Seafood, Herbs, Sauce",887,Dinner,"Aromatic, Tangy","Nostalgic, Satisfied"
+Salad,Salad,"Vegetables, Dressing",565,Dinner,"Fluffy, Aromatic","Cozy, Comforting"
+Chicken Biryani,Chicken Biryani,"Eggs, Milk, Sugar",323,Lunch,"Fluffy, Umami","Nostalgic, Cozy"
+Tacos,Tacos,"Rice, Meat, Spices",711,Breakfast,"Creamy, Fluffy","Nostalgic, Energized"
+Avocado Toast,Avocado Toast,"Rice, Meat, Spices",773,Snack,"Creamy, Fluffy","Relaxed, Cozy"
+Chicken Biryani,Chicken Biryani,"Pasta, Cheese, Meat",261,Breakfast,"Aromatic, Fluffy","Excited, Cozy"
+Steak,Steak,"Pasta, Cheese, Meat",786,Lunch,"Aromatic, Spicy","Content, Happy"
+Pancakes,Pancakes,"Noodles, Broth, Meat",273,Lunch,"Umami, Aromatic","Comforting, Cozy"
+Salad,Salad,"Rice, Meat, Spices",270,Breakfast,"Crunchy, Spicy","Relaxed, Happy"
+Sushi,Japanese,"Noodles, Broth, Meat",660,Lunch,"Fluffy, Savory","Relaxed, Excited"
+Sushi,Japanese,"Seafood, Herbs, Sauce",933,Breakfast,"Spicy, Umami","Nostalgic, Happy"
+Burger,American,"Eggs, Milk, Sugar",988,Dinner,"Tangy, Umami","Energized, Excited"
+Avocado Toast,Avocado Toast,"Seafood, Herbs, Sauce",614,Dinner,"Sour, Tangy","Happy, Cozy"
+Burger,American,"Noodles, Broth, Meat",955,Dinner,"Creamy, Fluffy","Happy, Satisfied"
+Dumplings,Chinese,"Rice, Meat, Spices",994,Lunch,"Savory, Spicy","Relaxed, Cozy"
+Salad,Salad,"Pasta, Cheese, Meat",503,Dinner,"Spicy, Sour","Satisfied, Happy"
+Avocado Toast,Avocado Toast,"Rice, Meat, Spices",307,Snack,"Sweet, Umami","Content, Excited"
+Tacos,Tacos,"Rice, Meat, Spices",309,Lunch,"Creamy, Tangy","Comforting, Satisfied"
+Fried Rice,Fried Rice,"Seafood, Herbs, Sauce",520,Lunch,"Savory, Crunchy","Satisfied, Content"
+Lasagna,Lasagna,"Rice, Meat, Spices",529,Snack,"Sour, Fluffy","Satisfied, Cozy"
+Lasagna,Lasagna,"Eggs, Milk, Sugar",944,Breakfast,"Spicy, Umami","Happy, Satisfied"
+Spaghetti Carbonara,Spaghetti Carbonara,"Noodles, Broth, Meat",698,Breakfast,"Spicy, Fluffy","Energized, Content"
+Tom Yum Soup,Tom Yum Soup,"Flour, Sugar, Butter",749,Breakfast,"Sour, Aromatic","Adventurous, Happy"
+Spaghetti Carbonara,Spaghetti Carbonara,"Seafood, Herbs, Sauce",864,Lunch,"Fluffy, Tangy","Content, Relaxed"
+Steak,Steak,"Bread, Cheese, Vegetables",725,Snack,"Umami, Sweet","Cozy, Excited"
+Cheesecake,Cheesecake,"Vegetables, Dressing",329,Breakfast,"Sour, Tangy","Energized, Happy"
+Salad,Salad,"Eggs, Milk, Sugar",975,Dinner,"Savory, Creamy","Happy, Satisfied"
+Steak,Steak,"Rice, Meat, Spices",334,Breakfast,"Creamy, Sour","Energized, Excited"
+Spaghetti Carbonara,Spaghetti Carbonara,"Vegetables, Dressing",256,Lunch,"Umami, Savory","Comforting, Energized"
+Fried Rice,Fried Rice,"Flour, Sugar, Butter",399,Dinner,"Tangy, Sour","Excited, Adventurous"
+Sushi,Japanese,"Eggs, Milk, Sugar",558,Lunch,"Crunchy, Umami","Nostalgic, Happy"
+Avocado Toast,Avocado Toast,"Flour, Sugar, Butter",739,Snack,"Crunchy, Creamy","Cozy, Relaxed"
+Avocado Toast,Avocado Toast,"Eggs, Milk, Sugar",399,Breakfast,"Savory, Spicy","Content, Relaxed"
+Tacos,Tacos,"Eggs, Milk, Sugar",427,Lunch,"Savory, Creamy","Energized, Comforting"
+French Fries,French Fries,"Bread, Cheese, Vegetables",638,Lunch,"Crunchy, Sweet","Cozy, Satisfied"
+Hot Dog,Hot Dog,"Pasta, Cheese, Meat",990,Dinner,"Crunchy, Tangy","Cozy, Adventurous"
+French Fries,French Fries,"Eggs, Milk, Sugar",230,Breakfast,"Aromatic, Umami","Nostalgic, Satisfied"
+Cheesecake,Cheesecake,"Eggs, Milk, Sugar",195,Breakfast,"Creamy, Crunchy","Comforting, Happy"
+Dumplings,Chinese,"Seafood, Herbs, Sauce",780,Lunch,"Creamy, Tangy","Adventurous, Satisfied"
+Steak,Steak,"Seafood, Herbs, Sauce",284,Dinner,"Aromatic, Spicy","Energized, Nostalgic"
+French Fries,French Fries,"Pasta, Cheese, Meat",444,Lunch,"Creamy, Umami","Adventurous, Nostalgic"
+Pancakes,Pancakes,"Vegetables, Dressing",774,Snack,"Tangy, Fluffy","Energized, Comforting"
+French Fries,French Fries,"Pasta, Cheese, Meat",707,Lunch,"Sour, Umami","Energized, Comforting"
+Avocado Toast,Avocado Toast,"Seafood, Herbs, Sauce",972,Snack,"Savory, Sweet","Satisfied, Cozy"
+Pizza,Italian,"Rice, Meat, Spices",792,Snack,"Fluffy, Crunchy","Satisfied, Energized"
+Pizza,Italian,"Noodles, Broth, Meat",245,Lunch,"Tangy, Creamy","Excited, Energized"
+Chocolate Cake,French,"Pasta, Cheese, Meat",746,Lunch,"Umami, Spicy","Nostalgic, Excited"
+Hot Dog,Hot Dog,"Rice, Meat, Spices",289,Breakfast,"Umami, Crunchy","Energized, Nostalgic"
+Hot Dog,Hot Dog,"Noodles, Broth, Meat",789,Lunch,"Savory, Spicy","Nostalgic, Content"
+French Fries,French Fries,"Bread, Cheese, Vegetables",223,Breakfast,"Sour, Creamy","Comforting, Content"
+Pizza,Italian,"Rice, Meat, Spices",308,Lunch,"Tangy, Spicy","Comforting, Excited"
+Ramen,Ramen,"Eggs, Milk, Sugar",900,Dinner,"Savory, Umami","Satisfied, Nostalgic"
+Pizza,Italian,"Rice, Meat, Spices",925,Dinner,"Savory, Spicy","Relaxed, Excited"
+Cheesecake,Cheesecake,"Rice, Meat, Spices",538,Lunch,"Umami, Aromatic","Excited, Relaxed"
+Spaghetti Carbonara,Spaghetti Carbonara,"Rice, Meat, Spices",231,Snack,"Crunchy, Tangy","Excited, Relaxed"
+Fried Rice,Fried Rice,"Bread, Cheese, Vegetables",772,Lunch,"Tangy, Fluffy","Nostalgic, Energized"
+Steak,Steak,"Pasta, Cheese, Meat",309,Breakfast,"Creamy, Aromatic","Excited, Adventurous"
+Steak,Steak,"Vegetables, Dressing",390,Breakfast,"Spicy, Tangy","Comforting, Relaxed"
+Pancakes,Pancakes,"Rice, Meat, Spices",207,Dinner,"Creamy, Tangy","Satisfied, Nostalgic"
+Steak,Steak,"Seafood, Herbs, Sauce",160,Dinner,"Crunchy, Aromatic","Adventurous, Relaxed"
+Salad,Salad,"Seafood, Herbs, Sauce",685,Lunch,"Fluffy, Spicy","Excited, Adventurous"
+Cheesecake,Cheesecake,"Bread, Cheese, Vegetables",839,Lunch,"Sweet, Creamy","Comforting, Happy"
+Dumplings,Chinese,"Flour, Sugar, Butter",202,Breakfast,"Fluffy, Aromatic","Cozy, Satisfied"
+Burger,American,"Pasta, Cheese, Meat",627,Snack,"Umami, Sweet","Satisfied, Relaxed"
+Ramen,Ramen,"Seafood, Herbs, Sauce",294,Breakfast,"Spicy, Aromatic","Excited, Satisfied"
+Chicken Biryani,Chicken Biryani,"Rice, Meat, Spices",966,Lunch,"Sweet, Savory","Relaxed, Content"
+Tom Yum Soup,Tom Yum Soup,"Eggs, Milk, Sugar",192,Lunch,"Fluffy, Sour","Excited, Cozy"
+Chocolate Cake,French,"Rice, Meat, Spices",420,Lunch,"Savory, Crunchy","Excited, Nostalgic"
+Burger,American,"Pasta, Cheese, Meat",838,Breakfast,"Tangy, Umami","Cozy, Excited"
+Avocado Toast,Avocado Toast,"Noodles, Broth, Meat",734,Breakfast,"Umami, Tangy","Relaxed, Adventurous"
+Fried Rice,Fried Rice,"Pasta, Cheese, Meat",238,Dinner,"Aromatic, Creamy","Comforting, Relaxed"
+Lasagna,Lasagna,"Vegetables, Dressing",225,Snack,"Sour, Spicy","Content, Satisfied"
+Chocolate Cake,French,"Bread, Cheese, Vegetables",838,Dinner,"Spicy, Aromatic","Cozy, Nostalgic"
+Dumplings,Chinese,"Seafood, Herbs, Sauce",849,Dinner,"Sweet, Tangy","Excited, Content"
+Tacos,Tacos,"Eggs, Milk, Sugar",485,Snack,"Sour, Crunchy","Comforting, Excited"
+Tacos,Tacos,"Eggs, Milk, Sugar",239,Snack,"Fluffy, Tangy","Content, Satisfied"
+Burger,American,"Flour, Sugar, Butter",309,Lunch,"Aromatic, Spicy","Happy, Satisfied"
+Tacos,Tacos,"Noodles, Broth, Meat",726,Snack,"Sour, Creamy","Relaxed, Energized"
+Sushi,Japanese,"Seafood, Herbs, Sauce",855,Snack,"Fluffy, Sweet","Happy, Content"
+Burger,American,"Vegetables, Dressing",268,Dinner,"Creamy, Sweet","Nostalgic, Comforting"
+Steak,Steak,"Rice, Meat, Spices",565,Breakfast,"Savory, Sour","Excited, Energized"
+Ice Cream,Ice Cream,"Pasta, Cheese, Meat",475,Dinner,"Savory, Sweet","Comforting, Content"
+French Fries,French Fries,"Noodles, Broth, Meat",314,Breakfast,"Fluffy, Umami","Satisfied, Relaxed"
+Lasagna,Lasagna,"Eggs, Milk, Sugar",220,Dinner,"Creamy, Spicy","Energized, Relaxed"
+Lasagna,Lasagna,"Bread, Cheese, Vegetables",999,Dinner,"Umami, Crunchy","Nostalgic, Relaxed"
+Ramen,Ramen,"Noodles, Broth, Meat",664,Dinner,"Savory, Umami","Satisfied, Adventurous"
+French Fries,French Fries,"Flour, Sugar, Butter",571,Dinner,"Sweet, Creamy","Energized, Comforting"
+Burger,American,"Eggs, Milk, Sugar",315,Lunch,"Fluffy, Creamy","Energized, Relaxed"
+Steak,Steak,"Rice, Meat, Spices",370,Snack,"Savory, Aromatic","Cozy, Relaxed"
+Fried Rice,Fried Rice,"Vegetables, Dressing",620,Dinner,"Fluffy, Sour","Relaxed, Happy"
+Lasagna,Lasagna,"Noodles, Broth, Meat",391,Breakfast,"Creamy, Tangy","Excited, Satisfied"
+Cheesecake,Cheesecake,"Bread, Cheese, Vegetables",272,Dinner,"Creamy, Fluffy","Nostalgic, Energized"
+Fried Rice,Fried Rice,"Vegetables, Dressing",423,Dinner,"Fluffy, Tangy","Nostalgic, Happy"
+Sushi,Japanese,"Noodles, Broth, Meat",738,Breakfast,"Tangy, Aromatic","Nostalgic, Content"
+Lasagna,Lasagna,"Seafood, Herbs, Sauce",524,Dinner,"Creamy, Crunchy","Happy, Energized"
+Lasagna,Lasagna,"Vegetables, Dressing",548,Lunch,"Crunchy, Savory","Satisfied, Happy"
+Ice Cream,Ice Cream,"Eggs, Milk, Sugar",364,Breakfast,"Aromatic, Fluffy","Nostalgic, Energized"
+Ramen,Ramen,"Noodles, Broth, Meat",837,Snack,"Aromatic, Creamy","Happy, Relaxed"
+Avocado Toast,Avocado Toast,"Rice, Meat, Spices",466,Breakfast,"Creamy, Fluffy","Excited, Satisfied"
+Tom Yum Soup,Tom Yum Soup,"Eggs, Milk, Sugar",157,Breakfast,"Savory, Aromatic","Adventurous, Nostalgic"
+Avocado Toast,Avocado Toast,"Bread, Cheese, Vegetables",464,Dinner,"Tangy, Sour","Satisfied, Relaxed"
+Ice Cream,Ice Cream,"Seafood, Herbs, Sauce",698,Dinner,"Tangy, Umami","Excited, Adventurous"
+Sushi,Japanese,"Flour, Sugar, Butter",598,Snack,"Umami, Sour","Comforting, Nostalgic"
+Sushi,Japanese,"Bread, Cheese, Vegetables",352,Breakfast,"Sweet, Creamy","Satisfied, Happy"
+Tom Yum Soup,Tom Yum Soup,"Bread, Cheese, Vegetables",551,Dinner,"Creamy, Umami","Happy, Content"
+Cheesecake,Cheesecake,"Seafood, Herbs, Sauce",615,Breakfast,"Sour, Fluffy","Happy, Adventurous"
+Hot Dog,Hot Dog,"Rice, Meat, Spices",871,Breakfast,"Aromatic, Spicy","Satisfied, Adventurous"
+Tom Yum Soup,Tom Yum Soup,"Seafood, Herbs, Sauce",406,Dinner,"Sour, Tangy","Relaxed, Happy"
+Lasagna,Lasagna,"Seafood, Herbs, Sauce",981,Breakfast,"Sour, Savory","Satisfied, Comforting"
+Tacos,Tacos,"Rice, Meat, Spices",911,Snack,"Sour, Creamy","Satisfied, Content"
+Steak,Steak,"Eggs, Milk, Sugar",850,Snack,"Spicy, Sour","Energized, Relaxed"
+Hot Dog,Hot Dog,"Bread, Cheese, Vegetables",506,Snack,"Umami, Sweet","Nostalgic, Content"
+Avocado Toast,Avocado Toast,"Flour, Sugar, Butter",635,Lunch,"Umami, Crunchy","Excited, Comforting"
+Chocolate Cake,French,"Flour, Sugar, Butter",819,Lunch,"Savory, Spicy","Adventurous, Relaxed"
+Dumplings,Chinese,"Rice, Meat, Spices",194,Snack,"Umami, Fluffy","Energized, Content"
+Dumplings,Chinese,"Bread, Cheese, Vegetables",970,Lunch,"Tangy, Spicy","Energized, Relaxed"
+Avocado Toast,Avocado Toast,"Eggs, Milk, Sugar",944,Breakfast,"Fluffy, Crunchy","Excited, Cozy"
+Tacos,Tacos,"Flour, Sugar, Butter",741,Lunch,"Savory, Spicy","Cozy, Content"
+Chocolate Cake,French,"Flour, Sugar, Butter",415,Breakfast,"Sweet, Creamy","Satisfied, Content"
+Sushi,Japanese,"Bread, Cheese, Vegetables",481,Snack,"Sour, Tangy","Happy, Satisfied"
+Pancakes,Pancakes,"Flour, Sugar, Butter",634,Lunch,"Tangy, Umami","Comforting, Nostalgic"
+Steak,Steak,"Flour, Sugar, Butter",823,Dinner,"Spicy, Aromatic","Happy, Excited"
+Avocado Toast,Avocado Toast,"Bread, Cheese, Vegetables",839,Breakfast,"Tangy, Sweet","Cozy, Happy"
+Pizza,Italian,"Bread, Cheese, Vegetables",941,Dinner,"Spicy, Sweet","Cozy, Energized"
+Avocado Toast,Avocado Toast,"Pasta, Cheese, Meat",517,Dinner,"Savory, Sour","Relaxed, Content"
+Chocolate Cake,French,"Bread, Cheese, Vegetables",727,Dinner,"Spicy, Umami","Adventurous, Comforting"
+French Fries,French Fries,"Bread, Cheese, Vegetables",489,Dinner,"Creamy, Crunchy","Satisfied, Energized"
+Salad,Salad,"Flour, Sugar, Butter",456,Dinner,"Umami, Sweet","Excited, Cozy"
+Hot Dog,Hot Dog,"Pasta, Cheese, Meat",460,Breakfast,"Crunchy, Sour","Content, Excited"
+Ice Cream,Ice Cream,"Seafood, Herbs, Sauce",178,Lunch,"Fluffy, Savory","Nostalgic, Comforting"
+Chocolate Cake,French,"Seafood, Herbs, Sauce",762,Snack,"Creamy, Fluffy","Nostalgic, Energized"
+Tom Yum Soup,Tom Yum Soup,"Rice, Meat, Spices",905,Dinner,"Savory, Spicy","Relaxed, Nostalgic"
+French Fries,French Fries,"Flour, Sugar, Butter",807,Snack,"Umami, Spicy","Content, Satisfied"
+Chocolate Cake,French,"Rice, Meat, Spices",545,Dinner,"Sour, Fluffy","Content, Happy"
+Ramen,Ramen,"Vegetables, Dressing",610,Snack,"Umami, Aromatic","Energized, Satisfied"
+Lasagna,Lasagna,"Eggs, Milk, Sugar",438,Snack,"Sour, Creamy","Relaxed, Comforting"
+Ice Cream,Ice Cream,"Rice, Meat, Spices",712,Lunch,"Spicy, Aromatic","Cozy, Comforting"
+Dumplings,Chinese,"Noodles, Broth, Meat",513,Breakfast,"Aromatic, Spicy","Excited, Cozy"
+Fried Rice,Fried Rice,"Flour, Sugar, Butter",243,Lunch,"Spicy, Sweet","Energized, Nostalgic"
+Steak,Steak,"Seafood, Herbs, Sauce",157,Snack,"Crunchy, Sour","Content, Comforting"
+Steak,Steak,"Vegetables, Dressing",498,Snack,"Umami, Fluffy","Relaxed, Nostalgic"
+Burger,American,"Seafood, Herbs, Sauce",875,Dinner,"Spicy, Umami","Comforting, Adventurous"
+Dumplings,Chinese,"Seafood, Herbs, Sauce",277,Snack,"Savory, Fluffy","Adventurous, Content"
+Cheesecake,Cheesecake,"Eggs, Milk, Sugar",577,Dinner,"Sour, Tangy","Adventurous, Energized"
+Tacos,Tacos,"Noodles, Broth, Meat",567,Snack,"Sour, Aromatic","Relaxed, Nostalgic"
+Dumplings,Chinese,"Flour, Sugar, Butter",200,Snack,"Umami, Crunchy","Satisfied, Happy"
+Ramen,Ramen,"Noodles, Broth, Meat",984,Lunch,"Tangy, Creamy","Satisfied, Relaxed"
+Spaghetti Carbonara,Spaghetti Carbonara,"Rice, Meat, Spices",810,Dinner,"Savory, Tangy","Happy, Satisfied"
+Ice Cream,Ice Cream,"Rice, Meat, Spices",830,Snack,"Umami, Sweet","Satisfied, Nostalgic"
+Tom Yum Soup,Tom Yum Soup,"Flour, Sugar, Butter",479,Breakfast,"Crunchy, Savory","Cozy, Excited"
+Ramen,Ramen,"Pasta, Cheese, Meat",930,Breakfast,"Savory, Tangy","Relaxed, Excited"
+Burger,American,"Rice, Meat, Spices",886,Dinner,"Tangy, Sweet","Content, Excited"
+Cheesecake,Cheesecake,"Vegetables, Dressing",391,Lunch,"Tangy, Fluffy","Excited, Satisfied"
+French Fries,French Fries,"Seafood, Herbs, Sauce",862,Lunch,"Spicy, Sour","Happy, Adventurous"
+Cheesecake,Cheesecake,"Noodles, Broth, Meat",835,Snack,"Sweet, Tangy","Relaxed, Nostalgic"
+Tom Yum Soup,Tom Yum Soup,"Flour, Sugar, Butter",959,Snack,"Fluffy, Savory","Relaxed, Cozy"
+Tacos,Tacos,"Bread, Cheese, Vegetables",644,Dinner,"Tangy, Umami","Cozy, Satisfied"
+Pancakes,Pancakes,"Seafood, Herbs, Sauce",951,Breakfast,"Savory, Spicy","Comforting, Cozy"
+Ramen,Ramen,"Pasta, Cheese, Meat",999,Breakfast,"Umami, Crunchy","Excited, Relaxed"
+Lasagna,Lasagna,"Seafood, Herbs, Sauce",411,Snack,"Fluffy, Aromatic","Comforting, Content"
+Ice Cream,Ice Cream,"Flour, Sugar, Butter",619,Lunch,"Creamy, Spicy","Energized, Relaxed"
+Chicken Biryani,Chicken Biryani,"Flour, Sugar, Butter",996,Lunch,"Sweet, Sour","Comforting, Relaxed"
+Fried Rice,Fried Rice,"Seafood, Herbs, Sauce",262,Snack,"Aromatic, Creamy","Content, Cozy"
+Lasagna,Lasagna,"Eggs, Milk, Sugar",905,Dinner,"Sour, Creamy","Satisfied, Energized"
+Lasagna,Lasagna,"Flour, Sugar, Butter",835,Dinner,"Creamy, Tangy","Excited, Nostalgic"
+Dumplings,Chinese,"Seafood, Herbs, Sauce",672,Breakfast,"Spicy, Sour","Energized, Cozy"
+Hot Dog,Hot Dog,"Seafood, Herbs, Sauce",525,Snack,"Tangy, Savory","Energized, Content"
+Salad,Salad,"Seafood, Herbs, Sauce",861,Lunch,"Crunchy, Spicy","Energized, Adventurous"
+Avocado Toast,Avocado Toast,"Noodles, Broth, Meat",327,Breakfast,"Aromatic, Creamy","Nostalgic, Adventurous"
+Chocolate Cake,French,"Rice, Meat, Spices",246,Lunch,"Fluffy, Aromatic","Cozy, Satisfied"
+Cheesecake,Cheesecake,"Seafood, Herbs, Sauce",993,Lunch,"Aromatic, Umami","Energized, Content"
+Sushi,Japanese,"Noodles, Broth, Meat",485,Snack,"Sour, Umami","Relaxed, Energized"
+Cheesecake,Cheesecake,"Eggs, Milk, Sugar",629,Lunch,"Creamy, Umami","Comforting, Energized"
+Chocolate Cake,French,"Noodles, Broth, Meat",908,Dinner,"Creamy, Fluffy","Relaxed, Happy"
+Fried Rice,Fried Rice,"Bread, Cheese, Vegetables",325,Breakfast,"Umami, Crunchy","Adventurous, Content"
+Salad,Salad,"Bread, Cheese, Vegetables",247,Lunch,"Fluffy, Umami","Comforting, Excited"
+Chocolate Cake,French,"Eggs, Milk, Sugar",407,Dinner,"Sour, Creamy","Content, Comforting"
+Steak,Steak,"Eggs, Milk, Sugar",962,Snack,"Aromatic, Tangy","Happy, Excited"
+Tom Yum Soup,Tom Yum Soup,"Seafood, Herbs, Sauce",526,Breakfast,"Fluffy, Tangy","Adventurous, Relaxed"
+Avocado Toast,Avocado Toast,"Bread, Cheese, Vegetables",832,Breakfast,"Creamy, Spicy","Adventurous, Relaxed"
+Cheesecake,Cheesecake,"Pasta, Cheese, Meat",566,Dinner,"Crunchy, Sweet","Relaxed, Comforting"
+Dumplings,Chinese,"Flour, Sugar, Butter",226,Snack,"Tangy, Umami","Happy, Satisfied"
+Salad,Salad,"Flour, Sugar, Butter",279,Snack,"Creamy, Sour","Happy, Satisfied"
+Tacos,Tacos,"Noodles, Broth, Meat",443,Dinner,"Umami, Aromatic","Happy, Adventurous"
+Fried Rice,Fried Rice,"Vegetables, Dressing",398,Breakfast,"Tangy, Sour","Satisfied, Relaxed"
+Fried Rice,Fried Rice,"Bread, Cheese, Vegetables",672,Snack,"Crunchy, Sweet","Adventurous, Nostalgic"
+Salad,Salad,"Eggs, Milk, Sugar",905,Snack,"Crunchy, Creamy","Cozy, Content"
+Sushi,Japanese,"Rice, Meat, Spices",373,Snack,"Creamy, Crunchy","Energized, Relaxed"
+Pizza,Italian,"Seafood, Herbs, Sauce",770,Lunch,"Savory, Aromatic","Content, Nostalgic"
+Sushi,Japanese,"Pasta, Cheese, Meat",999,Dinner,"Fluffy, Sweet","Excited, Comforting"
+Ice Cream,Ice Cream,"Seafood, Herbs, Sauce",611,Dinner,"Fluffy, Tangy","Content, Cozy"
+Dumplings,Chinese,"Vegetables, Dressing",602,Lunch,"Crunchy, Tangy","Cozy, Comforting"
+Tom Yum Soup,Tom Yum Soup,"Vegetables, Dressing",804,Dinner,"Sour, Tangy","Nostalgic, Happy"
+Hot Dog,Hot Dog,"Seafood, Herbs, Sauce",529,Breakfast,"Tangy, Aromatic","Happy, Cozy"
+Spaghetti Carbonara,Spaghetti Carbonara,"Vegetables, Dressing",179,Lunch,"Savory, Spicy","Content, Adventurous"
+Pancakes,Pancakes,"Seafood, Herbs, Sauce",954,Snack,"Tangy, Savory","Happy, Adventurous"
+Hot Dog,Hot Dog,"Eggs, Milk, Sugar",957,Dinner,"Crunchy, Aromatic","Adventurous, Satisfied"
+Burger,American,"Seafood, Herbs, Sauce",155,Dinner,"Fluffy, Sweet","Excited, Energized"
+Burger,American,"Seafood, Herbs, Sauce",166,Breakfast,"Crunchy, Creamy","Excited, Content"
+French Fries,French Fries,"Flour, Sugar, Butter",998,Snack,"Creamy, Sweet","Energized, Happy"
+Cheesecake,Cheesecake,"Pasta, Cheese, Meat",169,Dinner,"Spicy, Umami","Nostalgic, Adventurous"
+Chocolate Cake,French,"Seafood, Herbs, Sauce",503,Lunch,"Aromatic, Sweet","Energized, Cozy"
+Chocolate Cake,French,"Flour, Sugar, Butter",513,Breakfast,"Umami, Sweet","Excited, Happy"
+Dumplings,Chinese,"Pasta, Cheese, Meat",998,Snack,"Sweet, Sour","Adventurous, Excited"
+Tacos,Tacos,"Noodles, Broth, Meat",756,Snack,"Tangy, Umami","Comforting, Energized"
+Burger,American,"Flour, Sugar, Butter",653,Breakfast,"Sweet, Tangy","Nostalgic, Adventurous"
+Ramen,Ramen,"Pasta, Cheese, Meat",459,Dinner,"Sweet, Savory","Happy, Comforting"
+Avocado Toast,Avocado Toast,"Bread, Cheese, Vegetables",606,Snack,"Savory, Sour","Happy, Adventurous"
+Ice Cream,Ice Cream,"Bread, Cheese, Vegetables",724,Snack,"Tangy, Creamy","Satisfied, Cozy"
+Lasagna,Lasagna,"Vegetables, Dressing",438,Lunch,"Fluffy, Umami","Adventurous, Energized"
+Steak,Steak,"Rice, Meat, Spices",671,Lunch,"Spicy, Fluffy","Nostalgic, Content"
+Spaghetti Carbonara,Spaghetti Carbonara,"Rice, Meat, Spices",325,Breakfast,"Fluffy, Aromatic","Excited, Happy"
+Pizza,Italian,"Pasta, Cheese, Meat",865,Breakfast,"Crunchy, Aromatic","Cozy, Adventurous"
+Hot Dog,Hot Dog,"Bread, Cheese, Vegetables",894,Lunch,"Fluffy, Creamy","Satisfied, Excited"
+Dumplings,Chinese,"Pasta, Cheese, Meat",163,Lunch,"Sour, Aromatic","Happy, Energized"
+Chicken Biryani,Chicken Biryani,"Vegetables, Dressing",379,Lunch,"Savory, Sweet","Cozy, Nostalgic"
+Avocado Toast,Avocado Toast,"Pasta, Cheese, Meat",230,Dinner,"Sour, Aromatic","Relaxed, Comforting"
+Lasagna,Lasagna,"Rice, Meat, Spices",189,Dinner,"Fluffy, Sweet","Happy, Content"
+Lasagna,Lasagna,"Eggs, Milk, Sugar",370,Dinner,"Umami, Fluffy","Happy, Energized"
+Pizza,Italian,"Seafood, Herbs, Sauce",655,Lunch,"Sour, Fluffy","Energized, Cozy"
+Tacos,Tacos,"Pasta, Cheese, Meat",943,Snack,"Sour, Sweet","Nostalgic, Content"
+Pancakes,Pancakes,"Eggs, Milk, Sugar",188,Dinner,"Fluffy, Tangy","Relaxed, Nostalgic"
+Cheesecake,Cheesecake,"Rice, Meat, Spices",599,Dinner,"Sour, Aromatic","Relaxed, Nostalgic"
+Burger,American,"Eggs, Milk, Sugar",313,Snack,"Creamy, Savory","Energized, Nostalgic"
+Ramen,Ramen,"Noodles, Broth, Meat",606,Breakfast,"Spicy, Creamy","Energized, Adventurous"
+Lasagna,Lasagna,"Bread, Cheese, Vegetables",208,Breakfast,"Aromatic, Savory","Excited, Adventurous"
+Chocolate Cake,French,"Eggs, Milk, Sugar",301,Breakfast,"Aromatic, Fluffy","Comforting, Happy"
+Pancakes,Pancakes,"Noodles, Broth, Meat",957,Dinner,"Tangy, Creamy","Relaxed, Adventurous"
+Chicken Biryani,Chicken Biryani,"Pasta, Cheese, Meat",908,Breakfast,"Fluffy, Spicy","Content, Excited"
+Salad,Salad,"Rice, Meat, Spices",950,Lunch,"Savory, Umami","Satisfied, Energized"
+Ice Cream,Ice Cream,"Flour, Sugar, Butter",906,Lunch,"Fluffy, Spicy","Excited, Adventurous"
+Pizza,Italian,"Rice, Meat, Spices",740,Breakfast,"Sweet, Creamy","Comforting, Satisfied"
+Lasagna,Lasagna,"Flour, Sugar, Butter",819,Snack,"Fluffy, Tangy","Happy, Energized"
+French Fries,French Fries,"Flour, Sugar, Butter",574,Snack,"Aromatic, Tangy","Content, Comforting"
+Pizza,Italian,"Seafood, Herbs, Sauce",648,Snack,"Crunchy, Sour","Adventurous, Nostalgic"
+Salad,Salad,"Eggs, Milk, Sugar",634,Breakfast,"Umami, Sour","Excited, Comforting"
+Ramen,Ramen,"Vegetables, Dressing",379,Snack,"Fluffy, Sour","Content, Energized"
+Hot Dog,Hot Dog,"Seafood, Herbs, Sauce",393,Breakfast,"Aromatic, Sour","Energized, Comforting"
+Chocolate Cake,French,"Noodles, Broth, Meat",763,Lunch,"Tangy, Creamy","Excited, Comforting"
+Pizza,Italian,"Seafood, Herbs, Sauce",710,Breakfast,"Sweet, Creamy","Relaxed, Excited"
+Chicken Biryani,Chicken Biryani,"Eggs, Milk, Sugar",575,Snack,"Spicy, Crunchy","Adventurous, Content"
+Tom Yum Soup,Tom Yum Soup,"Rice, Meat, Spices",814,Breakfast,"Aromatic, Fluffy","Content, Energized"
+Burger,American,"Seafood, Herbs, Sauce",648,Breakfast,"Crunchy, Sweet","Happy, Energized"
+Lasagna,Lasagna,"Bread, Cheese, Vegetables",429,Breakfast,"Spicy, Aromatic","Content, Adventurous"
+Avocado Toast,Avocado Toast,"Pasta, Cheese, Meat",814,Snack,"Sweet, Aromatic","Energized, Relaxed"
+Ice Cream,Ice Cream,"Flour, Sugar, Butter",897,Dinner,"Aromatic, Creamy","Cozy, Excited"
+Tom Yum Soup,Tom Yum Soup,"Noodles, Broth, Meat",823,Breakfast,"Savory, Fluffy","Relaxed, Nostalgic"
+Tacos,Tacos,"Pasta, Cheese, Meat",784,Lunch,"Sweet, Creamy","Satisfied, Comforting"
+Cheesecake,Cheesecake,"Seafood, Herbs, Sauce",458,Dinner,"Sweet, Tangy","Comforting, Happy"
+Pizza,Italian,"Noodles, Broth, Meat",790,Lunch,"Savory, Fluffy","Excited, Comforting"
+Avocado Toast,Avocado Toast,"Pasta, Cheese, Meat",358,Dinner,"Crunchy, Spicy","Excited, Content"
+Pizza,Italian,"Rice, Meat, Spices",185,Dinner,"Aromatic, Sweet","Nostalgic, Comforting"
+Tacos,Tacos,"Eggs, Milk, Sugar",342,Lunch,"Savory, Umami","Cozy, Satisfied"
+French Fries,French Fries,"Vegetables, Dressing",653,Breakfast,"Sweet, Crunchy","Comforting, Satisfied"
+Cheesecake,Cheesecake,"Eggs, Milk, Sugar",568,Snack,"Spicy, Aromatic","Relaxed, Content"
+Chocolate Cake,French,"Eggs, Milk, Sugar",963,Breakfast,"Aromatic, Crunchy","Excited, Nostalgic"
+Burger,American,"Noodles, Broth, Meat",642,Lunch,"Spicy, Umami","Content, Energized"
+Chicken Biryani,Chicken Biryani,"Bread, Cheese, Vegetables",332,Breakfast,"Savory, Spicy","Happy, Relaxed"
+Steak,Steak,"Pasta, Cheese, Meat",957,Snack,"Savory, Spicy","Nostalgic, Relaxed"
+Chicken Biryani,Chicken Biryani,"Noodles, Broth, Meat",589,Snack,"Sweet, Crunchy","Energized, Nostalgic"
+Cheesecake,Cheesecake,"Pasta, Cheese, Meat",580,Lunch,"Savory, Spicy","Satisfied, Happy"
+Burger,American,"Flour, Sugar, Butter",805,Snack,"Spicy, Sour","Energized, Excited"
+Chocolate Cake,French,"Noodles, Broth, Meat",987,Dinner,"Crunchy, Creamy","Nostalgic, Comforting"
+Ice Cream,Ice Cream,"Pasta, Cheese, Meat",460,Breakfast,"Umami, Crunchy","Excited, Happy"
+Salad,Salad,"Noodles, Broth, Meat",547,Lunch,"Aromatic, Sweet","Cozy, Satisfied"
+Tacos,Tacos,"Pasta, Cheese, Meat",972,Breakfast,"Umami, Aromatic","Comforting, Cozy"
+Chocolate Cake,French,"Rice, Meat, Spices",537,Lunch,"Creamy, Crunchy","Excited, Relaxed"
+Spaghetti Carbonara,Spaghetti Carbonara,"Noodles, Broth, Meat",606,Lunch,"Tangy, Fluffy","Adventurous, Content"
+Chocolate Cake,French,"Bread, Cheese, Vegetables",799,Breakfast,"Savory, Aromatic","Nostalgic, Satisfied"
+Tom Yum Soup,Tom Yum Soup,"Flour, Sugar, Butter",299,Dinner,"Sour, Savory","Nostalgic, Excited"
+Ramen,Ramen,"Eggs, Milk, Sugar",634,Lunch,"Creamy, Aromatic","Relaxed, Energized"
+French Fries,French Fries,"Rice, Meat, Spices",613,Lunch,"Aromatic, Creamy","Adventurous, Satisfied"
+Spaghetti Carbonara,Spaghetti Carbonara,"Bread, Cheese, Vegetables",995,Dinner,"Spicy, Sweet","Content, Energized"
+Chocolate Cake,French,"Pasta, Cheese, Meat",600,Lunch,"Fluffy, Crunchy","Cozy, Comforting"
+Sushi,Japanese,"Vegetables, Dressing",555,Lunch,"Fluffy, Savory","Happy, Energized"
+Hot Dog,Hot Dog,"Seafood, Herbs, Sauce",519,Snack,"Sweet, Spicy","Adventurous, Nostalgic"
+Ramen,Ramen,"Noodles, Broth, Meat",774,Breakfast,"Crunchy, Aromatic","Comforting, Nostalgic"
+Tacos,Tacos,"Vegetables, Dressing",423,Snack,"Sweet, Savory","Relaxed, Energized"
+Ice Cream,Ice Cream,"Eggs, Milk, Sugar",621,Breakfast,"Aromatic, Sweet","Excited, Energized"
+Ramen,Ramen,"Vegetables, Dressing",598,Snack,"Aromatic, Crunchy","Comforting, Energized"
+Cheesecake,Cheesecake,"Bread, Cheese, Vegetables",613,Dinner,"Sweet, Savory","Satisfied, Comforting"
+Chicken Biryani,Chicken Biryani,"Bread, Cheese, Vegetables",457,Breakfast,"Crunchy, Sour","Adventurous, Satisfied"
+Pancakes,Pancakes,"Bread, Cheese, Vegetables",836,Snack,"Umami, Fluffy","Nostalgic, Adventurous"
+Hot Dog,Hot Dog,"Seafood, Herbs, Sauce",251,Lunch,"Fluffy, Aromatic","Energized, Adventurous"
+Pancakes,Pancakes,"Bread, Cheese, Vegetables",316,Breakfast,"Creamy, Tangy","Excited, Relaxed"
+Tacos,Tacos,"Pasta, Cheese, Meat",510,Dinner,"Aromatic, Sour","Relaxed, Excited"
+Ice Cream,Ice Cream,"Rice, Meat, Spices",758,Lunch,"Tangy, Umami","Happy, Satisfied"
+Steak,Steak,"Rice, Meat, Spices",382,Snack,"Spicy, Savory","Cozy, Comforting"
+Hot Dog,Hot Dog,"Vegetables, Dressing",215,Dinner,"Umami, Aromatic","Happy, Comforting"
+Fried Rice,Fried Rice,"Eggs, Milk, Sugar",323,Breakfast,"Creamy, Sweet","Happy, Satisfied"
+Burger,American,"Eggs, Milk, Sugar",457,Lunch,"Sour, Crunchy","Content, Cozy"
+Chocolate Cake,French,"Rice, Meat, Spices",786,Breakfast,"Crunchy, Savory","Excited, Satisfied"
+Burger,American,"Vegetables, Dressing",190,Dinner,"Sour, Umami","Adventurous, Nostalgic"
+Ramen,Ramen,"Rice, Meat, Spices",227,Snack,"Crunchy, Creamy","Cozy, Comforting"
+Fried Rice,Fried Rice,"Rice, Meat, Spices",463,Breakfast,"Sour, Aromatic","Satisfied, Content"
+Salad,Salad,"Flour, Sugar, Butter",601,Snack,"Fluffy, Spicy","Cozy, Content"
+Ramen,Ramen,"Pasta, Cheese, Meat",544,Snack,"Spicy, Sour","Nostalgic, Happy"
+Ice Cream,Ice Cream,"Rice, Meat, Spices",824,Snack,"Aromatic, Fluffy","Excited, Comforting"
+Dumplings,Chinese,"Eggs, Milk, Sugar",204,Breakfast,"Crunchy, Savory","Satisfied, Excited"
+Sushi,Japanese,"Rice, Meat, Spices",822,Lunch,"Creamy, Umami","Excited, Adventurous"
+Burger,American,"Rice, Meat, Spices",357,Lunch,"Fluffy, Crunchy","Comforting, Nostalgic"
+French Fries,French Fries,"Vegetables, Dressing",306,Breakfast,"Umami, Savory","Happy, Adventurous"
+Chocolate Cake,French,"Pasta, Cheese, Meat",254,Dinner,"Sweet, Umami","Comforting, Satisfied"
+Hot Dog,Hot Dog,"Eggs, Milk, Sugar",305,Breakfast,"Umami, Aromatic","Adventurous, Cozy"
+Spaghetti Carbonara,Spaghetti Carbonara,"Noodles, Broth, Meat",224,Lunch,"Sour, Tangy","Relaxed, Adventurous"
+Burger,American,"Rice, Meat, Spices",601,Dinner,"Umami, Fluffy","Nostalgic, Happy"
+Pizza,Italian,"Seafood, Herbs, Sauce",730,Lunch,"Tangy, Spicy","Cozy, Comforting"
+Spaghetti Carbonara,Spaghetti Carbonara,"Noodles, Broth, Meat",933,Breakfast,"Aromatic, Creamy","Nostalgic, Content"
+Lasagna,Lasagna,"Noodles, Broth, Meat",620,Breakfast,"Fluffy, Aromatic","Excited, Satisfied"
+French Fries,French Fries,"Eggs, Milk, Sugar",172,Breakfast,"Sweet, Spicy","Happy, Excited"
+Ramen,Ramen,"Noodles, Broth, Meat",449,Dinner,"Sour, Tangy","Happy, Comforting"
+Lasagna,Lasagna,"Bread, Cheese, Vegetables",845,Lunch,"Sour, Sweet","Adventurous, Relaxed"
+Spaghetti Carbonara,Spaghetti Carbonara,"Eggs, Milk, Sugar",924,Snack,"Crunchy, Umami","Excited, Content"
+Tom Yum Soup,Tom Yum Soup,"Eggs, Milk, Sugar",642,Dinner,"Fluffy, Crunchy","Cozy, Nostalgic"
+Spaghetti Carbonara,Spaghetti Carbonara,"Rice, Meat, Spices",851,Breakfast,"Aromatic, Sour","Adventurous, Relaxed"
+Cheesecake,Cheesecake,"Pasta, Cheese, Meat",494,Snack,"Sweet, Savory","Cozy, Relaxed"
+Sushi,Japanese,"Eggs, Milk, Sugar",712,Dinner,"Sweet, Savory","Content, Cozy"
+Burger,American,"Vegetables, Dressing",798,Snack,"Umami, Savory","Excited, Nostalgic"
+Tacos,Tacos,"Vegetables, Dressing",557,Snack,"Sour, Crunchy","Excited, Content"
+Lasagna,Lasagna,"Pasta, Cheese, Meat",367,Dinner,"Creamy, Sweet","Adventurous, Comforting"
+Chocolate Cake,French,"Vegetables, Dressing",624,Lunch,"Savory, Creamy","Satisfied, Content"
+Dumplings,Chinese,"Flour, Sugar, Butter",263,Dinner,"Spicy, Savory","Comforting, Excited"
+Dumplings,Chinese,"Rice, Meat, Spices",856,Lunch,"Fluffy, Crunchy","Happy, Energized"
+French Fries,French Fries,"Rice, Meat, Spices",542,Lunch,"Creamy, Tangy","Relaxed, Happy"
+Pancakes,Pancakes,"Eggs, Milk, Sugar",305,Dinner,"Savory, Tangy","Comforting, Excited"
+Lasagna,Lasagna,"Eggs, Milk, Sugar",318,Dinner,"Fluffy, Sweet","Relaxed, Nostalgic"
+Hot Dog,Hot Dog,"Vegetables, Dressing",914,Snack,"Tangy, Sweet","Relaxed, Nostalgic"
+Lasagna,Lasagna,"Pasta, Cheese, Meat",303,Snack,"Crunchy, Aromatic","Energized, Cozy"
+Pancakes,Pancakes,"Pasta, Cheese, Meat",459,Breakfast,"Savory, Creamy","Satisfied, Happy"
+Dumplings,Chinese,"Seafood, Herbs, Sauce",386,Lunch,"Aromatic, Sour","Comforting, Content"
+Hot Dog,Hot Dog,"Rice, Meat, Spices",802,Dinner,"Aromatic, Spicy","Adventurous, Energized"
+Spaghetti Carbonara,Spaghetti Carbonara,"Eggs, Milk, Sugar",512,Snack,"Sour, Savory","Excited, Relaxed"
+Tom Yum Soup,Tom Yum Soup,"Eggs, Milk, Sugar",593,Snack,"Sour, Spicy","Excited, Relaxed"
+Avocado Toast,Avocado Toast,"Eggs, Milk, Sugar",595,Snack,"Spicy, Fluffy","Nostalgic, Excited"
+Ice Cream,Ice Cream,"Vegetables, Dressing",278,Breakfast,"Creamy, Sour","Cozy, Content"
+Avocado Toast,Avocado Toast,"Seafood, Herbs, Sauce",365,Lunch,"Aromatic, Fluffy","Nostalgic, Relaxed"
+Fried Rice,Fried Rice,"Eggs, Milk, Sugar",981,Breakfast,"Sour, Crunchy","Relaxed, Energized"
+French Fries,French Fries,"Flour, Sugar, Butter",977,Breakfast,"Creamy, Fluffy","Satisfied, Excited"
+Steak,Steak,"Seafood, Herbs, Sauce",463,Breakfast,"Umami, Fluffy","Happy, Satisfied"
+Ramen,Ramen,"Pasta, Cheese, Meat",390,Lunch,"Sweet, Savory","Nostalgic, Adventurous"
+Steak,Steak,"Pasta, Cheese, Meat",679,Snack,"Fluffy, Savory","Excited, Happy"
+Chocolate Cake,French,"Vegetables, Dressing",738,Lunch,"Aromatic, Sweet","Comforting, Adventurous"
+Pizza,Italian,"Seafood, Herbs, Sauce",150,Breakfast,"Sour, Creamy","Content, Energized"
+Dumplings,Chinese,"Eggs, Milk, Sugar",540,Snack,"Aromatic, Sour","Excited, Satisfied"
+Avocado Toast,Avocado Toast,"Flour, Sugar, Butter",278,Lunch,"Savory, Aromatic","Comforting, Energized"
+Dumplings,Chinese,"Seafood, Herbs, Sauce",571,Dinner,"Creamy, Umami","Satisfied, Content"
+Cheesecake,Cheesecake,"Rice, Meat, Spices",890,Snack,"Aromatic, Creamy","Comforting, Cozy"
+Tom Yum Soup,Tom Yum Soup,"Flour, Sugar, Butter",227,Snack,"Tangy, Umami","Satisfied, Relaxed"
+Spaghetti Carbonara,Spaghetti Carbonara,"Pasta, Cheese, Meat",961,Dinner,"Fluffy, Savory","Energized, Cozy"
+Chocolate Cake,French,"Rice, Meat, Spices",542,Snack,"Tangy, Sweet","Cozy, Satisfied"
+Avocado Toast,Avocado Toast,"Pasta, Cheese, Meat",946,Breakfast,"Umami, Savory","Relaxed, Nostalgic"
+Steak,Steak,"Flour, Sugar, Butter",873,Dinner,"Creamy, Tangy","Nostalgic, Comforting"
+Pizza,Italian,"Rice, Meat, Spices",460,Lunch,"Sour, Creamy","Nostalgic, Happy"
+Cheesecake,Cheesecake,"Pasta, Cheese, Meat",711,Dinner,"Sour, Umami","Energized, Relaxed"
+French Fries,French Fries,"Seafood, Herbs, Sauce",628,Dinner,"Tangy, Savory","Relaxed, Content"
+Steak,Steak,"Flour, Sugar, Butter",836,Snack,"Umami, Spicy","Adventurous, Satisfied"
+Burger,American,"Noodles, Broth, Meat",459,Dinner,"Crunchy, Sweet","Nostalgic, Cozy"
+Spaghetti Carbonara,Spaghetti Carbonara,"Flour, Sugar, Butter",233,Dinner,"Spicy, Umami","Satisfied, Relaxed"
+Ice Cream,Ice Cream,"Pasta, Cheese, Meat",803,Dinner,"Spicy, Sour","Content, Nostalgic"
+Ice Cream,Ice Cream,"Seafood, Herbs, Sauce",646,Snack,"Sweet, Creamy","Content, Cozy"
+Chicken Biryani,Chicken Biryani,"Bread, Cheese, Vegetables",567,Lunch,"Sour, Crunchy","Happy, Nostalgic"
+Chocolate Cake,French,"Noodles, Broth, Meat",583,Dinner,"Savory, Umami","Energized, Nostalgic"
+Tacos,Tacos,"Vegetables, Dressing",513,Lunch,"Tangy, Crunchy","Excited, Happy"
+Pizza,Italian,"Noodles, Broth, Meat",306,Dinner,"Aromatic, Spicy","Nostalgic, Happy"
+Salad,Salad,"Seafood, Herbs, Sauce",522,Snack,"Spicy, Aromatic","Content, Excited"
+Curry Laksa,Greek,"Seafood, Meat, Herbs",456,Breakfast,Spicy,Happy
+Ceviche,Greek,"Meat, Vegetables, Seafood",628,Breakfast,Tangy,Relaxed
+Dim Sum,Russian,"Meat, Milk, Seafood",797,Breakfast,Aromatic,Excited
+Paella,Indian,"Butter, Seafood, Sugar",439,Lunch,Tangy,Excited
+Arepas,Fusion,"Eggs, Vegetables, Herbs",551,Dinner,Spicy,Excited
+Goulash,Turkish,"Seafood, Sugar, Spices",803,Lunch,Tangy,Satisfied
+Laksa,Fusion,"Butter, Spices, Cheese",866,Breakfast,Tangy,Relaxed
+Shawarma,Thai,"Meat, Butter, Flour",711,Snack,Spicy,Satisfied
+Shawarma,Middle Eastern,"Flour, Sauce, Meat",402,Snack,Savory,Comforting
+Bobotie,Fusion,"Meat, Sauce, Seafood",396,Breakfast,Tangy,Relaxed
+Biryani,African,"Spices, Vegetables, Meat",685,Snack,Umami,Relaxed
+Samosa,Caribbean,"Milk, Seafood, Herbs",367,Dinner,Spicy,Relaxed
+Jollof Rice,Indian,"Sugar, Vegetables, Meat",853,Snack,Spicy,Relaxed
+Peking Duck,Caribbean,"Herbs, Milk, Spices",510,Lunch,Spicy,Satisfied
+Kebab,Turkish,"Rice, Sauce, Herbs",790,Dinner,Sweet,Happy
+Sushi Roll,Korean,"Flour, Vegetables, Sugar",392,Snack,Savory,Comforting
+Empanadas,African,"Flour, Vegetables, Herbs",970,Snack,Sweet,Nostalgic
+Sushi Roll,Korean,"Vegetables, Butter, Sugar",417,Snack,Umami,Comforting
+Miso Soup,African,"Rice, Butter, Eggs",499,Dinner,Savory,Happy
+Moussaka,Turkish,"Milk, Butter, Cheese",207,Snack,Creamy,Nostalgic
+Falafel,Greek,"Spices, Cheese, Rice",606,Lunch,Spicy,Satisfied
+Goulash,Middle Eastern,"Vegetables, Flour, Sauce",723,Snack,Tangy,Relaxed
+Empanadas,Middle Eastern,"Rice, Milk, Spices",737,Lunch,Spicy,Relaxed
+Baklava,Caribbean,"Cheese, Rice, Milk",212,Snack,Tangy,Excited
+Tacos,Middle Eastern,"Herbs, Flour, Milk",428,Breakfast,Savory,Comforting
+Sushi Roll,Mediterranean,"Vegetables, Milk, Eggs",507,Snack,Spicy,Happy
+Miso Soup,Korean,"Eggs, Spices, Rice",343,Lunch,Umami,Relaxed
+Dim Sum,Thai,"Vegetables, Spices, Butter",645,Lunch,Aromatic,Excited
+Pad Thai,Indian,"Butter, Meat, Sauce",973,Lunch,Aromatic,Relaxed
+Churrasco,Russian,"Milk, Sugar, Flour",489,Lunch,Creamy,Relaxed
+Poutine,Fusion,"Flour, Herbs, Sauce",710,Dinner,Creamy,Happy
+Bobotie,Mediterranean,"Eggs, Rice, Spices",309,Dinner,Tangy,Relaxed
+Pho,Mediterranean,"Rice, Sugar, Eggs",347,Dinner,Aromatic,Happy
+Falafel,Mediterranean,"Eggs, Milk, Meat",969,Breakfast,Umami,Happy
+Kebab,Brazilian,"Sugar, Seafood, Milk",740,Lunch,Spicy,Nostalgic
+Gumbo,Turkish,"Spices, Butter, Milk",499,Dinner,Aromatic,Relaxed
+Biryani,Caribbean,"Cheese, Sugar, Spices",873,Snack,Spicy,Excited
+Curry Laksa,Korean,"Rice, Spices, Eggs",483,Lunch,Sweet,Satisfied
+Churrasco,Korean,"Sugar, Milk, Sauce",844,Dinner,Savory,Comforting
+Hummus,Brazilian,"Herbs, Rice, Milk",737,Lunch,Savory,Excited
+Goulash,Indian,"Spices, Cheese, Eggs",511,Breakfast,Savory,Happy
+Chimichanga,Indian,"Butter, Meat, Sugar",649,Snack,Spicy,Relaxed
+Fried Rice,Korean,"Spices, Sauce, Seafood",801,Snack,Savory,Comforting
+Empanadas,Fusion,"Sugar, Sauce, Seafood",880,Snack,Aromatic,Relaxed
+Laksa,Greek,"Cheese, Eggs, Milk",783,Breakfast,Spicy,Nostalgic
+Ceviche,Caribbean,"Eggs, Butter, Milk",866,Breakfast,Aromatic,Excited
+Ratatouille,Middle Eastern,"Flour, Cheese, Vegetables",639,Breakfast,Sweet,Comforting
+Samosa,African,"Milk, Sugar, Rice",906,Dinner,Umami,Relaxed
+Jollof Rice,Middle Eastern,"Cheese, Butter, Vegetables",984,Snack,Tangy,Excited
+Empanadas,Indian,"Rice, Herbs, Butter",358,Lunch,Creamy,Excited
+Shawarma,Turkish,"Herbs, Butter, Flour",219,Dinner,Sweet,Comforting
+Clam Chowder,Fusion,"Rice, Vegetables, Spices",544,Breakfast,Sweet,Nostalgic
+Samosa,Vietnamese,"Herbs, Sugar, Milk",546,Breakfast,Umami,Happy
+Pho,Indian,"Meat, Eggs, Seafood",549,Snack,Tangy,Nostalgic
+Tamales,Greek,"Butter, Spices, Flour",936,Lunch,Aromatic,Comforting
+Peking Duck,Turkish,"Flour, Milk, Seafood",677,Breakfast,Umami,Excited
+Tandoori Chicken,Turkish,"Rice, Sugar, Spices",409,Snack,Tangy,Relaxed
+Miso Soup,Caribbean,"Seafood, Meat, Sauce",951,Dinner,Tangy,Nostalgic
+Curry Laksa,Caribbean,"Vegetables, Sauce, Meat",916,Dinner,Creamy,Happy
+Baba Ganoush,Korean,"Vegetables, Herbs, Sugar",680,Breakfast,Spicy,Satisfied
+Gumbo,Indian,"Meat, Spices, Sauce",936,Dinner,Aromatic,Excited
+Pasta Alfredo,Vietnamese,"Sauce, Vegetables, Meat",724,Breakfast,Tangy,Relaxed
+Poutine,Fusion,"Eggs, Milk, Butter",211,Breakfast,Umami,Excited
+Gumbo,Fusion,"Spices, Meat, Eggs",915,Snack,Spicy,Relaxed
+Paella,Vietnamese,"Rice, Milk, Cheese",759,Dinner,Spicy,Excited
+Paneer Butter Masala,Greek,"Sugar, Meat, Sauce",731,Dinner,Aromatic,Relaxed
+Peking Duck,African,"Sugar, Seafood, Milk",588,Dinner,Umami,Happy
+Chimichanga,Russian,"Sauce, Meat, Eggs",766,Dinner,Aromatic,Comforting
+Dal Tadka,Russian,"Milk, Flour, Eggs",629,Snack,Aromatic,Excited
+Miso Soup,Indian,"Butter, Flour, Meat",207,Dinner,Aromatic,Excited
+Paneer Butter Masala,Middle Eastern,"Cheese, Rice, Butter",722,Snack,Spicy,Relaxed
+Rogan Josh,Greek,"Rice, Spices, Herbs",460,Breakfast,Tangy,Comforting
+Paneer Butter Masala,Middle Eastern,"Spices, Cheese, Sugar",826,Snack,Umami,Relaxed
+Curry Laksa,Middle Eastern,"Rice, Herbs, Seafood",465,Snack,Sweet,Relaxed
+Curry Laksa,Caribbean,"Meat, Spices, Rice",738,Lunch,Tangy,Excited
+Sushi Roll,Russian,"Meat, Butter, Cheese",840,Breakfast,Spicy,Nostalgic
+Churrasco,Fusion,"Spices, Herbs, Butter",674,Dinner,Umami,Satisfied
+Paella,Vietnamese,"Vegetables, Herbs, Spices",659,Lunch,Tangy,Nostalgic
+Kimchi Stew,African,"Rice, Seafood, Vegetables",615,Snack,Sweet,Excited
+Bobotie,African,"Spices, Sugar, Butter",246,Snack,Creamy,Relaxed
+Tacos,Fusion,"Eggs, Milk, Vegetables",679,Snack,Tangy,Excited
+Goulash,Vietnamese,"Vegetables, Eggs, Herbs",355,Snack,Tangy,Excited
+Pasta Alfredo,Thai,"Vegetables, Flour, Cheese",578,Dinner,Savory,Nostalgic
+Dim Sum,Greek,"Sauce, Seafood, Herbs",458,Snack,Tangy,Comforting
+Fried Rice,African,"Meat, Vegetables, Butter",435,Snack,Sweet,Relaxed
+Goulash,Turkish,"Rice, Sugar, Seafood",244,Dinner,Sweet,Relaxed
+Biryani,Mediterranean,"Sauce, Rice, Cheese",550,Lunch,Tangy,Satisfied
+Ceviche,Brazilian,"Seafood, Meat, Spices",638,Dinner,Spicy,Satisfied
+Curry Laksa,Russian,"Seafood, Eggs, Vegetables",253,Breakfast,Sweet,Satisfied
+Empanadas,Middle Eastern,"Herbs, Seafood, Cheese",804,Dinner,Spicy,Excited
+Jollof Rice,Indian,"Herbs, Rice, Spices",795,Snack,Creamy,Comforting
+Tandoori Chicken,Fusion,"Meat, Cheese, Spices",707,Snack,Spicy,Excited
+Sushi Roll,Korean,"Butter, Milk, Rice",518,Snack,Spicy,Excited
+Pho,Fusion,"Herbs, Seafood, Sauce",274,Breakfast,Creamy,Happy
+Pad Thai,Brazilian,"Cheese, Meat, Spices",449,Snack,Tangy,Satisfied
+Bobotie,Brazilian,"Sugar, Meat, Eggs",293,Snack,Spicy,Satisfied
+Churrasco,Vietnamese,"Sugar, Butter, Seafood",884,Snack,Aromatic,Excited
+Jollof Rice,Thai,"Herbs, Sauce, Spices",675,Dinner,Spicy,Satisfied
+Laksa,Middle Eastern,"Milk, Cheese, Seafood",704,Snack,Spicy,Excited
+Dal Tadka,Russian,"Herbs, Sugar, Sauce",580,Lunch,Sweet,Relaxed
+Tandoori Chicken,Indian,"Flour, Cheese, Milk",308,Breakfast,Savory,Happy
+Samosa,Caribbean,"Milk, Sugar, Seafood",257,Breakfast,Savory,Excited
+Ratatouille,Middle Eastern,"Butter, Sauce, Rice",255,Dinner,Aromatic,Happy
+Sushi Roll,Caribbean,"Spices, Seafood, Eggs",416,Lunch,Sweet,Relaxed
+Kebab,Greek,"Cheese, Herbs, Eggs",411,Snack,Creamy,Nostalgic
+Butter Chicken,Caribbean,"Herbs, Seafood, Milk",821,Lunch,Savory,Excited
+Tamales,Vietnamese,"Rice, Meat, Eggs",526,Lunch,Creamy,Nostalgic
+Samosa,Middle Eastern,"Eggs, Seafood, Herbs",485,Breakfast,Savory,Nostalgic
+Tacos,Russian,"Milk, Cheese, Sugar",954,Lunch,Sweet,Comforting
+Baklava,Thai,"Sauce, Sugar, Eggs",231,Snack,Savory,Satisfied
+Bibimbap,African,"Milk, Meat, Spices",957,Breakfast,Aromatic,Satisfied
+Fried Rice,Thai,"Milk, Vegetables, Meat",551,Dinner,Aromatic,Nostalgic
+Dim Sum,Indian,"Flour, Milk, Vegetables",596,Lunch,Savory,Happy
+Masala Dosa,Brazilian,"Sauce, Milk, Cheese",472,Lunch,Sweet,Nostalgic
+Ceviche,Vietnamese,"Meat, Sauce, Flour",994,Snack,Tangy,Satisfied
+Tandoori Chicken,Thai,"Meat, Milk, Herbs",602,Dinner,Savory,Comforting
+Fried Rice,Thai,"Cheese, Sugar, Seafood",824,Dinner,Savory,Comforting
+Kebab,Thai,"Flour, Vegetables, Eggs",781,Dinner,Savory,Satisfied
+Ratatouille,Korean,"Cheese, Rice, Meat",234,Breakfast,Savory,Excited
+Gumbo,African,"Butter, Eggs, Vegetables",930,Dinner,Spicy,Comforting
+Pad Thai,Fusion,"Eggs, Rice, Milk",569,Lunch,Sweet,Excited
+Paneer Butter Masala,Thai,"Sugar, Butter, Spices",614,Dinner,Sweet,Happy
+Dal Tadka,Middle Eastern,"Cheese, Vegetables, Flour",799,Breakfast,Umami,Excited
+Arepas,African,"Vegetables, Meat, Sugar",675,Lunch,Tangy,Satisfied
+Dal Tadka,Caribbean,"Flour, Sauce, Seafood",345,Snack,Umami,Relaxed
+Jollof Rice,Turkish,"Spices, Herbs, Rice",934,Snack,Sweet,Comforting
+Baba Ganoush,Middle Eastern,"Herbs, Milk, Butter",613,Lunch,Umami,Comforting
+Chimichanga,Middle Eastern,"Butter, Seafood, Flour",949,Breakfast,Savory,Nostalgic
+Pad Thai,Vietnamese,"Sauce, Herbs, Rice",221,Snack,Creamy,Nostalgic
+Paella,Korean,"Flour, Meat, Rice",880,Snack,Sweet,Relaxed
+Pho,Middle Eastern,"Butter, Cheese, Rice",812,Dinner,Umami,Relaxed
+Kebab,Brazilian,"Meat, Butter, Vegetables",250,Snack,Aromatic,Comforting
+Baba Ganoush,Middle Eastern,"Cheese, Seafood, Meat",393,Snack,Aromatic,Relaxed
+Poutine,Thai,"Cheese, Spices, Milk",954,Snack,Umami,Excited
+Clam Chowder,Vietnamese,"Sugar, Cheese, Milk",808,Dinner,Creamy,Nostalgic
+Bibimbap,Thai,"Seafood, Cheese, Rice",786,Snack,Umami,Nostalgic
+Kebab,Turkish,"Milk, Butter, Eggs",750,Snack,Sweet,Nostalgic
+Dim Sum,Brazilian,"Rice, Sugar, Cheese",206,Breakfast,Umami,Nostalgic
+Bibimbap,Russian,"Herbs, Seafood, Cheese",492,Snack,Spicy,Satisfied
+Tacos,Greek,"Herbs, Spices, Sauce",567,Breakfast,Tangy,Excited
+Dim Sum,Russian,"Sauce, Vegetables, Meat",337,Snack,Umami,Satisfied
+Arepas,Indian,"Butter, Eggs, Sauce",449,Breakfast,Aromatic,Comforting
+Paneer Butter Masala,Russian,"Milk, Herbs, Spices",334,Breakfast,Aromatic,Comforting
+Churrasco,Turkish,"Sauce, Herbs, Butter",884,Snack,Sweet,Nostalgic
+Kimchi Stew,Mediterranean,"Vegetables, Herbs, Flour",311,Lunch,Umami,Relaxed
+Pad Thai,Greek,"Flour, Vegetables, Spices",390,Dinner,Creamy,Comforting
+Churrasco,Russian,"Meat, Eggs, Butter",232,Snack,Sweet,Comforting
+Sushi Roll,Brazilian,"Sugar, Butter, Eggs",233,Dinner,Aromatic,Relaxed
+Churrasco,African,"Seafood, Butter, Eggs",582,Snack,Spicy,Relaxed
+Pho,Russian,"Milk, Sugar, Butter",732,Lunch,Spicy,Excited
+Samosa,Indian,"Eggs, Spices, Seafood",925,Lunch,Spicy,Excited
+Shawarma,Caribbean,"Flour, Butter, Eggs",419,Dinner,Creamy,Happy
+Bibimbap,Caribbean,"Cheese, Herbs, Seafood",942,Snack,Spicy,Satisfied
+Miso Soup,Caribbean,"Spices, Butter, Herbs",354,Dinner,Umami,Satisfied
+Jollof Rice,Vietnamese,"Sugar, Cheese, Milk",371,Dinner,Spicy,Excited
+Hummus,Fusion,"Meat, Eggs, Cheese",434,Dinner,Spicy,Happy
+Kebab,Greek,"Seafood, Milk, Butter",438,Snack,Aromatic,Comforting
+Tacos,Mediterranean,"Herbs, Cheese, Eggs",231,Breakfast,Sweet,Excited
+Baba Ganoush,Greek,"Herbs, Flour, Butter",611,Snack,Creamy,Relaxed
+Curry Laksa,Vietnamese,"Cheese, Milk, Rice",351,Lunch,Savory,Nostalgic
+Paneer Butter Masala,Thai,"Rice, Seafood, Milk",461,Lunch,Umami,Nostalgic
+Miso Soup,Middle Eastern,"Spices, Vegetables, Eggs",641,Snack,Spicy,Satisfied
+Dal Tadka,Brazilian,"Seafood, Herbs, Sauce",485,Lunch,Tangy,Nostalgic
+Biryani,Mediterranean,"Milk, Flour, Rice",294,Breakfast,Spicy,Satisfied
+Moussaka,Caribbean,"Sauce, Seafood, Cheese",884,Lunch,Sweet,Excited
+Fried Rice,Korean,"Vegetables, Milk, Sauce",853,Lunch,Savory,Relaxed
+Clam Chowder,African,"Seafood, Sugar, Cheese",778,Dinner,Savory,Excited
+Baklava,Middle Eastern,"Eggs, Milk, Butter",802,Snack,Creamy,Excited
+Paella,Middle Eastern,"Herbs, Eggs, Sugar",249,Snack,Umami,Comforting
+Shawarma,Korean,"Flour, Eggs, Sauce",603,Snack,Creamy,Satisfied
+Biryani,Indian,"Seafood, Butter, Cheese",239,Snack,Tangy,Satisfied
+Tacos,Thai,"Herbs, Rice, Milk",887,Lunch,Creamy,Relaxed
+Tamales,African,"Meat, Seafood, Spices",553,Dinner,Umami,Satisfied
+Tacos,African,"Meat, Sauce, Butter",780,Dinner,Creamy,Nostalgic
+Ceviche,Russian,"Milk, Meat, Sauce",490,Breakfast,Spicy,Satisfied
+Masala Dosa,Brazilian,"Vegetables, Sugar, Meat",615,Lunch,Sweet,Comforting
+Samosa,Brazilian,"Butter, Vegetables, Sauce",524,Snack,Aromatic,Relaxed
+Dim Sum,Middle Eastern,"Sauce, Flour, Herbs",665,Breakfast,Savory,Satisfied
+Baba Ganoush,Middle Eastern,"Eggs, Spices, Sugar",994,Lunch,Umami,Satisfied
+Jollof Rice,Indian,"Cheese, Vegetables, Flour",423,Snack,Tangy,Nostalgic
+Curry Laksa,Thai,"Milk, Eggs, Cheese",961,Breakfast,Creamy,Nostalgic
+Churrasco,Thai,"Eggs, Cheese, Spices",611,Snack,Tangy,Comforting
+Kimchi Stew,Brazilian,"Eggs, Herbs, Rice",884,Dinner,Sweet,Relaxed
+Jollof Rice,Vietnamese,"Flour, Sauce, Cheese",672,Breakfast,Savory,Excited
+Poutine,Brazilian,"Sauce, Meat, Rice",492,Snack,Savory,Relaxed
+Pho,Korean,"Eggs, Vegetables, Sugar",279,Snack,Umami,Happy
+Jollof Rice,Brazilian,"Vegetables, Flour, Herbs",326,Lunch,Umami,Excited
+Shawarma,African,"Meat, Eggs, Milk",734,Snack,Aromatic,Relaxed
+Tacos,Brazilian,"Eggs, Spices, Sauce",496,Lunch,Spicy,Excited
+Arepas,Middle Eastern,"Seafood, Eggs, Meat",417,Dinner,Spicy,Comforting
+Sushi Roll,Vietnamese,"Vegetables, Spices, Sugar",389,Lunch,Savory,Comforting
+Churrasco,Thai,"Butter, Rice, Flour",785,Lunch,Umami,Nostalgic
+Biryani,Caribbean,"Sugar, Flour, Butter",365,Dinner,Umami,Happy
+Moussaka,Brazilian,"Butter, Herbs, Cheese",419,Dinner,Aromatic,Happy
+Sushi Roll,Turkish,"Herbs, Sugar, Vegetables",658,Breakfast,Sweet,Satisfied
+Curry Laksa,Greek,"Milk, Sauce, Seafood",512,Breakfast,Aromatic,Comforting
+Jollof Rice,Russian,"Sugar, Meat, Eggs",834,Dinner,Creamy,Happy
+Chimichanga,Russian,"Milk, Eggs, Rice",325,Breakfast,Umami,Happy
+Clam Chowder,Turkish,"Eggs, Cheese, Sauce",583,Snack,Sweet,Excited
+Pad Thai,Vietnamese,"Seafood, Sauce, Rice",247,Snack,Sweet,Nostalgic
+Dal Tadka,Caribbean,"Cheese, Flour, Milk",661,Snack,Tangy,Satisfied
+Hummus,Mediterranean,"Milk, Sauce, Eggs",262,Breakfast,Savory,Happy
+Hummus,Russian,"Meat, Cheese, Sauce",920,Breakfast,Savory,Excited
+Curry Laksa,Brazilian,"Vegetables, Seafood, Milk",354,Breakfast,Spicy,Excited
+Chimichanga,Middle Eastern,"Butter, Sauce, Rice",604,Dinner,Spicy,Happy
+Chimichanga,African,"Flour, Rice, Sugar",745,Dinner,Savory,Comforting
+Churrasco,Korean,"Sauce, Seafood, Meat",278,Lunch,Creamy,Happy
+Clam Chowder,Vietnamese,"Sugar, Flour, Cheese",598,Breakfast,Umami,Excited
+Gumbo,Middle Eastern,"Herbs, Cheese, Milk",895,Breakfast,Creamy,Nostalgic
+Churrasco,Turkish,"Butter, Spices, Meat",219,Lunch,Spicy,Excited
+Baklava,Greek,"Milk, Sauce, Butter",979,Dinner,Creamy,Comforting
+Gumbo,Turkish,"Eggs, Vegetables, Cheese",990,Snack,Aromatic,Relaxed
+Biryani,Korean,"Vegetables, Seafood, Meat",835,Dinner,Aromatic,Relaxed
+Goulash,Middle Eastern,"Flour, Butter, Spices",740,Snack,Umami,Satisfied
+Dal Tadka,Vietnamese,"Rice, Sauce, Eggs",504,Breakfast,Umami,Excited
+Dim Sum,Middle Eastern,"Eggs, Milk, Seafood",624,Breakfast,Spicy,Happy
+Sushi Roll,Fusion,"Spices, Milk, Seafood",577,Dinner,Tangy,Satisfied
+Laksa,Middle Eastern,"Sugar, Butter, Herbs",344,Snack,Creamy,Happy
+Paella,Korean,"Milk, Spices, Eggs",711,Dinner,Sweet,Nostalgic
+Pad Thai,Turkish,"Milk, Sugar, Sauce",642,Dinner,Aromatic,Happy
+Pasta Alfredo,Caribbean,"Sauce, Rice, Spices",768,Lunch,Umami,Comforting
+Moussaka,Vietnamese,"Milk, Sauce, Meat",794,Snack,Sweet,Nostalgic
+Bibimbap,Mediterranean,"Spices, Milk, Vegetables",947,Dinner,Umami,Comforting
+Clam Chowder,Mediterranean,"Spices, Rice, Vegetables",963,Dinner,Creamy,Happy
+Chimichanga,Turkish,"Cheese, Butter, Vegetables",431,Snack,Aromatic,Happy
+Curry Laksa,African,"Cheese, Herbs, Spices",725,Lunch,Spicy,Satisfied
+Poutine,Middle Eastern,"Butter, Sauce, Milk",700,Breakfast,Sweet,Nostalgic
+Goulash,Middle Eastern,"Flour, Cheese, Sauce",367,Lunch,Umami,Satisfied
+Pasta Alfredo,Thai,"Seafood, Sauce, Eggs",705,Breakfast,Spicy,Happy
+Bobotie,Turkish,"Vegetables, Sauce, Sugar",617,Lunch,Creamy,Relaxed
+Ceviche,Turkish,"Spices, Seafood, Cheese",546,Snack,Savory,Satisfied
+Poutine,Vietnamese,"Vegetables, Butter, Seafood",520,Snack,Creamy,Excited
+Clam Chowder,Middle Eastern,"Rice, Sugar, Herbs",962,Lunch,Umami,Satisfied
+Tacos,Vietnamese,"Sauce, Milk, Vegetables",407,Breakfast,Spicy,Satisfied
+Bibimbap,Thai,"Sugar, Cheese, Seafood",279,Snack,Sweet,Relaxed
+Dal Tadka,Brazilian,"Eggs, Flour, Vegetables",419,Breakfast,Umami,Excited
+Bibimbap,Greek,"Vegetables, Sugar, Cheese",753,Lunch,Aromatic,Excited
+Kebab,Middle Eastern,"Herbs, Milk, Cheese",752,Dinner,Umami,Nostalgic
+Goulash,Brazilian,"Rice, Eggs, Sauce",670,Dinner,Umami,Satisfied
+Ratatouille,Thai,"Rice, Flour, Butter",725,Breakfast,Umami,Relaxed
+Falafel,Middle Eastern,"Milk, Rice, Seafood",818,Lunch,Tangy,Relaxed
+Arepas,Indian,"Flour, Sugar, Sauce",963,Lunch,Aromatic,Nostalgic
+Pasta Alfredo,Russian,"Butter, Herbs, Meat",968,Breakfast,Creamy,Relaxed
+Gumbo,Korean,"Flour, Seafood, Herbs",538,Breakfast,Creamy,Happy
+Kimchi Stew,Thai,"Herbs, Butter, Milk",636,Dinner,Creamy,Satisfied
+Poutine,Korean,"Cheese, Vegetables, Meat",677,Dinner,Savory,Relaxed
+Churrasco,Thai,"Vegetables, Milk, Flour",705,Snack,Sweet,Comforting
+Pad Thai,Vietnamese,"Seafood, Sauce, Butter",222,Lunch,Tangy,Comforting
+Bobotie,African,"Meat, Rice, Seafood",809,Snack,Sweet,Satisfied
+Laksa,Fusion,"Spices, Flour, Eggs",561,Dinner,Savory,Excited
+Poutine,Indian,"Butter, Seafood, Sugar",408,Snack,Umami,Excited
+Pasta Alfredo,Korean,"Cheese, Rice, Spices",449,Lunch,Umami,Happy
+Bibimbap,Vietnamese,"Milk, Spices, Eggs",205,Dinner,Savory,Satisfied
+Rogan Josh,Greek,"Butter, Sauce, Herbs",388,Lunch,Savory,Comforting
+Tandoori Chicken,Fusion,"Eggs, Vegetables, Spices",504,Snack,Creamy,Excited
+Bibimbap,Brazilian,"Flour, Vegetables, Meat",451,Snack,Tangy,Nostalgic
+Pasta Alfredo,Caribbean,"Herbs, Rice, Sauce",883,Lunch,Sweet,Satisfied
+Moussaka,African,"Herbs, Seafood, Butter",555,Breakfast,Savory,Excited
+Baba Ganoush,Korean,"Eggs, Herbs, Spices",249,Dinner,Sweet,Satisfied
+Baba Ganoush,Fusion,"Meat, Cheese, Butter",644,Lunch,Spicy,Excited
+Empanadas,Greek,"Butter, Eggs, Cheese",428,Breakfast,Aromatic,Relaxed
+Tacos,Caribbean,"Sauce, Spices, Flour",570,Breakfast,Sweet,Nostalgic
+Paneer Butter Masala,Greek,"Sauce, Spices, Vegetables",988,Snack,Spicy,Nostalgic
+Dim Sum,Middle Eastern,"Cheese, Flour, Seafood",657,Snack,Spicy,Excited
+Ratatouille,Thai,"Sugar, Vegetables, Sauce",842,Snack,Savory,Excited
+Pad Thai,Greek,"Sauce, Meat, Sugar",836,Dinner,Savory,Happy
+Rogan Josh,Caribbean,"Meat, Herbs, Cheese",412,Breakfast,Creamy,Satisfied
+Gumbo,Fusion,"Sugar, Sauce, Butter",957,Dinner,Sweet,Comforting
+Baklava,Caribbean,"Rice, Seafood, Eggs",350,Snack,Sweet,Relaxed
+Kimchi Stew,Korean,"Butter, Cheese, Sugar",444,Snack,Savory,Excited
+Biryani,Caribbean,"Sauce, Sugar, Spices",506,Lunch,Umami,Comforting
+Samosa,Indian,"Rice, Milk, Spices",758,Snack,Spicy,Happy
+Ceviche,Indian,"Spices, Herbs, Milk",821,Snack,Aromatic,Relaxed
+Falafel,Thai,"Seafood, Eggs, Milk",235,Snack,Savory,Nostalgic
+Dim Sum,Mediterranean,"Sauce, Herbs, Seafood",507,Dinner,Sweet,Nostalgic
+Baba Ganoush,Greek,"Eggs, Spices, Milk",293,Dinner,Tangy,Excited
+Paneer Butter Masala,Russian,"Meat, Cheese, Spices",761,Snack,Tangy,Satisfied
+Empanadas,Turkish,"Sauce, Seafood, Herbs",731,Snack,Umami,Happy
+Paneer Butter Masala,Greek,"Seafood, Flour, Milk",588,Lunch,Sweet,Happy
+Dal Tadka,Korean,"Vegetables, Eggs, Seafood",452,Dinner,Savory,Nostalgic
+Bobotie,Mediterranean,"Sauce, Cheese, Herbs",735,Dinner,Creamy,Satisfied
+Dal Tadka,Korean,"Eggs, Flour, Cheese",670,Breakfast,Tangy,Nostalgic
+Chimichanga,Korean,"Rice, Eggs, Meat",596,Lunch,Spicy,Happy
+Tandoori Chicken,African,"Milk, Sauce, Butter",478,Lunch,Aromatic,Satisfied
+Hummus,Indian,"Milk, Spices, Rice",804,Snack,Aromatic,Satisfied
+Shawarma,Thai,"Herbs, Eggs, Milk",304,Breakfast,Sweet,Nostalgic
+Goulash,Vietnamese,"Herbs, Rice, Milk",772,Dinner,Umami,Excited
+Sushi Roll,Indian,"Butter, Seafood, Vegetables",850,Breakfast,Aromatic,Excited
+Poutine,Brazilian,"Seafood, Eggs, Flour",952,Snack,Umami,Satisfied
+Curry Laksa,Thai,"Herbs, Butter, Milk",935,Dinner,Aromatic,Satisfied
+Tandoori Chicken,Vietnamese,"Milk, Spices, Flour",754,Lunch,Spicy,Satisfied
+Bobotie,Indian,"Milk, Meat, Seafood",237,Breakfast,Savory,Happy
+Masala Dosa,African,"Meat, Seafood, Sauce",416,Breakfast,Aromatic,Excited
+Bobotie,Thai,"Herbs, Meat, Cheese",579,Snack,Sweet,Happy
+Pad Thai,Turkish,"Rice, Seafood, Herbs",816,Snack,Sweet,Nostalgic
+Jollof Rice,Vietnamese,"Vegetables, Sauce, Seafood",254,Breakfast,Sweet,Excited
+Pasta Alfredo,Greek,"Flour, Meat, Herbs",646,Snack,Tangy,Relaxed
+Dal Tadka,Vietnamese,"Meat, Sugar, Eggs",383,Lunch,Spicy,Satisfied
+Moussaka,African,"Herbs, Cheese, Vegetables",220,Lunch,Tangy,Satisfied
+Paella,Turkish,"Cheese, Eggs, Rice",428,Lunch,Tangy,Relaxed
+Falafel,Middle Eastern,"Butter, Sugar, Seafood",206,Breakfast,Tangy,Comforting
+Butter Chicken,Indian,"Sauce, Rice, Milk",863,Dinner,Spicy,Satisfied
+Bobotie,African,"Seafood, Milk, Cheese",915,Dinner,Creamy,Comforting
+Masala Dosa,Mediterranean,"Seafood, Eggs, Milk",730,Snack,Savory,Excited
+Sushi Roll,Vietnamese,"Cheese, Spices, Butter",673,Lunch,Umami,Nostalgic
+Samosa,Greek,"Spices, Flour, Sauce",852,Breakfast,Sweet,Satisfied
+Rogan Josh,Brazilian,"Cheese, Herbs, Butter",424,Lunch,Tangy,Happy
+Paella,Indian,"Sauce, Milk, Sugar",568,Breakfast,Aromatic,Satisfied
+Hummus,Greek,"Rice, Flour, Cheese",855,Dinner,Spicy,Satisfied
+Biryani,Russian,"Flour, Sauce, Seafood",697,Lunch,Umami,Relaxed
+Hummus,Fusion,"Sauce, Rice, Seafood",630,Dinner,Savory,Satisfied
+Sushi Roll,Thai,"Sugar, Eggs, Rice",868,Breakfast,Tangy,Satisfied
+Pho,Fusion,"Sugar, Vegetables, Milk",343,Dinner,Sweet,Nostalgic
+Dim Sum,Brazilian,"Seafood, Milk, Sugar",310,Dinner,Spicy,Happy
+Peking Duck,Greek,"Flour, Vegetables, Herbs",448,Dinner,Aromatic,Happy
+Pad Thai,Middle Eastern,"Sugar, Flour, Butter",830,Breakfast,Creamy,Relaxed
+Pad Thai,Fusion,"Herbs, Cheese, Butter",306,Breakfast,Savory,Satisfied
+Paella,Mediterranean,"Sauce, Flour, Spices",901,Snack,Umami,Relaxed
+Baklava,Russian,"Sugar, Seafood, Cheese",421,Snack,Creamy,Nostalgic
+Masala Dosa,Caribbean,"Milk, Rice, Sugar",474,Snack,Umami,Relaxed
+Goulash,Vietnamese,"Meat, Spices, Rice",889,Dinner,Sweet,Nostalgic
+Masala Dosa,Turkish,"Vegetables, Seafood, Flour",377,Breakfast,Savory,Satisfied
+Falafel,Greek,"Vegetables, Spices, Flour",839,Lunch,Umami,Comforting
+Gumbo,Turkish,"Meat, Butter, Cheese",282,Dinner,Sweet,Excited
+Falafel,Greek,"Sugar, Seafood, Flour",887,Breakfast,Aromatic,Relaxed
+Peking Duck,Korean,"Sugar, Butter, Rice",464,Dinner,Spicy,Nostalgic
+Sushi Roll,Middle Eastern,"Seafood, Rice, Meat",311,Lunch,Creamy,Happy
+Laksa,Greek,"Meat, Spices, Flour",578,Dinner,Creamy,Happy
+Jollof Rice,Middle Eastern,"Butter, Seafood, Sauce",375,Breakfast,Umami,Relaxed
+Butter Chicken,Indian,"Herbs, Eggs, Sugar",648,Snack,Tangy,Happy
+Pad Thai,Vietnamese,"Vegetables, Herbs, Rice",213,Lunch,Tangy,Comforting
+Bobotie,Russian,"Sauce, Eggs, Meat",779,Lunch,Spicy,Relaxed
+Sushi Roll,Fusion,"Meat, Butter, Sugar",254,Snack,Savory,Satisfied
+Pho,Indian,"Meat, Flour, Butter",260,Breakfast,Spicy,Comforting
+Curry Laksa,Korean,"Eggs, Seafood, Herbs",634,Dinner,Creamy,Satisfied
+Goulash,Fusion,"Seafood, Butter, Eggs",641,Breakfast,Savory,Happy
+Sushi Roll,Indian,"Cheese, Rice, Spices",887,Breakfast,Sweet,Relaxed
+Laksa,African,"Herbs, Flour, Rice",212,Breakfast,Aromatic,Excited
+Tamales,African,"Herbs, Sauce, Sugar",337,Lunch,Tangy,Nostalgic
+Sushi Roll,Middle Eastern,"Sugar, Butter, Spices",272,Snack,Savory,Comforting
+Dim Sum,Caribbean,"Sauce, Eggs, Butter",327,Snack,Aromatic,Comforting
+Kebab,Korean,"Vegetables, Flour, Rice",562,Snack,Umami,Excited
+Paella,Brazilian,"Herbs, Seafood, Sugar",734,Lunch,Creamy,Relaxed
+Dal Tadka,Turkish,"Spices, Rice, Herbs",471,Lunch,Umami,Satisfied
+Paneer Butter Masala,African,"Seafood, Milk, Spices",916,Snack,Aromatic,Relaxed
+Tandoori Chicken,Korean,"Spices, Sugar, Eggs",421,Breakfast,Tangy,Nostalgic
+Kimchi Stew,Mediterranean,"Spices, Vegetables, Butter",842,Snack,Umami,Satisfied
+Samosa,Turkish,"Meat, Flour, Cheese",661,Snack,Tangy,Excited
+Dal Tadka,Indian,"Spices, Eggs, Sugar",632,Dinner,Umami,Satisfied
+Shawarma,Caribbean,"Seafood, Cheese, Sugar",826,Lunch,Sweet,Relaxed
+Kebab,Fusion,"Milk, Rice, Sugar",447,Snack,Spicy,Satisfied
+Bobotie,Caribbean,"Flour, Sugar, Cheese",356,Snack,Tangy,Relaxed
+Churrasco,Middle Eastern,"Sugar, Flour, Herbs",339,Breakfast,Umami,Relaxed
+Chimichanga,Korean,"Flour, Butter, Sugar",510,Lunch,Savory,Excited
+Arepas,Vietnamese,"Rice, Vegetables, Cheese",598,Snack,Spicy,Excited
+Tacos,Thai,"Vegetables, Milk, Spices",624,Snack,Creamy,Relaxed
+Miso Soup,Greek,"Milk, Seafood, Spices",694,Lunch,Creamy,Relaxed
+Churrasco,Fusion,"Seafood, Rice, Meat",442,Snack,Spicy,Comforting
+Paneer Butter Masala,Caribbean,"Rice, Eggs, Cheese",733,Lunch,Spicy,Comforting
+Churrasco,Caribbean,"Spices, Rice, Seafood",493,Breakfast,Spicy,Comforting
+Curry Laksa,Fusion,"Butter, Vegetables, Sugar",593,Dinner,Savory,Happy
+Arepas,Korean,"Seafood, Herbs, Vegetables",332,Lunch,Tangy,Satisfied
+Biryani,African,"Rice, Sugar, Sauce",737,Snack,Savory,Relaxed
+Ratatouille,Turkish,"Flour, Herbs, Butter",641,Breakfast,Spicy,Relaxed
+Miso Soup,Middle Eastern,"Flour, Sugar, Cheese",252,Breakfast,Umami,Happy
+Paella,Middle Eastern,"Milk, Meat, Eggs",368,Lunch,Spicy,Relaxed
+Paella,Fusion,"Meat, Butter, Milk",567,Dinner,Sweet,Comforting
+Dal Tadka,African,"Vegetables, Butter, Rice",343,Breakfast,Creamy,Comforting
+Curry Laksa,Brazilian,"Sauce, Vegetables, Meat",335,Lunch,Spicy,Happy
+Laksa,Thai,"Cheese, Herbs, Spices",347,Lunch,Spicy,Relaxed
+Pasta Alfredo,Greek,"Eggs, Butter, Spices",511,Snack,Creamy,Happy
+Pasta Alfredo,Fusion,"Flour, Rice, Eggs",331,Snack,Creamy,Satisfied
+Shawarma,Vietnamese,"Rice, Sugar, Milk",287,Lunch,Aromatic,Excited
+Kebab,Vietnamese,"Rice, Flour, Spices",556,Dinner,Spicy,Comforting
+Pad Thai,African,"Cheese, Butter, Vegetables",303,Dinner,Savory,Excited
+Ratatouille,Turkish,"Cheese, Herbs, Rice",712,Snack,Aromatic,Nostalgic
+Falafel,Brazilian,"Milk, Butter, Flour",223,Breakfast,Sweet,Happy
+Tandoori Chicken,African,"Herbs, Sauce, Cheese",825,Lunch,Savory,Nostalgic
+Curry Laksa,Russian,"Herbs, Cheese, Eggs",757,Breakfast,Tangy,Happy
+Poutine,Fusion,"Cheese, Rice, Vegetables",421,Lunch,Tangy,Nostalgic
+Dal Tadka,Mediterranean,"Seafood, Eggs, Sugar",213,Breakfast,Creamy,Excited
+Kebab,Mediterranean,"Spices, Sauce, Butter",694,Dinner,Tangy,Happy
+Baklava,Fusion,"Rice, Flour, Sugar",555,Lunch,Creamy,Comforting
+Empanadas,Turkish,"Spices, Sugar, Flour",393,Lunch,Aromatic,Relaxed
+Bibimbap,Mediterranean,"Rice, Cheese, Meat",572,Lunch,Creamy,Relaxed
+Bibimbap,Brazilian,"Seafood, Sauce, Cheese",650,Lunch,Tangy,Relaxed
+Pad Thai,Caribbean,"Eggs, Rice, Flour",684,Snack,Spicy,Happy
+Rogan Josh,Turkish,"Sugar, Flour, Butter",606,Snack,Savory,Nostalgic
+Kebab,Korean,"Sauce, Flour, Sugar",960,Snack,Savory,Satisfied
+Pad Thai,Vietnamese,"Milk, Seafood, Rice",954,Breakfast,Savory,Nostalgic
+Tandoori Chicken,Caribbean,"Meat, Cheese, Eggs",354,Lunch,Savory,Nostalgic
+Fried Rice,Russian,"Rice, Flour, Cheese",952,Breakfast,Spicy,Relaxed
+Falafel,Russian,"Cheese, Rice, Vegetables",937,Snack,Creamy,Happy
+Poutine,African,"Vegetables, Flour, Spices",426,Dinner,Aromatic,Relaxed
+Clam Chowder,Fusion,"Seafood, Meat, Butter",774,Dinner,Savory,Happy
+Dim Sum,African,"Butter, Sauce, Seafood",316,Snack,Creamy,Comforting
+Bibimbap,Korean,"Cheese, Herbs, Meat",340,Breakfast,Savory,Satisfied
+Masala Dosa,Greek,"Milk, Cheese, Herbs",934,Lunch,Spicy,Relaxed
+Rogan Josh,Turkish,"Rice, Vegetables, Cheese",852,Lunch,Umami,Relaxed
+Tamales,Brazilian,"Sauce, Herbs, Flour",298,Lunch,Creamy,Satisfied
+Bibimbap,Greek,"Herbs, Butter, Sauce",447,Snack,Umami,Satisfied
+Tacos,Brazilian,"Sugar, Sauce, Flour",597,Dinner,Creamy,Nostalgic
+Tamales,Russian,"Butter, Meat, Vegetables",978,Snack,Sweet,Excited
+Masala Dosa,Thai,"Sugar, Meat, Milk",274,Dinner,Savory,Relaxed
+Paella,African,"Rice, Seafood, Eggs",502,Breakfast,Aromatic,Happy
+Moussaka,Mediterranean,"Cheese, Milk, Herbs",402,Breakfast,Umami,Satisfied
+Kimchi Stew,Russian,"Butter, Spices, Sugar",543,Breakfast,Sweet,Excited
+Tacos,Korean,"Butter, Meat, Seafood",531,Snack,Umami,Happy
+Laksa,Brazilian,"Sauce, Meat, Eggs",533,Dinner,Sweet,Satisfied
+Miso Soup,Thai,"Butter, Sauce, Rice",369,Dinner,Aromatic,Excited
+Paella,Middle Eastern,"Vegetables, Flour, Sugar",414,Dinner,Sweet,Nostalgic
+Pasta Alfredo,Korean,"Rice, Butter, Flour",549,Breakfast,Aromatic,Comforting
+Arepas,Mediterranean,"Flour, Butter, Spices",284,Lunch,Savory,Happy
+Masala Dosa,Caribbean,"Eggs, Cheese, Vegetables",776,Lunch,Tangy,Relaxed
+Paneer Butter Masala,Turkish,"Spices, Flour, Seafood",954,Breakfast,Sweet,Satisfied
+Fried Rice,Fusion,"Vegetables, Sugar, Eggs",382,Lunch,Creamy,Comforting
+Tacos,Korean,"Cheese, Flour, Meat",914,Breakfast,Creamy,Excited
+Fried Rice,Vietnamese,"Spices, Seafood, Eggs",662,Lunch,Tangy,Satisfied
+Clam Chowder,Korean,"Sauce, Meat, Butter",787,Breakfast,Savory,Satisfied
+Kebab,Mediterranean,"Seafood, Spices, Flour",288,Breakfast,Sweet,Happy
+Ceviche,Korean,"Rice, Sauce, Eggs",204,Snack,Tangy,Comforting
+Pho,Brazilian,"Vegetables, Butter, Rice",535,Breakfast,Aromatic,Relaxed
+Ceviche,Turkish,"Milk, Butter, Cheese",307,Dinner,Creamy,Nostalgic
+Pad Thai,Middle Eastern,"Seafood, Vegetables, Cheese",896,Dinner,Spicy,Excited
+Shawarma,Thai,"Cheese, Rice, Eggs",912,Breakfast,Umami,Nostalgic
+Chimichanga,Indian,"Sauce, Meat, Flour",279,Lunch,Sweet,Relaxed
+Paneer Butter Masala,Caribbean,"Vegetables, Spices, Meat",668,Snack,Savory,Relaxed
+Pad Thai,African,"Sauce, Cheese, Spices",767,Breakfast,Sweet,Satisfied
+Miso Soup,Fusion,"Seafood, Vegetables, Herbs",423,Breakfast,Aromatic,Nostalgic
+Masala Dosa,Brazilian,"Butter, Meat, Flour",434,Dinner,Tangy,Nostalgic
+Falafel,Korean,"Flour, Seafood, Herbs",812,Dinner,Aromatic,Nostalgic
+Paneer Butter Masala,Turkish,"Spices, Cheese, Seafood",493,Breakfast,Sweet,Relaxed
+Fried Rice,Russian,"Milk, Seafood, Cheese",809,Breakfast,Tangy,Happy
+Shawarma,Russian,"Spices, Sugar, Milk",219,Lunch,Tangy,Relaxed
+Rogan Josh,Thai,"Milk, Spices, Cheese",344,Dinner,Umami,Satisfied
+Tacos,Greek,"Sauce, Herbs, Cheese",516,Breakfast,Aromatic,Nostalgic
+Fried Rice,Middle Eastern,"Seafood, Herbs, Sauce",487,Lunch,Tangy,Nostalgic
+Paella,Korean,"Eggs, Seafood, Milk",380,Breakfast,Creamy,Happy
+Baklava,Indian,"Cheese, Vegetables, Flour",349,Lunch,Savory,Relaxed
+Pasta Alfredo,Brazilian,"Butter, Milk, Seafood",245,Dinner,Sweet,Relaxed
+Tandoori Chicken,Greek,"Rice, Milk, Sugar",891,Snack,Spicy,Comforting
+Clam Chowder,Vietnamese,"Sauce, Eggs, Butter",840,Breakfast,Aromatic,Happy
+Pad Thai,Mediterranean,"Eggs, Spices, Butter",768,Breakfast,Creamy,Relaxed
+Tacos,Indian,"Vegetables, Butter, Eggs",343,Lunch,Savory,Excited
+Hummus,Mediterranean,"Flour, Spices, Sugar",463,Snack,Umami,Comforting
+Poutine,Korean,"Seafood, Milk, Sugar",670,Lunch,Aromatic,Excited
+Curry Laksa,African,"Milk, Spices, Seafood",754,Breakfast,Spicy,Excited
+Bibimbap,Mediterranean,"Milk, Seafood, Rice",905,Breakfast,Umami,Nostalgic
+Dim Sum,Turkish,"Meat, Spices, Herbs",947,Breakfast,Tangy,Happy
+Gumbo,Turkish,"Flour, Seafood, Cheese",207,Breakfast,Sweet,Satisfied
+Clam Chowder,Mediterranean,"Herbs, Flour, Butter",492,Snack,Creamy,Excited
+Tandoori Chicken,Turkish,"Herbs, Meat, Spices",231,Lunch,Creamy,Satisfied
+Tacos,Greek,"Sauce, Rice, Eggs",492,Dinner,Umami,Nostalgic
+Miso Soup,Caribbean,"Cheese, Milk, Meat",780,Breakfast,Tangy,Happy
+Tamales,Russian,"Eggs, Milk, Flour",317,Breakfast,Sweet,Nostalgic
+Paella,Brazilian,"Herbs, Vegetables, Seafood",640,Snack,Sweet,Comforting
+Peking Duck,Fusion,"Sugar, Milk, Vegetables",551,Lunch,Spicy,Relaxed
+Fried Rice,Russian,"Rice, Flour, Seafood",531,Dinner,Tangy,Happy
+Miso Soup,Fusion,"Spices, Sugar, Milk",973,Breakfast,Creamy,Relaxed
+Kimchi Stew,Thai,"Spices, Seafood, Rice",460,Breakfast,Aromatic,Nostalgic
+Arepas,Brazilian,"Vegetables, Milk, Flour",812,Lunch,Savory,Excited
+Ratatouille,Fusion,"Seafood, Flour, Rice",900,Snack,Aromatic,Nostalgic
+Tacos,Vietnamese,"Milk, Sugar, Butter",604,Dinner,Tangy,Satisfied
+Butter Chicken,Mediterranean,"Spices, Flour, Sugar",633,Dinner,Spicy,Excited
+Gumbo,Brazilian,"Flour, Butter, Seafood",574,Snack,Sweet,Satisfied
+Churrasco,Indian,"Flour, Rice, Spices",756,Breakfast,Sweet,Nostalgic
+Ceviche,African,"Rice, Sauce, Sugar",941,Dinner,Aromatic,Nostalgic
+Curry Laksa,Turkish,"Butter, Rice, Milk",379,Breakfast,Creamy,Happy
+Dal Tadka,African,"Milk, Rice, Spices",871,Breakfast,Aromatic,Excited
+Empanadas,Middle Eastern,"Meat, Cheese, Sugar",578,Dinner,Spicy,Comforting
+Bibimbap,Russian,"Rice, Flour, Butter",714,Breakfast,Sweet,Happy
+Kebab,Middle Eastern,"Spices, Vegetables, Flour",526,Breakfast,Aromatic,Comforting
+Curry Laksa,Turkish,"Vegetables, Sugar, Milk",657,Snack,Sweet,Nostalgic
+Miso Soup,Middle Eastern,"Sugar, Sauce, Rice",832,Breakfast,Sweet,Relaxed
+Biryani,Korean,"Sugar, Cheese, Meat",997,Snack,Sweet,Comforting
+Clam Chowder,Russian,"Eggs, Rice, Meat",312,Breakfast,Spicy,Comforting
+Tacos,Brazilian,"Cheese, Meat, Herbs",302,Dinner,Sweet,Relaxed
+Jollof Rice,African,"Vegetables, Butter, Seafood",298,Lunch,Spicy,Satisfied
+Poutine,Thai,"Rice, Sugar, Sauce",671,Lunch,Creamy,Nostalgic
+Clam Chowder,Indian,"Flour, Sugar, Milk",521,Dinner,Spicy,Relaxed
+Paneer Butter Masala,Thai,"Milk, Butter, Eggs",414,Breakfast,Tangy,Relaxed
+Pasta Alfredo,African,"Milk, Eggs, Cheese",978,Breakfast,Savory,Satisfied
+Hummus,Fusion,"Rice, Vegetables, Flour",425,Lunch,Sweet,Excited
+Pho,Fusion,"Flour, Herbs, Milk",746,Lunch,Creamy,Relaxed
+Masala Dosa,Turkish,"Flour, Butter, Vegetables",974,Lunch,Savory,Relaxed
+Pho,Greek,"Sauce, Milk, Butter",947,Lunch,Sweet,Nostalgic
+Arepas,Caribbean,"Seafood, Sauce, Vegetables",612,Breakfast,Tangy,Relaxed
+Baba Ganoush,Turkish,"Eggs, Herbs, Vegetables",489,Snack,Tangy,Relaxed
+Curry Laksa,Brazilian,"Cheese, Butter, Vegetables",988,Breakfast,Spicy,Nostalgic
+Bobotie,Fusion,"Cheese, Sauce, Herbs",596,Dinner,Creamy,Satisfied
+Miso Soup,Vietnamese,"Sauce, Seafood, Rice",603,Lunch,Savory,Excited
+Masala Dosa,African,"Herbs, Sauce, Vegetables",396,Dinner,Spicy,Satisfied
+Moussaka,Turkish,"Vegetables, Eggs, Meat",448,Snack,Umami,Comforting
+Shawarma,Middle Eastern,"Sugar, Meat, Seafood",831,Dinner,Creamy,Happy
+Baba Ganoush,Mediterranean,"Sauce, Spices, Sugar",524,Snack,Aromatic,Excited
+Ceviche,African,"Sugar, Meat, Seafood",502,Dinner,Umami,Excited
+Arepas,African,"Seafood, Eggs, Herbs",565,Snack,Umami,Nostalgic
+Bobotie,Greek,"Butter, Milk, Seafood",436,Lunch,Tangy,Relaxed
+Kebab,Fusion,"Flour, Seafood, Cheese",777,Breakfast,Savory,Excited
+Ratatouille,Caribbean,"Sauce, Rice, Meat",506,Snack,Savory,Satisfied
+Dal Tadka,Turkish,"Vegetables, Cheese, Sauce",629,Snack,Tangy,Happy
+Empanadas,Fusion,"Milk, Butter, Eggs",805,Lunch,Sweet,Comforting
+Baklava,Greek,"Butter, Flour, Herbs",800,Dinner,Umami,Happy
+Masala Dosa,Russian,"Rice, Sugar, Flour",282,Breakfast,Savory,Excited
+Arepas,Korean,"Meat, Sugar, Cheese",823,Dinner,Creamy,Nostalgic
+Kebab,Greek,"Cheese, Eggs, Seafood",715,Breakfast,Tangy,Excited
+Paella,Caribbean,"Sauce, Herbs, Rice",210,Lunch,Sweet,Comforting
+Biryani,Korean,"Seafood, Sugar, Herbs",506,Snack,Creamy,Happy
+Dim Sum,Indian,"Eggs, Spices, Seafood",241,Lunch,Creamy,Relaxed
+Jollof Rice,Fusion,"Flour, Butter, Milk",345,Breakfast,Creamy,Satisfied
+Pho,Greek,"Eggs, Seafood, Vegetables",483,Lunch,Umami,Relaxed
+Ceviche,Korean,"Seafood, Herbs, Milk",655,Dinner,Aromatic,Nostalgic
+Pad Thai,Middle Eastern,"Sauce, Sugar, Spices",565,Breakfast,Savory,Satisfied
+Clam Chowder,Middle Eastern,"Cheese, Sugar, Meat",584,Breakfast,Tangy,Excited
+Kebab,Fusion,"Milk, Seafood, Eggs",760,Snack,Aromatic,Nostalgic
+Tandoori Chicken,Middle Eastern,"Flour, Vegetables, Butter",739,Breakfast,Creamy,Relaxed
+Ratatouille,Greek,"Milk, Vegetables, Cheese",238,Dinner,Tangy,Comforting
+Baba Ganoush,Russian,"Spices, Sugar, Butter",374,Snack,Creamy,Happy
+Samosa,Middle Eastern,"Herbs, Meat, Sugar",242,Breakfast,Creamy,Happy
+Bibimbap,Russian,"Sugar, Butter, Milk",271,Dinner,Savory,Comforting
+Biryani,Greek,"Vegetables, Meat, Sauce",700,Breakfast,Sweet,Excited
+Laksa,Thai,"Seafood, Sugar, Milk",672,Dinner,Tangy,Excited
+Paella,Vietnamese,"Butter, Sauce, Vegetables",342,Snack,Sweet,Happy
+Clam Chowder,Caribbean,"Seafood, Cheese, Herbs",206,Breakfast,Tangy,Comforting
+Samosa,Russian,"Spices, Butter, Flour",912,Snack,Tangy,Relaxed
+Peking Duck,Vietnamese,"Eggs, Vegetables, Flour",442,Dinner,Creamy,Excited
+Rogan Josh,Turkish,"Rice, Spices, Sauce",916,Snack,Sweet,Relaxed
+Tandoori Chicken,Korean,"Butter, Milk, Sugar",580,Snack,Spicy,Satisfied
+Falafel,Turkish,"Cheese, Rice, Spices",714,Lunch,Umami,Satisfied
+Moussaka,Brazilian,"Flour, Spices, Milk",385,Snack,Spicy,Nostalgic
+Tamales,Korean,"Butter, Sugar, Milk",473,Snack,Savory,Relaxed
+Fried Rice,Turkish,"Rice, Herbs, Cheese",741,Dinner,Spicy,Nostalgic
+Gumbo,Middle Eastern,"Cheese, Rice, Spices",298,Snack,Spicy,Relaxed
+Curry Laksa,Mediterranean,"Eggs, Sugar, Sauce",1000,Lunch,Tangy,Happy
+Ratatouille,Greek,"Sauce, Meat, Seafood",447,Snack,Umami,Relaxed
+Gumbo,Russian,"Spices, Eggs, Sugar",468,Snack,Sweet,Nostalgic
+Kimchi Stew,Mediterranean,"Cheese, Sugar, Herbs",217,Snack,Spicy,Excited
+Sushi Roll,Thai,"Herbs, Cheese, Rice",347,Breakfast,Sweet,Nostalgic
+Kimchi Stew,African,"Rice, Herbs, Butter",267,Dinner,Aromatic,Relaxed
+Biryani,Fusion,"Sauce, Butter, Vegetables",697,Lunch,Umami,Happy
+Hummus,Caribbean,"Spices, Milk, Cheese",202,Lunch,Spicy,Relaxed
+Laksa,Greek,"Vegetables, Herbs, Sugar",470,Snack,Savory,Comforting
+Poutine,Greek,"Seafood, Flour, Rice",739,Breakfast,Aromatic,Happy
+Miso Soup,Indian,"Flour, Rice, Seafood",346,Snack,Tangy,Comforting
+Rogan Josh,Middle Eastern,"Herbs, Spices, Flour",524,Snack,Aromatic,Comforting
+Gumbo,Mediterranean,"Eggs, Meat, Spices",617,Snack,Tangy,Comforting
+Dal Tadka,Brazilian,"Spices, Sugar, Herbs",993,Lunch,Savory,Comforting
+Falafel,Indian,"Herbs, Cheese, Milk",358,Lunch,Spicy,Comforting
+Paneer Butter Masala,Caribbean,"Spices, Butter, Meat",923,Breakfast,Creamy,Satisfied
+Clam Chowder,Middle Eastern,"Herbs, Milk, Eggs",724,Lunch,Sweet,Excited
+Arepas,Thai,"Spices, Milk, Eggs",205,Breakfast,Spicy,Comforting
+Paneer Butter Masala,Vietnamese,"Herbs, Sugar, Butter",735,Dinner,Savory,Nostalgic
+Bobotie,Mediterranean,"Herbs, Butter, Milk",941,Dinner,Savory,Excited
+Kebab,Indian,"Herbs, Seafood, Rice",717,Lunch,Tangy,Relaxed
+Shawarma,Thai,"Butter, Eggs, Meat",563,Dinner,Spicy,Happy
+Curry Laksa,Middle Eastern,"Spices, Rice, Vegetables",987,Breakfast,Creamy,Comforting
+Samosa,Greek,"Milk, Spices, Sauce",283,Dinner,Umami,Excited
+Falafel,African,"Vegetables, Flour, Cheese",944,Dinner,Creamy,Nostalgic
+Fried Rice,Korean,"Milk, Rice, Herbs",321,Breakfast,Aromatic,Nostalgic
+Butter Chicken,Caribbean,"Cheese, Milk, Sugar",461,Snack,Aromatic,Satisfied
+Clam Chowder,Vietnamese,"Sauce, Butter, Milk",212,Lunch,Savory,Comforting
+Paneer Butter Masala,Indian,"Vegetables, Cheese, Meat",868,Lunch,Aromatic,Happy
+Baba Ganoush,Korean,"Seafood, Flour, Rice",355,Snack,Spicy,Happy
+Sushi Roll,Turkish,"Meat, Sugar, Flour",651,Snack,Tangy,Happy
+Churrasco,Fusion,"Seafood, Eggs, Spices",911,Snack,Creamy,Satisfied
+Biryani,Fusion,"Rice, Butter, Herbs",491,Breakfast,Sweet,Happy
+Butter Chicken,Vietnamese,"Milk, Butter, Sugar",498,Dinner,Tangy,Satisfied
+Tamales,Caribbean,"Herbs, Sauce, Butter",526,Breakfast,Tangy,Nostalgic
+Pasta Alfredo,Mediterranean,"Spices, Eggs, Herbs",865,Lunch,Spicy,Nostalgic
+Shawarma,Middle Eastern,"Butter, Sugar, Herbs",569,Breakfast,Tangy,Nostalgic
+Kebab,Caribbean,"Milk, Meat, Spices",556,Dinner,Umami,Excited
+Biryani,Brazilian,"Sauce, Milk, Cheese",469,Lunch,Tangy,Happy
+Arepas,Fusion,"Rice, Butter, Flour",950,Lunch,Spicy,Comforting
+Pasta Alfredo,Brazilian,"Seafood, Cheese, Sugar",456,Dinner,Sweet,Excited
+Churrasco,Mediterranean,"Sauce, Meat, Cheese",444,Lunch,Tangy,Comforting
+Samosa,Korean,"Herbs, Eggs, Sugar",739,Dinner,Tangy,Comforting
+Peking Duck,Greek,"Vegetables, Sauce, Sugar",306,Dinner,Creamy,Nostalgic
+Churrasco,Caribbean,"Flour, Cheese, Eggs",289,Breakfast,Creamy,Relaxed
+Goulash,Russian,"Herbs, Seafood, Butter",593,Breakfast,Creamy,Relaxed
+Dim Sum,Vietnamese,"Meat, Vegetables, Sauce",223,Snack,Sweet,Excited
+Biryani,Korean,"Sauce, Cheese, Eggs",531,Breakfast,Umami,Comforting
+Pho,Korean,"Spices, Rice, Cheese",876,Breakfast,Aromatic,Excited
+Hummus,Middle Eastern,"Meat, Herbs, Flour",918,Snack,Tangy,Relaxed
+Paneer Butter Masala,Russian,"Meat, Flour, Rice",981,Breakfast,Sweet,Satisfied
+Paella,Caribbean,"Cheese, Milk, Sugar",551,Breakfast,Spicy,Satisfied
+Pho,Brazilian,"Eggs, Milk, Herbs",719,Snack,Sweet,Satisfied
+Hummus,Russian,"Meat, Milk, Sauce",737,Lunch,Savory,Satisfied
+Jollof Rice,Caribbean,"Herbs, Spices, Flour",596,Lunch,Umami,Satisfied
+Paneer Butter Masala,Korean,"Meat, Sugar, Sauce",947,Dinner,Spicy,Relaxed
+Poutine,Indian,"Seafood, Milk, Sugar",303,Breakfast,Savory,Satisfied
+Arepas,Thai,"Eggs, Meat, Spices",786,Dinner,Creamy,Relaxed
+Hummus,Fusion,"Meat, Milk, Sauce",485,Dinner,Sweet,Comforting
+Paella,Indian,"Herbs, Sugar, Milk",475,Breakfast,Spicy,Happy
+Peking Duck,Brazilian,"Rice, Spices, Sauce",597,Lunch,Sweet,Relaxed
+Masala Dosa,Greek,"Sugar, Seafood, Butter",663,Snack,Creamy,Relaxed
+Peking Duck,Turkish,"Meat, Sugar, Sauce",846,Dinner,Spicy,Satisfied
+Chimichanga,Fusion,"Sauce, Seafood, Flour",309,Lunch,Creamy,Comforting
+Arepas,Russian,"Sauce, Herbs, Eggs",913,Lunch,Creamy,Excited
+Fried Rice,Indian,"Spices, Flour, Seafood",696,Lunch,Spicy,Relaxed
+Butter Chicken,Korean,"Seafood, Cheese, Vegetables",203,Lunch,Creamy,Happy
+Butter Chicken,Thai,"Eggs, Rice, Flour",297,Lunch,Spicy,Satisfied
+Chimichanga,Middle Eastern,"Sugar, Flour, Milk",686,Snack,Savory,Nostalgic
+Jollof Rice,Greek,"Butter, Meat, Vegetables",207,Lunch,Sweet,Excited
+Falafel,Thai,"Spices, Vegetables, Eggs",569,Snack,Sweet,Excited
+Fried Rice,Brazilian,"Rice, Cheese, Milk",853,Dinner,Creamy,Satisfied
+Chimichanga,Mediterranean,"Flour, Spices, Butter",479,Breakfast,Umami,Comforting
+Bibimbap,Vietnamese,"Herbs, Cheese, Spices",766,Breakfast,Aromatic,Relaxed
+Peking Duck,African,"Cheese, Spices, Herbs",940,Snack,Umami,Satisfied
+Rogan Josh,Thai,"Butter, Vegetables, Spices",469,Dinner,Spicy,Relaxed
+Baba Ganoush,Fusion,"Milk, Meat, Flour",910,Breakfast,Creamy,Relaxed
+Gumbo,Mediterranean,"Herbs, Sauce, Milk",533,Dinner,Tangy,Excited
+Baba Ganoush,Fusion,"Sauce, Butter, Meat",414,Dinner,Sweet,Relaxed
+Bibimbap,Caribbean,"Spices, Seafood, Eggs",693,Dinner,Umami,Happy
+Pasta Alfredo,Russian,"Sugar, Flour, Spices",726,Lunch,Sweet,Relaxed
+Peking Duck,Brazilian,"Vegetables, Rice, Seafood",817,Breakfast,Aromatic,Happy
+Pasta Alfredo,Turkish,"Flour, Milk, Seafood",999,Breakfast,Spicy,Comforting
+Goulash,Korean,"Seafood, Sauce, Butter",634,Breakfast,Spicy,Happy
+Churrasco,Korean,"Sugar, Seafood, Meat",905,Breakfast,Spicy,Relaxed
+Goulash,Indian,"Sugar, Herbs, Meat",861,Breakfast,Creamy,Relaxed
+Fried Rice,Mediterranean,"Spices, Herbs, Rice",872,Snack,Aromatic,Satisfied
+Curry Laksa,Indian,"Butter, Eggs, Meat",803,Lunch,Sweet,Excited
+Pasta Alfredo,Vietnamese,"Rice, Cheese, Sauce",898,Snack,Umami,Comforting
+Butter Chicken,Caribbean,"Sugar, Meat, Eggs",479,Breakfast,Savory,Satisfied
+Gumbo,Fusion,"Sauce, Cheese, Flour",861,Lunch,Creamy,Comforting
+Pasta Alfredo,African,"Sauce, Spices, Butter",807,Snack,Umami,Nostalgic
+Butter Chicken,Greek,"Seafood, Herbs, Vegetables",855,Dinner,Creamy,Comforting
+Poutine,Thai,"Vegetables, Milk, Herbs",515,Breakfast,Spicy,Happy
+Curry Laksa,Thai,"Spices, Meat, Sugar",657,Snack,Aromatic,Excited
+Moussaka,Korean,"Eggs, Sugar, Rice",343,Snack,Aromatic,Comforting
+Kimchi Stew,Fusion,"Flour, Sugar, Eggs",589,Snack,Savory,Satisfied
+Laksa,Brazilian,"Spices, Sugar, Sauce",212,Lunch,Umami,Comforting
+Curry Laksa,Indian,"Rice, Meat, Butter",890,Snack,Aromatic,Happy
+Fried Rice,Mediterranean,"Cheese, Meat, Sauce",817,Lunch,Spicy,Comforting
+Ratatouille,Vietnamese,"Milk, Seafood, Meat",650,Dinner,Sweet,Excited
+Laksa,Vietnamese,"Sauce, Herbs, Meat",463,Snack,Tangy,Satisfied
+Empanadas,Caribbean,"Rice, Cheese, Spices",381,Dinner,Creamy,Comforting
+Arepas,Caribbean,"Eggs, Milk, Cheese",479,Snack,Tangy,Excited
+Biryani,Thai,"Sugar, Meat, Milk",332,Breakfast,Savory,Excited
+Empanadas,Thai,"Seafood, Spices, Rice",391,Dinner,Sweet,Satisfied
+Dal Tadka,Fusion,"Flour, Meat, Vegetables",877,Lunch,Savory,Satisfied
+Miso Soup,Thai,"Seafood, Meat, Sugar",928,Dinner,Tangy,Satisfied
+Tandoori Chicken,Greek,"Seafood, Butter, Rice",940,Dinner,Creamy,Excited
+Empanadas,Middle Eastern,"Flour, Herbs, Rice",551,Breakfast,Aromatic,Happy
+Chimichanga,Turkish,"Sauce, Herbs, Cheese",612,Dinner,Creamy,Excited
+Goulash,Fusion,"Rice, Butter, Sugar",862,Snack,Savory,Happy
+Miso Soup,Indian,"Spices, Herbs, Sugar",332,Dinner,Tangy,Satisfied
+Bibimbap,Brazilian,"Seafood, Flour, Herbs",296,Breakfast,Tangy,Relaxed
+Pad Thai,Greek,"Cheese, Herbs, Milk",468,Breakfast,Umami,Relaxed
+Samosa,Caribbean,"Cheese, Meat, Milk",462,Snack,Umami,Nostalgic
+Curry Laksa,Fusion,"Sugar, Milk, Eggs",607,Breakfast,Spicy,Satisfied
+Bobotie,Middle Eastern,"Seafood, Vegetables, Butter",439,Dinner,Spicy,Satisfied
+Pho,Middle Eastern,"Rice, Meat, Sauce",201,Lunch,Sweet,Satisfied
+Baklava,Caribbean,"Butter, Flour, Sauce",611,Breakfast,Creamy,Relaxed
+Masala Dosa,Greek,"Seafood, Flour, Vegetables",203,Breakfast,Spicy,Excited
+Gumbo,Russian,"Vegetables, Sugar, Flour",744,Breakfast,Tangy,Excited
+Chimichanga,Russian,"Herbs, Seafood, Sugar",790,Lunch,Sweet,Nostalgic
+Tandoori Chicken,Russian,"Cheese, Seafood, Milk",295,Lunch,Spicy,Satisfied
+Chimichanga,Greek,"Herbs, Butter, Milk",617,Breakfast,Aromatic,Excited
+Pad Thai,Russian,"Eggs, Sugar, Vegetables",779,Dinner,Sweet,Happy
+Laksa,Thai,"Eggs, Spices, Rice",554,Breakfast,Sweet,Comforting
+Goulash,Caribbean,"Meat, Eggs, Rice",760,Snack,Tangy,Nostalgic
+Churrasco,Fusion,"Sauce, Rice, Flour",474,Snack,Savory,Satisfied
+Biryani,Middle Eastern,"Eggs, Sugar, Cheese",422,Snack,Creamy,Comforting
+Falafel,Thai,"Seafood, Rice, Flour",486,Snack,Spicy,Comforting
+Jollof Rice,Fusion,"Rice, Vegetables, Herbs",632,Breakfast,Sweet,Excited
+Gumbo,Indian,"Eggs, Seafood, Rice",324,Breakfast,Spicy,Excited
+Falafel,Korean,"Meat, Butter, Rice",230,Dinner,Tangy,Nostalgic
+Sushi Roll,Brazilian,"Meat, Eggs, Seafood",870,Lunch,Sweet,Nostalgic
+Dal Tadka,Caribbean,"Vegetables, Rice, Seafood",357,Snack,Aromatic,Comforting
+Curry Laksa,Thai,"Sauce, Eggs, Herbs",602,Lunch,Tangy,Satisfied
+Bibimbap,Mediterranean,"Cheese, Butter, Meat",848,Lunch,Spicy,Happy
+Tacos,Greek,"Meat, Sauce, Eggs",257,Snack,Tangy,Nostalgic
+Tamales,Vietnamese,"Milk, Butter, Flour",264,Breakfast,Savory,Comforting
+Paella,Caribbean,"Sugar, Herbs, Sauce",842,Snack,Sweet,Nostalgic
+Peking Duck,Thai,"Eggs, Cheese, Sauce",311,Breakfast,Spicy,Happy
+Jollof Rice,Indian,"Cheese, Seafood, Butter",359,Dinner,Savory,Relaxed
+Ceviche,Greek,"Butter, Spices, Rice",449,Snack,Creamy,Satisfied
+Pad Thai,Brazilian,"Sugar, Cheese, Herbs",380,Breakfast,Spicy,Nostalgic
+Samosa,Middle Eastern,"Rice, Seafood, Milk",847,Lunch,Creamy,Happy
+Biryani,Vietnamese,"Sugar, Meat, Cheese",307,Lunch,Sweet,Happy
+Shawarma,Vietnamese,"Sugar, Milk, Rice",339,Dinner,Creamy,Happy
+Rogan Josh,Indian,"Sugar, Spices, Seafood",745,Snack,Umami,Comforting
+Bobotie,Brazilian,"Sauce, Vegetables, Butter",396,Breakfast,Umami,Relaxed
+Arepas,Caribbean,"Sauce, Flour, Sugar",980,Breakfast,Tangy,Nostalgic
+Bibimbap,Brazilian,"Sugar, Cheese, Sauce",545,Snack,Sweet,Nostalgic
+Baba Ganoush,Caribbean,"Meat, Seafood, Sugar",424,Lunch,Sweet,Nostalgic
+Chimichanga,Brazilian,"Butter, Sauce, Milk",336,Snack,Tangy,Satisfied
+Arepas,Caribbean,"Flour, Milk, Sugar",506,Dinner,Creamy,Happy
+Goulash,Turkish,"Herbs, Seafood, Meat",655,Snack,Sweet,Relaxed
+Butter Chicken,Middle Eastern,"Flour, Seafood, Vegetables",699,Dinner,Spicy,Satisfied
+Gumbo,Mediterranean,"Eggs, Herbs, Meat",899,Snack,Creamy,Excited
+Pho,Greek,"Flour, Rice, Sugar",957,Snack,Spicy,Satisfied
+Sushi Roll,Korean,"Sugar, Eggs, Butter",587,Breakfast,Aromatic,Nostalgic
+Arepas,African,"Eggs, Meat, Spices",854,Snack,Savory,Comforting
+Pho,Thai,"Rice, Sauce, Spices",288,Breakfast,Spicy,Comforting
+Tacos,Korean,"Eggs, Butter, Seafood",622,Breakfast,Tangy,Relaxed
+Sushi Roll,Greek,"Eggs, Flour, Herbs",722,Dinner,Sweet,Satisfied
+Bibimbap,Thai,"Meat, Butter, Flour",607,Lunch,Spicy,Comforting
+Peking Duck,Middle Eastern,"Spices, Flour, Sauce",578,Dinner,Umami,Relaxed
+Tamales,Fusion,"Vegetables, Seafood, Sauce",973,Snack,Tangy,Happy
+Butter Chicken,Thai,"Rice, Sauce, Seafood",806,Lunch,Umami,Excited
+Pasta Alfredo,Greek,"Milk, Sugar, Vegetables",410,Lunch,Savory,Nostalgic
+Chimichanga,Russian,"Eggs, Milk, Sugar",540,Lunch,Savory,Excited
+Bibimbap,Middle Eastern,"Seafood, Herbs, Milk",858,Snack,Spicy,Relaxed
+Falafel,Indian,"Cheese, Seafood, Herbs",439,Dinner,Sweet,Relaxed
+Sushi Roll,Turkish,"Seafood, Spices, Eggs",828,Lunch,Umami,Nostalgic
+Moussaka,African,"Rice, Sugar, Meat",886,Breakfast,Sweet,Nostalgic
+Fried Rice,Turkish,"Sugar, Eggs, Cheese",910,Dinner,Tangy,Happy
+Bobotie,Russian,"Butter, Sugar, Rice",440,Snack,Creamy,Happy
+Gumbo,African,"Cheese, Milk, Sugar",899,Dinner,Umami,Happy
+Butter Chicken,Russian,"Seafood, Cheese, Butter",519,Lunch,Savory,Nostalgic
+Peking Duck,Russian,"Seafood, Herbs, Spices",964,Breakfast,Spicy,Excited
+Bobotie,Mediterranean,"Vegetables, Herbs, Sauce",607,Dinner,Creamy,Satisfied
+Goulash,Thai,"Sauce, Flour, Sugar",701,Lunch,Tangy,Satisfied
+Rogan Josh,Indian,"Butter, Sauce, Herbs",944,Breakfast,Aromatic,Satisfied
+Baba Ganoush,Russian,"Herbs, Rice, Eggs",832,Lunch,Spicy,Satisfied
+Goulash,African,"Herbs, Sauce, Spices",468,Breakfast,Savory,Nostalgic
+Poutine,Middle Eastern,"Rice, Sauce, Herbs",938,Snack,Aromatic,Satisfied
+Clam Chowder,Korean,"Meat, Rice, Seafood",725,Lunch,Tangy,Satisfied
+Goulash,Middle Eastern,"Cheese, Seafood, Vegetables",225,Lunch,Spicy,Nostalgic
+Paella,Korean,"Butter, Spices, Eggs",346,Snack,Spicy,Happy
+Laksa,Fusion,"Sugar, Sauce, Spices",355,Dinner,Savory,Excited
+Paella,Caribbean,"Rice, Meat, Vegetables",868,Lunch,Savory,Relaxed
+Hummus,Vietnamese,"Cheese, Meat, Sugar",664,Breakfast,Aromatic,Relaxed
+Biryani,Thai,"Cheese, Seafood, Flour",922,Breakfast,Creamy,Relaxed
+Samosa,Mediterranean,"Sugar, Rice, Sauce",262,Snack,Sweet,Nostalgic
+Miso Soup,Greek,"Vegetables, Herbs, Meat",971,Breakfast,Umami,Relaxed
+Laksa,Korean,"Vegetables, Spices, Seafood",463,Breakfast,Spicy,Excited
+Baklava,Vietnamese,"Vegetables, Sauce, Cheese",959,Dinner,Umami,Satisfied
+Kebab,Caribbean,"Sauce, Cheese, Spices",666,Snack,Umami,Nostalgic
+Kimchi Stew,Korean,"Spices, Rice, Eggs",659,Dinner,Savory,Happy
+Kimchi Stew,Turkish,"Flour, Eggs, Sugar",250,Dinner,Spicy,Excited
+Pasta Alfredo,Greek,"Sauce, Eggs, Seafood",984,Breakfast,Umami,Happy
+Hummus,Middle Eastern,"Sugar, Herbs, Cheese",962,Lunch,Savory,Comforting
+Tacos,Indian,"Sauce, Seafood, Milk",612,Snack,Savory,Happy
+Pasta Alfredo,Fusion,"Eggs, Rice, Meat",345,Dinner,Creamy,Comforting
+Baklava,Caribbean,"Seafood, Vegetables, Butter",282,Dinner,Aromatic,Nostalgic
+Masala Dosa,Indian,"Meat, Vegetables, Flour",405,Lunch,Sweet,Nostalgic
+Biryani,Mediterranean,"Spices, Butter, Cheese",603,Snack,Spicy,Comforting
+Bobotie,Mediterranean,"Milk, Butter, Seafood",954,Breakfast,Creamy,Nostalgic
+Gumbo,Middle Eastern,"Eggs, Herbs, Flour",675,Dinner,Spicy,Satisfied
+Baklava,Mediterranean,"Herbs, Vegetables, Milk",831,Dinner,Tangy,Happy
+Bibimbap,Korean,"Herbs, Sauce, Vegetables",403,Snack,Umami,Satisfied
+Falafel,Indian,"Cheese, Milk, Sugar",270,Lunch,Creamy,Comforting
+Laksa,Greek,"Rice, Meat, Cheese",862,Lunch,Sweet,Nostalgic
+Goulash,Russian,"Sauce, Vegetables, Sugar",342,Lunch,Sweet,Nostalgic
+Dim Sum,Middle Eastern,"Butter, Vegetables, Sauce",914,Lunch,Spicy,Excited
+Kebab,Middle Eastern,"Eggs, Meat, Butter",944,Lunch,Creamy,Satisfied
+Tamales,Mediterranean,"Sugar, Vegetables, Spices",747,Snack,Savory,Happy
+Pad Thai,Brazilian,"Milk, Rice, Seafood",741,Snack,Savory,Satisfied
+Baklava,Russian,"Sugar, Vegetables, Sauce",336,Dinner,Savory,Satisfied
+Bobotie,Thai,"Cheese, Spices, Sauce",685,Snack,Tangy,Satisfied
+Pad Thai,Middle Eastern,"Cheese, Sugar, Meat",208,Snack,Creamy,Excited
+Chimichanga,Brazilian,"Rice, Sauce, Flour",346,Breakfast,Spicy,Nostalgic
+Tacos,Brazilian,"Herbs, Seafood, Milk",370,Breakfast,Savory,Excited
+Biryani,Russian,"Sugar, Vegetables, Flour",858,Snack,Tangy,Relaxed
+Goulash,Greek,"Meat, Eggs, Sugar",697,Snack,Tangy,Relaxed
+Masala Dosa,Caribbean,"Seafood, Cheese, Flour",735,Snack,Umami,Nostalgic
+Butter Chicken,Korean,"Milk, Vegetables, Seafood",458,Snack,Savory,Satisfied
+Shawarma,Fusion,"Herbs, Cheese, Milk",477,Lunch,Sweet,Excited
+Dim Sum,Mediterranean,"Sauce, Sugar, Eggs",895,Breakfast,Umami,Satisfied
+Hummus,Indian,"Sugar, Seafood, Eggs",577,Lunch,Sweet,Excited
+Bobotie,Brazilian,"Herbs, Rice, Vegetables",752,Breakfast,Sweet,Comforting
+Paneer Butter Masala,Middle Eastern,"Vegetables, Milk, Butter",337,Breakfast,Aromatic,Satisfied
+Paella,Brazilian,"Spices, Vegetables, Flour",421,Breakfast,Tangy,Relaxed
+Tandoori Chicken,Middle Eastern,"Butter, Seafood, Eggs",890,Lunch,Tangy,Happy
+Laksa,Middle Eastern,"Milk, Eggs, Rice",846,Snack,Savory,Happy
+Paella,Korean,"Sugar, Vegetables, Sauce",634,Breakfast,Creamy,Satisfied
+Jollof Rice,Fusion,"Milk, Rice, Sauce",500,Dinner,Sweet,Excited
+Sushi Roll,Vietnamese,"Seafood, Spices, Meat",461,Snack,Tangy,Nostalgic
+Churrasco,Greek,"Cheese, Flour, Sugar",779,Dinner,Spicy,Happy
+Falafel,Greek,"Meat, Sugar, Milk",479,Dinner,Creamy,Comforting
+Curry Laksa,Caribbean,"Cheese, Meat, Vegetables",676,Breakfast,Sweet,Relaxed
+Butter Chicken,Middle Eastern,"Butter, Herbs, Spices",885,Snack,Spicy,Excited
+Arepas,Indian,"Seafood, Flour, Meat",519,Breakfast,Umami,Happy
+Fried Rice,Brazilian,"Milk, Meat, Vegetables",987,Snack,Savory,Comforting
+Peking Duck,Turkish,"Sauce, Flour, Milk",625,Snack,Creamy,Nostalgic
+Churrasco,Fusion,"Herbs, Eggs, Rice",250,Dinner,Spicy,Excited
+Kebab,Greek,"Herbs, Seafood, Sugar",269,Snack,Savory,Satisfied
+Gumbo,Korean,"Sauce, Spices, Rice",265,Breakfast,Aromatic,Happy
+Dal Tadka,Brazilian,"Cheese, Vegetables, Butter",692,Lunch,Spicy,Happy
+Ratatouille,Mediterranean,"Seafood, Cheese, Butter",711,Breakfast,Savory,Happy
+Paneer Butter Masala,Mediterranean,"Seafood, Sugar, Vegetables",481,Breakfast,Umami,Satisfied
+Arepas,Thai,"Flour, Spices, Meat",592,Dinner,Spicy,Nostalgic
+Dal Tadka,Fusion,"Sauce, Rice, Vegetables",879,Breakfast,Creamy,Nostalgic
+Samosa,Caribbean,"Spices, Meat, Sauce",573,Breakfast,Spicy,Happy
+Bobotie,Vietnamese,"Rice, Cheese, Herbs",429,Lunch,Creamy,Nostalgic
+Moussaka,Mediterranean,"Eggs, Seafood, Milk",763,Snack,Savory,Excited
+Rogan Josh,Russian,"Herbs, Seafood, Sugar",997,Breakfast,Aromatic,Satisfied
+Empanadas,Thai,"Eggs, Vegetables, Butter",663,Breakfast,Aromatic,Excited
+Kimchi Stew,Russian,"Cheese, Eggs, Herbs",541,Breakfast,Tangy,Happy
+Shawarma,Brazilian,"Rice, Sugar, Milk",964,Breakfast,Aromatic,Excited
+Bobotie,Turkish,"Herbs, Vegetables, Meat",794,Lunch,Savory,Satisfied
+Peking Duck,Greek,"Seafood, Eggs, Rice",540,Lunch,Umami,Excited
+Ratatouille,Korean,"Spices, Sugar, Rice",775,Breakfast,Aromatic,Relaxed
+Falafel,Mediterranean,"Sauce, Rice, Seafood",699,Lunch,Spicy,Comforting
+Baklava,Middle Eastern,"Butter, Meat, Sauce",767,Dinner,Creamy,Satisfied
+Gumbo,Mediterranean,"Sugar, Milk, Seafood",452,Dinner,Aromatic,Satisfied
+Tacos,Brazilian,"Vegetables, Eggs, Butter",815,Breakfast,Creamy,Happy
+Kebab,Caribbean,"Milk, Cheese, Spices",783,Breakfast,Umami,Nostalgic
+Churrasco,Korean,"Seafood, Rice, Butter",641,Lunch,Tangy,Comforting
+Gumbo,Mediterranean,"Sugar, Sauce, Eggs",859,Snack,Sweet,Satisfied
+Butter Chicken,Fusion,"Vegetables, Sauce, Butter",301,Dinner,Creamy,Satisfied
+Tacos,Russian,"Eggs, Butter, Vegetables",942,Breakfast,Aromatic,Relaxed
+Pad Thai,African,"Herbs, Spices, Rice",413,Snack,Savory,Satisfied
+Goulash,Korean,"Spices, Vegetables, Eggs",827,Dinner,Creamy,Satisfied
+Rogan Josh,Thai,"Vegetables, Eggs, Meat",424,Snack,Sweet,Happy
+Pasta Alfredo,Turkish,"Vegetables, Cheese, Butter",224,Dinner,Sweet,Relaxed
+Hummus,Thai,"Sauce, Vegetables, Flour",875,Breakfast,Spicy,Relaxed
+Paneer Butter Masala,Mediterranean,"Milk, Herbs, Sauce",520,Dinner,Spicy,Satisfied
+Churrasco,Middle Eastern,"Butter, Flour, Sauce",571,Breakfast,Aromatic,Comforting
+Bobotie,Mediterranean,"Cheese, Butter, Vegetables",340,Lunch,Tangy,Happy
+Rogan Josh,Thai,"Cheese, Sauce, Meat",916,Dinner,Umami,Excited
+Kebab,Thai,"Rice, Eggs, Meat",476,Breakfast,Tangy,Nostalgic
+Baba Ganoush,African,"Cheese, Sauce, Eggs",546,Lunch,Tangy,Excited
+Empanadas,Caribbean,"Herbs, Sugar, Eggs",817,Lunch,Umami,Comforting
+Falafel,Brazilian,"Rice, Herbs, Milk",854,Snack,Spicy,Happy
+Dal Tadka,Caribbean,"Cheese, Sugar, Herbs",987,Dinner,Umami,Relaxed
+Churrasco,Thai,"Milk, Seafood, Sauce",623,Dinner,Tangy,Satisfied
+Peking Duck,Caribbean,"Sugar, Meat, Spices",555,Snack,Aromatic,Relaxed
+Tandoori Chicken,Brazilian,"Vegetables, Spices, Seafood",622,Snack,Aromatic,Nostalgic
+Baba Ganoush,Middle Eastern,"Sugar, Seafood, Flour",242,Lunch,Spicy,Happy
+Paella,Indian,"Herbs, Meat, Flour",901,Lunch,Tangy,Nostalgic
+Pad Thai,Russian,"Flour, Cheese, Seafood",514,Dinner,Tangy,Comforting
+Ratatouille,African,"Seafood, Eggs, Rice",453,Dinner,Spicy,Satisfied
+Empanadas,Middle Eastern,"Eggs, Butter, Rice",357,Snack,Aromatic,Satisfied
+Shawarma,Greek,"Eggs, Vegetables, Herbs",676,Dinner,Savory,Relaxed
+Baba Ganoush,Fusion,"Sauce, Seafood, Vegetables",258,Lunch,Sweet,Satisfied
+Poutine,Middle Eastern,"Seafood, Spices, Meat",791,Snack,Sweet,Relaxed
+Kimchi Stew,Caribbean,"Rice, Cheese, Flour",718,Lunch,Savory,Satisfied
+Baba Ganoush,Mediterranean,"Seafood, Cheese, Sauce",393,Snack,Savory,Excited
+Bibimbap,Turkish,"Sugar, Seafood, Sauce",971,Dinner,Aromatic,Comforting
+Rogan Josh,Fusion,"Spices, Meat, Butter",350,Dinner,Tangy,Happy
+Jollof Rice,Caribbean,"Vegetables, Milk, Eggs",939,Dinner,Creamy,Happy
+Miso Soup,Brazilian,"Butter, Herbs, Seafood",310,Snack,Spicy,Nostalgic
+Gumbo,Vietnamese,"Vegetables, Butter, Meat",315,Dinner,Umami,Happy
+Arepas,Vietnamese,"Butter, Sauce, Vegetables",422,Breakfast,Umami,Nostalgic
+Arepas,Caribbean,"Flour, Sugar, Meat",707,Dinner,Aromatic,Excited
+Paneer Butter Masala,Greek,"Milk, Sugar, Herbs",854,Breakfast,Creamy,Nostalgic
+Clam Chowder,African,"Cheese, Vegetables, Flour",433,Breakfast,Tangy,Relaxed
+Moussaka,Brazilian,"Sauce, Spices, Cheese",426,Snack,Umami,Happy
+Clam Chowder,Brazilian,"Cheese, Flour, Vegetables",349,Breakfast,Sweet,Relaxed
+Tandoori Chicken,Caribbean,"Cheese, Sauce, Sugar",898,Lunch,Sweet,Comforting
+Goulash,Mediterranean,"Herbs, Sugar, Rice",560,Breakfast,Savory,Satisfied
+Curry Laksa,Greek,"Cheese, Meat, Vegetables",771,Breakfast,Creamy,Nostalgic
+Goulash,Greek,"Meat, Spices, Seafood",863,Dinner,Creamy,Excited
+Paella,Korean,"Meat, Spices, Seafood",423,Breakfast,Tangy,Happy
+Moussaka,Thai,"Cheese, Sugar, Milk",932,Snack,Creamy,Satisfied
+Dim Sum,Mediterranean,"Eggs, Meat, Vegetables",266,Breakfast,Savory,Happy
+Hummus,Caribbean,"Vegetables, Eggs, Sauce",480,Snack,Sweet,Nostalgic
+Clam Chowder,Mediterranean,"Butter, Spices, Sauce",490,Snack,Umami,Comforting
+Laksa,Russian,"Meat, Herbs, Spices",499,Dinner,Aromatic,Happy
+Kebab,Fusion,"Sauce, Butter, Milk",315,Dinner,Spicy,Excited
+Arepas,Korean,"Sauce, Eggs, Flour",201,Lunch,Spicy,Comforting
+Masala Dosa,Korean,"Spices, Meat, Milk",688,Lunch,Savory,Relaxed
+Chimichanga,Fusion,"Sugar, Herbs, Eggs",674,Breakfast,Spicy,Excited
+Falafel,Brazilian,"Milk, Herbs, Sugar",221,Lunch,Savory,Comforting
+Fried Rice,Caribbean,"Flour, Vegetables, Spices",496,Snack,Savory,Relaxed
+Kebab,Russian,"Eggs, Sauce, Rice",988,Breakfast,Creamy,Excited
+Sushi Roll,Korean,"Eggs, Cheese, Milk",414,Lunch,Tangy,Comforting
+Jollof Rice,Vietnamese,"Seafood, Spices, Eggs",269,Snack,Savory,Satisfied
+Biryani,Vietnamese,"Milk, Vegetables, Flour",810,Lunch,Spicy,Nostalgic
+Tacos,Turkish,"Vegetables, Sugar, Cheese",673,Snack,Sweet,Satisfied
+Fried Rice,Mediterranean,"Sugar, Vegetables, Milk",453,Snack,Spicy,Happy
+Gumbo,Russian,"Cheese, Flour, Seafood",304,Snack,Spicy,Comforting
+Shawarma,Brazilian,"Herbs, Meat, Eggs",284,Breakfast,Umami,Nostalgic
+Rogan Josh,Vietnamese,"Vegetables, Flour, Herbs",719,Lunch,Creamy,Excited
+Fried Rice,Fusion,"Milk, Eggs, Herbs",422,Dinner,Aromatic,Excited
+Masala Dosa,Middle Eastern,"Spices, Seafood, Sauce",297,Snack,Creamy,Happy
+Pho,Caribbean,"Meat, Milk, Sauce",540,Snack,Sweet,Excited
+Ratatouille,Korean,"Vegetables, Rice, Cheese",359,Snack,Savory,Nostalgic
+Tamales,Caribbean,"Butter, Herbs, Seafood",573,Snack,Savory,Satisfied
+Miso Soup,Mediterranean,"Spices, Butter, Flour",641,Breakfast,Savory,Satisfied
+Masala Dosa,African,"Butter, Rice, Sauce",576,Dinner,Aromatic,Nostalgic
+Tamales,Russian,"Butter, Spices, Milk",454,Dinner,Creamy,Nostalgic
+Pho,Brazilian,"Sauce, Flour, Herbs",901,Dinner,Creamy,Happy
+Biryani,Thai,"Flour, Meat, Vegetables",833,Lunch,Creamy,Satisfied
+Gumbo,Korean,"Sauce, Milk, Herbs",212,Dinner,Aromatic,Comforting
+Paella,Thai,"Vegetables, Meat, Eggs",317,Breakfast,Creamy,Nostalgic
+Dim Sum,Korean,"Seafood, Meat, Butter",568,Lunch,Savory,Excited
+Churrasco,Indian,"Butter, Rice, Sauce",393,Dinner,Savory,Satisfied
+Hummus,African,"Flour, Eggs, Spices",722,Breakfast,Creamy,Nostalgic
+Bibimbap,Indian,"Rice, Sauce, Sugar",296,Lunch,Savory,Comforting
+Masala Dosa,Vietnamese,"Spices, Milk, Flour",525,Snack,Savory,Comforting
+Chimichanga,Caribbean,"Spices, Milk, Sugar",972,Lunch,Sweet,Happy
+Miso Soup,Indian,"Eggs, Sugar, Sauce",967,Dinner,Aromatic,Excited
+Poutine,Indian,"Sauce, Sugar, Flour",436,Snack,Aromatic,Nostalgic
+Miso Soup,Brazilian,"Rice, Butter, Sugar",575,Lunch,Sweet,Satisfied
+Bobotie,Korean,"Butter, Rice, Eggs",628,Dinner,Aromatic,Happy
+Tandoori Chicken,Korean,"Butter, Sauce, Flour",456,Breakfast,Creamy,Nostalgic
+Fried Rice,Turkish,"Rice, Herbs, Meat",315,Dinner,Creamy,Excited
+Ceviche,Russian,"Vegetables, Flour, Eggs",319,Dinner,Spicy,Happy
+Moussaka,Fusion,"Eggs, Seafood, Spices",303,Snack,Tangy,Satisfied
+Masala Dosa,Vietnamese,"Spices, Butter, Sauce",230,Breakfast,Aromatic,Satisfied
+Gumbo,Brazilian,"Sauce, Sugar, Spices",384,Breakfast,Umami,Relaxed
+Baba Ganoush,African,"Butter, Sugar, Vegetables",918,Breakfast,Aromatic,Happy
+Masala Dosa,Russian,"Sauce, Meat, Spices",688,Dinner,Spicy,Nostalgic
+Samosa,Fusion,"Vegetables, Sugar, Flour",509,Breakfast,Savory,Happy
+Butter Chicken,Brazilian,"Rice, Seafood, Meat",494,Breakfast,Creamy,Comforting
+Jollof Rice,Brazilian,"Spices, Cheese, Sugar",433,Breakfast,Savory,Excited
+Pad Thai,Turkish,"Seafood, Butter, Milk",333,Dinner,Aromatic,Comforting
+Clam Chowder,Turkish,"Meat, Rice, Milk",741,Lunch,Spicy,Satisfied
+Fried Rice,Indian,"Spices, Herbs, Eggs",874,Breakfast,Creamy,Happy
+Gumbo,Caribbean,"Herbs, Flour, Sugar",236,Snack,Spicy,Excited
+Fried Rice,Fusion,"Herbs, Spices, Vegetables",583,Breakfast,Sweet,Excited
+Paella,Thai,"Flour, Sauce, Milk",977,Dinner,Sweet,Happy
+Churrasco,Korean,"Milk, Seafood, Sauce",972,Lunch,Savory,Excited
+Jollof Rice,Indian,"Cheese, Milk, Sugar",442,Dinner,Spicy,Happy
+Samosa,Mediterranean,"Milk, Seafood, Sauce",848,Snack,Sweet,Satisfied
+Rogan Josh,African,"Spices, Eggs, Rice",230,Breakfast,Aromatic,Happy
+Poutine,Mediterranean,"Vegetables, Meat, Sauce",622,Dinner,Umami,Satisfied
+Sushi Roll,Korean,"Spices, Flour, Meat",684,Breakfast,Sweet,Excited
+Masala Dosa,Thai,"Butter, Rice, Flour",979,Snack,Tangy,Happy
+Paella,Turkish,"Sugar, Flour, Milk",878,Lunch,Sweet,Excited
+Masala Dosa,Thai,"Rice, Seafood, Spices",361,Breakfast,Tangy,Excited
+Pasta Alfredo,Thai,"Sugar, Spices, Flour",992,Snack,Sweet,Happy
+Masala Dosa,African,"Milk, Flour, Sauce",887,Dinner,Sweet,Nostalgic
+Ratatouille,African,"Spices, Meat, Sugar",916,Snack,Creamy,Happy
+Butter Chicken,Russian,"Vegetables, Milk, Seafood",375,Lunch,Aromatic,Nostalgic
+Ceviche,African,"Cheese, Herbs, Meat",239,Snack,Creamy,Relaxed
+Poutine,Korean,"Flour, Butter, Seafood",373,Breakfast,Creamy,Comforting
+Dim Sum,Indian,"Cheese, Rice, Meat",238,Dinner,Savory,Relaxed
+Baklava,Brazilian,"Eggs, Sauce, Rice",446,Snack,Spicy,Relaxed
+Gumbo,Vietnamese,"Herbs, Sugar, Flour",288,Dinner,Tangy,Nostalgic
+Paneer Butter Masala,Mediterranean,"Sauce, Sugar, Vegetables",327,Breakfast,Sweet,Nostalgic
+Samosa,Vietnamese,"Sauce, Butter, Milk",890,Breakfast,Spicy,Satisfied
+Chimichanga,Turkish,"Flour, Milk, Seafood",994,Dinner,Aromatic,Happy
+Samosa,Greek,"Eggs, Rice, Meat",598,Breakfast,Tangy,Nostalgic
+Butter Chicken,Brazilian,"Cheese, Seafood, Eggs",285,Dinner,Umami,Satisfied
+Masala Dosa,Vietnamese,"Vegetables, Eggs, Herbs",297,Dinner,Tangy,Comforting
+Paella,African,"Butter, Spices, Sugar",997,Lunch,Tangy,Excited
+Pasta Alfredo,Korean,"Sugar, Sauce, Butter",889,Breakfast,Spicy,Satisfied
+Dal Tadka,Middle Eastern,"Flour, Vegetables, Cheese",658,Dinner,Creamy,Happy
+Tandoori Chicken,Thai,"Butter, Meat, Seafood",309,Snack,Savory,Happy
+Samosa,Turkish,"Sugar, Meat, Vegetables",585,Breakfast,Creamy,Satisfied
+Ceviche,Fusion,"Rice, Spices, Seafood",269,Breakfast,Creamy,Excited
+Jollof Rice,Fusion,"Spices, Seafood, Cheese",357,Breakfast,Savory,Happy
+Pasta Alfredo,Greek,"Herbs, Milk, Spices",239,Snack,Creamy,Excited
+Pho,Korean,"Cheese, Herbs, Meat",627,Dinner,Creamy,Satisfied
+Falafel,Greek,"Flour, Sauce, Eggs",624,Snack,Sweet,Excited
+Dim Sum,Thai,"Seafood, Rice, Herbs",687,Breakfast,Tangy,Satisfied
+Tandoori Chicken,Korean,"Milk, Vegetables, Butter",890,Lunch,Aromatic,Satisfied
+Peking Duck,Greek,"Flour, Eggs, Rice",439,Dinner,Spicy,Satisfied
+Dim Sum,Indian,"Vegetables, Seafood, Sauce",330,Dinner,Tangy,Nostalgic
+Butter Chicken,Russian,"Butter, Flour, Seafood",863,Lunch,Umami,Comforting
+Paella,Turkish,"Eggs, Flour, Butter",471,Snack,Spicy,Excited
+Paella,Caribbean,"Meat, Rice, Seafood",241,Dinner,Creamy,Nostalgic
+Churrasco,Vietnamese,"Vegetables, Eggs, Milk",799,Breakfast,Umami,Satisfied
+Curry Laksa,Russian,"Sauce, Sugar, Flour",453,Lunch,Umami,Nostalgic
+Masala Dosa,Mediterranean,"Rice, Flour, Sauce",822,Dinner,Tangy,Relaxed
+Goulash,Mediterranean,"Rice, Vegetables, Meat",282,Lunch,Savory,Excited
+Bobotie,Russian,"Seafood, Flour, Eggs",758,Snack,Savory,Relaxed
+Dal Tadka,Caribbean,"Eggs, Herbs, Rice",636,Snack,Sweet,Nostalgic
+Goulash,Turkish,"Herbs, Meat, Vegetables",881,Dinner,Aromatic,Happy
+Ratatouille,Thai,"Vegetables, Butter, Sugar",392,Snack,Umami,Nostalgic
+Kimchi Stew,Caribbean,"Meat, Sugar, Vegetables",676,Snack,Tangy,Excited
+Kebab,Greek,"Flour, Milk, Herbs",709,Breakfast,Tangy,Nostalgic
+Tacos,Mediterranean,"Rice, Sauce, Spices",905,Dinner,Sweet,Comforting
+Pad Thai,Korean,"Rice, Herbs, Flour",536,Lunch,Tangy,Comforting
+Jollof Rice,Korean,"Spices, Sugar, Herbs",522,Dinner,Aromatic,Happy
+Samosa,Korean,"Seafood, Sauce, Eggs",486,Snack,Sweet,Relaxed
+Butter Chicken,Brazilian,"Milk, Cheese, Herbs",932,Breakfast,Savory,Excited
+Pasta Alfredo,Mediterranean,"Cheese, Eggs, Milk",478,Lunch,Spicy,Nostalgic
+Kimchi Stew,Greek,"Sauce, Butter, Meat",889,Lunch,Tangy,Nostalgic
+Kimchi Stew,Turkish,"Seafood, Flour, Sauce",621,Breakfast,Sweet,Comforting
+Tacos,Caribbean,"Vegetables, Herbs, Rice",986,Lunch,Tangy,Happy
+Dal Tadka,Caribbean,"Flour, Eggs, Sugar",958,Dinner,Sweet,Nostalgic
+Ratatouille,Brazilian,"Sauce, Sugar, Butter",587,Snack,Spicy,Nostalgic
+Laksa,Vietnamese,"Eggs, Sauce, Butter",586,Dinner,Spicy,Excited
+Masala Dosa,Vietnamese,"Seafood, Spices, Sugar",934,Snack,Tangy,Excited
+Rogan Josh,Turkish,"Meat, Cheese, Vegetables",560,Lunch,Aromatic,Happy
+Kimchi Stew,Vietnamese,"Butter, Milk, Herbs",939,Snack,Sweet,Relaxed
+Samosa,Fusion,"Eggs, Sauce, Milk",654,Snack,Creamy,Satisfied
+Miso Soup,Korean,"Seafood, Butter, Herbs",665,Lunch,Tangy,Comforting
+Fried Rice,Brazilian,"Spices, Sugar, Sauce",320,Breakfast,Aromatic,Excited
+Moussaka,Fusion,"Spices, Herbs, Eggs",963,Breakfast,Sweet,Nostalgic
+Bobotie,Korean,"Cheese, Vegetables, Sauce",543,Lunch,Umami,Satisfied
+Biryani,Mediterranean,"Herbs, Meat, Seafood",721,Snack,Aromatic,Excited
+Pho,Thai,"Meat, Rice, Spices",565,Lunch,Aromatic,Relaxed
+Poutine,African,"Flour, Sugar, Meat",897,Lunch,Aromatic,Satisfied
+Gumbo,Indian,"Meat, Eggs, Sauce",496,Lunch,Umami,Happy
+Goulash,Turkish,"Rice, Flour, Eggs",601,Snack,Savory,Happy
+Baba Ganoush,Fusion,"Vegetables, Herbs, Sugar",428,Dinner,Creamy,Excited
+Rogan Josh,Indian,"Milk, Butter, Eggs",879,Lunch,Tangy,Happy
+Dim Sum,Vietnamese,"Rice, Herbs, Meat",363,Dinner,Aromatic,Satisfied
+Arepas,Greek,"Sugar, Vegetables, Herbs",232,Breakfast,Spicy,Comforting
+Falafel,Indian,"Cheese, Flour, Sauce",563,Breakfast,Sweet,Nostalgic
+Shawarma,African,"Sauce, Eggs, Sugar",614,Snack,Aromatic,Comforting
+Laksa,Middle Eastern,"Meat, Seafood, Eggs",900,Snack,Creamy,Excited
+Kimchi Stew,Russian,"Meat, Eggs, Spices",369,Snack,Spicy,Happy
+Empanadas,Middle Eastern,"Sauce, Rice, Vegetables",787,Dinner,Creamy,Satisfied
+Baba Ganoush,Middle Eastern,"Spices, Cheese, Butter",434,Lunch,Tangy,Comforting
+Samosa,Middle Eastern,"Meat, Cheese, Vegetables",215,Snack,Aromatic,Comforting
+Peking Duck,Brazilian,"Vegetables, Eggs, Cheese",707,Lunch,Sweet,Relaxed
+Miso Soup,Vietnamese,"Rice, Flour, Spices",783,Snack,Savory,Excited
+Tamales,Korean,"Meat, Rice, Sauce",526,Breakfast,Aromatic,Nostalgic
+Jollof Rice,Fusion,"Herbs, Spices, Butter",498,Snack,Aromatic,Satisfied
+Butter Chicken,Russian,"Cheese, Rice, Butter",706,Breakfast,Savory,Comforting
+Masala Dosa,Fusion,"Spices, Rice, Meat",705,Dinner,Umami,Satisfied
+Biryani,Turkish,"Sugar, Spices, Meat",558,Dinner,Aromatic,Nostalgic
+Gumbo,African,"Seafood, Vegetables, Rice",234,Breakfast,Aromatic,Satisfied
+Goulash,Vietnamese,"Milk, Vegetables, Spices",491,Dinner,Spicy,Relaxed
+Pad Thai,Greek,"Sugar, Spices, Meat",602,Dinner,Tangy,Comforting
+Pho,Thai,"Rice, Sugar, Eggs",496,Breakfast,Umami,Satisfied
+Biryani,Middle Eastern,"Seafood, Flour, Milk",244,Snack,Spicy,Satisfied
+Tamales,Fusion,"Eggs, Sugar, Spices",725,Dinner,Savory,Happy
+Samosa,Turkish,"Vegetables, Sugar, Eggs",737,Snack,Savory,Relaxed
+Pad Thai,Greek,"Eggs, Sugar, Herbs",446,Snack,Spicy,Comforting
+Pasta Alfredo,Turkish,"Milk, Meat, Flour",581,Breakfast,Creamy,Comforting
+Bobotie,Korean,"Flour, Spices, Rice",371,Breakfast,Tangy,Comforting
+Pad Thai,Indian,"Meat, Herbs, Eggs",830,Snack,Tangy,Satisfied
+Samosa,Brazilian,"Meat, Rice, Seafood",450,Breakfast,Savory,Happy
+Bobotie,Mediterranean,"Sauce, Vegetables, Sugar",228,Breakfast,Creamy,Satisfied
+Empanadas,Mediterranean,"Cheese, Rice, Vegetables",631,Lunch,Sweet,Satisfied
+Shawarma,African,"Butter, Meat, Vegetables",493,Dinner,Aromatic,Comforting
+Tandoori Chicken,Fusion,"Sugar, Rice, Vegetables",276,Dinner,Tangy,Satisfied
+Falafel,Vietnamese,"Sugar, Meat, Seafood",335,Breakfast,Creamy,Excited
+Arepas,Vietnamese,"Herbs, Milk, Flour",611,Dinner,Spicy,Relaxed
+Falafel,Turkish,"Vegetables, Rice, Sauce",974,Snack,Creamy,Satisfied
+Bobotie,Korean,"Sugar, Eggs, Spices",676,Snack,Savory,Excited
+Bobotie,Greek,"Meat, Eggs, Vegetables",749,Snack,Sweet,Relaxed
+Bibimbap,African,"Sugar, Rice, Meat",343,Lunch,Tangy,Happy
+Curry Laksa,Korean,"Spices, Sugar, Butter",565,Snack,Spicy,Satisfied
+Baba Ganoush,African,"Milk, Eggs, Spices",532,Snack,Sweet,Nostalgic
+Curry Laksa,Indian,"Sauce, Flour, Herbs",957,Lunch,Tangy,Relaxed
+Clam Chowder,Caribbean,"Sauce, Milk, Meat",438,Breakfast,Umami,Comforting
+Rogan Josh,Turkish,"Vegetables, Eggs, Sugar",588,Lunch,Sweet,Nostalgic
+Shawarma,Thai,"Seafood, Spices, Rice",368,Lunch,Umami,Excited
+Falafel,Vietnamese,"Cheese, Spices, Vegetables",538,Snack,Savory,Relaxed
+Clam Chowder,Caribbean,"Sugar, Cheese, Seafood",280,Snack,Savory,Comforting
+Paella,Brazilian,"Herbs, Sugar, Milk",457,Breakfast,Spicy,Nostalgic
+Pad Thai,Mediterranean,"Milk, Meat, Flour",582,Breakfast,Tangy,Happy
+Kebab,Brazilian,"Spices, Sauce, Flour",771,Lunch,Aromatic,Excited
+Miso Soup,Thai,"Eggs, Vegetables, Sugar",939,Lunch,Umami,Relaxed
+Biryani,Middle Eastern,"Meat, Flour, Vegetables",938,Breakfast,Aromatic,Happy
+Hummus,Korean,"Vegetables, Rice, Eggs",279,Lunch,Umami,Satisfied
+Samosa,Korean,"Vegetables, Sauce, Rice",743,Snack,Sweet,Satisfied
+Paella,Korean,"Meat, Cheese, Spices",752,Breakfast,Creamy,Nostalgic
+Kimchi Stew,Vietnamese,"Sugar, Rice, Vegetables",435,Snack,Aromatic,Satisfied
+Rogan Josh,Indian,"Meat, Seafood, Eggs",238,Breakfast,Tangy,Comforting
+Pad Thai,Russian,"Flour, Meat, Cheese",518,Breakfast,Savory,Relaxed
+Poutine,Mediterranean,"Butter, Flour, Sauce",258,Breakfast,Sweet,Comforting
+Bobotie,Caribbean,"Rice, Spices, Meat",441,Breakfast,Savory,Excited
+Jollof Rice,Brazilian,"Seafood, Meat, Milk",336,Lunch,Tangy,Nostalgic
+Masala Dosa,Vietnamese,"Herbs, Vegetables, Sauce",997,Dinner,Aromatic,Comforting
+Tacos,Greek,"Vegetables, Milk, Butter",895,Dinner,Umami,Happy
+Poutine,Thai,"Sauce, Butter, Meat",312,Breakfast,Creamy,Nostalgic
+Gumbo,Greek,"Herbs, Sauce, Spices",707,Dinner,Savory,Nostalgic
+Kebab,Fusion,"Cheese, Vegetables, Milk",361,Lunch,Sweet,Comforting
+Goulash,Russian,"Spices, Meat, Flour",206,Dinner,Tangy,Excited
+Baklava,Turkish,"Milk, Seafood, Cheese",364,Lunch,Aromatic,Satisfied
+Sushi Roll,Vietnamese,"Eggs, Spices, Vegetables",737,Breakfast,Umami,Comforting
+Samosa,Korean,"Flour, Meat, Seafood",905,Dinner,Savory,Satisfied
+Bibimbap,Brazilian,"Spices, Cheese, Seafood",675,Snack,Umami,Excited
+Bobotie,Thai,"Spices, Vegetables, Flour",298,Dinner,Creamy,Relaxed
+Falafel,African,"Vegetables, Cheese, Flour",919,Lunch,Tangy,Happy
+Dim Sum,Fusion,"Milk, Cheese, Eggs",984,Dinner,Creamy,Nostalgic
+Arepas,Fusion,"Eggs, Vegetables, Meat",595,Lunch,Umami,Comforting
+Peking Duck,Mediterranean,"Vegetables, Seafood, Milk",964,Lunch,Sweet,Comforting
+Kebab,Greek,"Spices, Meat, Rice",294,Lunch,Umami,Satisfied
+Pho,Indian,"Seafood, Herbs, Vegetables",224,Dinner,Sweet,Nostalgic
+Clam Chowder,African,"Milk, Spices, Sugar",995,Breakfast,Aromatic,Excited
+Hummus,African,"Meat, Butter, Cheese",516,Lunch,Tangy,Satisfied
+Miso Soup,Fusion,"Vegetables, Sauce, Rice",402,Dinner,Sweet,Excited
+Clam Chowder,Mediterranean,"Milk, Eggs, Meat",914,Dinner,Spicy,Comforting
+Jollof Rice,Turkish,"Seafood, Sugar, Meat",234,Snack,Aromatic,Nostalgic
+Kebab,Indian,"Spices, Flour, Seafood",392,Lunch,Spicy,Relaxed
+Poutine,Fusion,"Flour, Cheese, Butter",477,Lunch,Tangy,Nostalgic
+Paneer Butter Masala,Mediterranean,"Sauce, Seafood, Herbs",953,Breakfast,Aromatic,Nostalgic
+Paneer Butter Masala,Brazilian,"Eggs, Vegetables, Spices",479,Lunch,Tangy,Relaxed
+Moussaka,Indian,"Spices, Cheese, Seafood",543,Dinner,Savory,Excited
+Empanadas,Caribbean,"Rice, Vegetables, Spices",260,Dinner,Creamy,Happy
+Sushi Roll,Vietnamese,"Eggs, Sauce, Milk",219,Breakfast,Umami,Excited
+Arepas,Greek,"Herbs, Cheese, Sauce",727,Snack,Umami,Comforting
+Kebab,Brazilian,"Herbs, Seafood, Milk",353,Dinner,Sweet,Satisfied
+Masala Dosa,Caribbean,"Flour, Herbs, Eggs",744,Breakfast,Aromatic,Nostalgic
+Poutine,Indian,"Sugar, Meat, Butter",338,Snack,Umami,Satisfied
+Ratatouille,Thai,"Flour, Sugar, Meat",616,Dinner,Savory,Comforting
+Jollof Rice,Brazilian,"Cheese, Spices, Vegetables",369,Snack,Savory,Relaxed
+Paneer Butter Masala,Indian,"Vegetables, Butter, Cheese",445,Lunch,Aromatic,Satisfied
+Rogan Josh,Thai,"Sauce, Vegetables, Cheese",847,Snack,Sweet,Excited
+Dal Tadka,Fusion,"Seafood, Meat, Cheese",353,Lunch,Creamy,Excited
+Falafel,Thai,"Meat, Vegetables, Eggs",249,Breakfast,Spicy,Excited
+Fried Rice,Brazilian,"Spices, Seafood, Meat",640,Snack,Creamy,Happy
+Fried Rice,Brazilian,"Flour, Cheese, Butter",317,Lunch,Tangy,Happy
+Tacos,Caribbean,"Seafood, Milk, Eggs",379,Snack,Spicy,Excited
+Shawarma,Indian,"Butter, Seafood, Sugar",659,Lunch,Savory,Happy
+Masala Dosa,Middle Eastern,"Flour, Sugar, Spices",423,Dinner,Spicy,Nostalgic
+Baba Ganoush,Vietnamese,"Vegetables, Sauce, Rice",944,Breakfast,Aromatic,Comforting
+Pasta Alfredo,Mediterranean,"Flour, Sauce, Seafood",588,Snack,Sweet,Excited
+Tandoori Chicken,Caribbean,"Flour, Cheese, Vegetables",612,Breakfast,Aromatic,Nostalgic
+Masala Dosa,Mediterranean,"Flour, Seafood, Spices",807,Snack,Aromatic,Excited
+Bobotie,Thai,"Herbs, Vegetables, Cheese",781,Lunch,Aromatic,Excited
+Peking Duck,Turkish,"Sugar, Spices, Rice",284,Breakfast,Spicy,Nostalgic
+Bibimbap,Middle Eastern,"Sauce, Seafood, Sugar",616,Dinner,Umami,Comforting
+Curry Laksa,Indian,"Vegetables, Butter, Sugar",478,Lunch,Savory,Excited
+Pad Thai,Russian,"Cheese, Sugar, Seafood",246,Snack,Savory,Relaxed
+Kebab,Russian,"Sugar, Herbs, Vegetables",358,Lunch,Umami,Comforting
+Miso Soup,Thai,"Seafood, Eggs, Milk",562,Snack,Aromatic,Nostalgic
+Paneer Butter Masala,Greek,"Flour, Herbs, Eggs",895,Lunch,Aromatic,Comforting
+Falafel,Russian,"Spices, Herbs, Butter",226,Snack,Creamy,Excited
+Poutine,Brazilian,"Spices, Seafood, Sauce",707,Lunch,Sweet,Satisfied
+Clam Chowder,Turkish,"Sugar, Rice, Meat",201,Lunch,Umami,Relaxed
+Miso Soup,Indian,"Meat, Cheese, Herbs",854,Snack,Tangy,Happy
+Sushi Roll,Fusion,"Butter, Sauce, Sugar",774,Snack,Sweet,Relaxed
+Kimchi Stew,Middle Eastern,"Spices, Sauce, Herbs",290,Snack,Spicy,Relaxed
+Falafel,Middle Eastern,"Rice, Eggs, Sauce",808,Snack,Savory,Happy
+Miso Soup,Thai,"Meat, Sugar, Sauce",694,Lunch,Spicy,Relaxed
+Baba Ganoush,Mediterranean,"Butter, Vegetables, Seafood",370,Breakfast,Sweet,Happy
+Tandoori Chicken,Korean,"Sugar, Seafood, Vegetables",995,Lunch,Creamy,Relaxed
+Rogan Josh,Caribbean,"Meat, Cheese, Seafood",563,Lunch,Tangy,Happy
+Miso Soup,Greek,"Butter, Sauce, Seafood",310,Dinner,Sweet,Excited
+Bibimbap,Vietnamese,"Sugar, Rice, Meat",646,Breakfast,Umami,Satisfied
+Dim Sum,Greek,"Cheese, Eggs, Herbs",205,Breakfast,Umami,Nostalgic
+Gumbo,Brazilian,"Rice, Meat, Milk",339,Breakfast,Creamy,Satisfied
+Dim Sum,Russian,"Milk, Sugar, Meat",562,Lunch,Sweet,Happy
+Dim Sum,Greek,"Meat, Rice, Herbs",255,Snack,Sweet,Nostalgic
+Falafel,African,"Milk, Vegetables, Eggs",289,Breakfast,Savory,Relaxed
+Ratatouille,Middle Eastern,"Milk, Sauce, Flour",373,Snack,Sweet,Nostalgic
+Rogan Josh,Brazilian,"Cheese, Rice, Butter",824,Lunch,Tangy,Nostalgic
+Ceviche,Mediterranean,"Eggs, Flour, Seafood",684,Snack,Tangy,Relaxed
+Clam Chowder,Middle Eastern,"Spices, Sugar, Herbs",217,Breakfast,Creamy,Nostalgic
+Bibimbap,Indian,"Milk, Sugar, Cheese",475,Dinner,Creamy,Comforting
+Bibimbap,African,"Seafood, Flour, Sauce",686,Lunch,Aromatic,Excited
+Poutine,Thai,"Butter, Spices, Herbs",305,Dinner,Aromatic,Satisfied
+Paella,Caribbean,"Butter, Rice, Meat",874,Breakfast,Sweet,Excited
+Butter Chicken,Indian,"Sauce, Sugar, Herbs",233,Breakfast,Spicy,Comforting
+Jollof Rice,Fusion,"Sauce, Rice, Spices",581,Breakfast,Tangy,Excited
+Dal Tadka,Indian,"Meat, Vegetables, Herbs",581,Breakfast,Spicy,Nostalgic
+Baba Ganoush,African,"Flour, Milk, Butter",481,Breakfast,Savory,Comforting
+Pho,Turkish,"Sauce, Sugar, Butter",826,Snack,Creamy,Happy
+Pho,Korean,"Herbs, Butter, Sugar",209,Lunch,Tangy,Relaxed
+Curry Laksa,Turkish,"Cheese, Butter, Seafood",694,Dinner,Savory,Comforting
+Arepas,Turkish,"Vegetables, Meat, Herbs",692,Lunch,Sweet,Excited
+Tamales,Fusion,"Milk, Vegetables, Eggs",582,Snack,Tangy,Comforting
+Churrasco,Caribbean,"Butter, Sauce, Meat",585,Breakfast,Savory,Relaxed
+Moussaka,Indian,"Eggs, Butter, Spices",939,Lunch,Sweet,Nostalgic
+Paella,Brazilian,"Seafood, Cheese, Butter",209,Lunch,Creamy,Nostalgic
+Moussaka,Russian,"Cheese, Flour, Vegetables",920,Lunch,Umami,Satisfied
+Bobotie,Brazilian,"Spices, Seafood, Cheese",565,Dinner,Sweet,Happy
+Miso Soup,Vietnamese,"Rice, Vegetables, Cheese",322,Snack,Spicy,Satisfied
+Fried Rice,Middle Eastern,"Sauce, Herbs, Spices",371,Snack,Aromatic,Nostalgic
+Falafel,Caribbean,"Eggs, Milk, Cheese",776,Lunch,Tangy,Happy
+Peking Duck,Brazilian,"Butter, Meat, Herbs",820,Dinner,Umami,Nostalgic
+Sushi Roll,Thai,"Milk, Butter, Cheese",601,Breakfast,Aromatic,Excited
+Peking Duck,Fusion,"Flour, Milk, Butter",226,Breakfast,Creamy,Relaxed
+Pad Thai,Middle Eastern,"Butter, Sauce, Eggs",991,Lunch,Creamy,Satisfied
+Tacos,Korean,"Herbs, Cheese, Eggs",289,Snack,Creamy,Happy
+Samosa,Vietnamese,"Spices, Milk, Rice",618,Lunch,Spicy,Nostalgic
+Jollof Rice,Middle Eastern,"Cheese, Sauce, Flour",271,Dinner,Savory,Nostalgic
+Miso Soup,Korean,"Rice, Seafood, Flour",360,Breakfast,Umami,Comforting
+Ratatouille,Mediterranean,"Butter, Eggs, Meat",505,Breakfast,Sweet,Comforting
+Bobotie,Brazilian,"Rice, Sauce, Milk",521,Snack,Tangy,Nostalgic
+Tamales,Greek,"Sugar, Milk, Herbs",792,Breakfast,Aromatic,Excited
+Baklava,Turkish,"Rice, Milk, Herbs",386,Snack,Tangy,Nostalgic
+Ceviche,African,"Sugar, Sauce, Rice",774,Lunch,Aromatic,Excited
+Samosa,African,"Herbs, Meat, Seafood",984,Breakfast,Umami,Satisfied
+Sushi Roll,Korean,"Spices, Flour, Rice",449,Lunch,Savory,Happy
+Baklava,Turkish,"Spices, Meat, Butter",915,Lunch,Aromatic,Happy
+Kimchi Stew,Thai,"Flour, Seafood, Eggs",541,Dinner,Umami,Relaxed
+Kebab,Vietnamese,"Spices, Flour, Seafood",378,Snack,Umami,Happy
+Baba Ganoush,Brazilian,"Meat, Vegetables, Sauce",990,Snack,Creamy,Satisfied
+Masala Dosa,Thai,"Butter, Flour, Rice",969,Dinner,Aromatic,Happy
+Dim Sum,Brazilian,"Seafood, Sugar, Meat",903,Dinner,Spicy,Excited
+Gumbo,Vietnamese,"Meat, Eggs, Sauce",223,Lunch,Spicy,Comforting
+Laksa,Brazilian,"Milk, Rice, Sauce",245,Breakfast,Sweet,Comforting
+Fried Rice,Brazilian,"Milk, Sauce, Meat",655,Snack,Creamy,Nostalgic
+Masala Dosa,Korean,"Herbs, Seafood, Butter",289,Lunch,Tangy,Nostalgic
+Kimchi Stew,Mediterranean,"Meat, Butter, Flour",266,Lunch,Spicy,Excited
+Miso Soup,Caribbean,"Flour, Herbs, Eggs",648,Breakfast,Tangy,Nostalgic
+Goulash,Korean,"Herbs, Butter, Vegetables",540,Dinner,Spicy,Comforting
+Paneer Butter Masala,Russian,"Butter, Sugar, Milk",796,Breakfast,Spicy,Satisfied
+Masala Dosa,Greek,"Eggs, Seafood, Herbs",590,Dinner,Sweet,Comforting
+Rogan Josh,Thai,"Eggs, Butter, Herbs",810,Breakfast,Aromatic,Satisfied
+Paneer Butter Masala,Brazilian,"Eggs, Vegetables, Rice",483,Snack,Umami,Nostalgic
+Poutine,Caribbean,"Rice, Meat, Cheese",520,Breakfast,Aromatic,Happy
+Ceviche,Fusion,"Flour, Cheese, Eggs",359,Breakfast,Spicy,Relaxed
+Paneer Butter Masala,Thai,"Sauce, Vegetables, Cheese",202,Lunch,Creamy,Happy
+Ceviche,Vietnamese,"Vegetables, Rice, Eggs",929,Breakfast,Tangy,Relaxed
+Kimchi Stew,Greek,"Herbs, Meat, Flour",300,Breakfast,Creamy,Excited
+Samosa,Brazilian,"Meat, Eggs, Herbs",331,Snack,Aromatic,Comforting
+Clam Chowder,Greek,"Spices, Sugar, Milk",751,Lunch,Spicy,Comforting
+Moussaka,Middle Eastern,"Sugar, Herbs, Seafood",587,Dinner,Tangy,Relaxed
+Biryani,Fusion,"Sugar, Seafood, Milk",998,Breakfast,Creamy,Excited
+Biryani,Greek,"Eggs, Meat, Spices",1000,Breakfast,Sweet,Relaxed
+Hummus,Vietnamese,"Sauce, Spices, Vegetables",437,Breakfast,Savory,Comforting
+Tamales,Thai,"Cheese, Flour, Rice",934,Breakfast,Tangy,Comforting
+Ceviche,Turkish,"Flour, Eggs, Butter",512,Breakfast,Creamy,Satisfied
+Miso Soup,Mediterranean,"Butter, Sugar, Cheese",587,Breakfast,Spicy,Nostalgic
+Pad Thai,Mediterranean,"Spices, Vegetables, Sugar",459,Lunch,Sweet,Satisfied
+Kimchi Stew,Indian,"Meat, Seafood, Herbs",603,Lunch,Tangy,Happy
+Peking Duck,Korean,"Spices, Seafood, Flour",691,Lunch,Savory,Happy
+Ratatouille,Korean,"Cheese, Meat, Sugar",678,Breakfast,Sweet,Relaxed
+Kimchi Stew,Vietnamese,"Sauce, Milk, Rice",480,Snack,Creamy,Comforting
+Fried Rice,African,"Rice, Sauce, Vegetables",614,Dinner,Aromatic,Happy
+Miso Soup,Brazilian,"Spices, Rice, Seafood",977,Snack,Spicy,Comforting
+Rogan Josh,African,"Spices, Herbs, Flour",305,Snack,Creamy,Relaxed
+Churrasco,Greek,"Seafood, Spices, Cheese",917,Breakfast,Sweet,Nostalgic
+Moussaka,African,"Meat, Spices, Vegetables",534,Breakfast,Creamy,Excited
+Kebab,Mediterranean,"Vegetables, Milk, Eggs",299,Breakfast,Sweet,Nostalgic
+Chimichanga,Korean,"Sauce, Milk, Meat",473,Lunch,Tangy,Happy
+Fried Rice,Indian,"Butter, Flour, Herbs",318,Breakfast,Creamy,Satisfied
+Churrasco,Vietnamese,"Sugar, Sauce, Milk",578,Snack,Umami,Excited
+Peking Duck,Middle Eastern,"Herbs, Sugar, Rice",946,Breakfast,Umami,Happy
+Rogan Josh,Korean,"Milk, Seafood, Meat",422,Breakfast,Sweet,Comforting
+Baklava,Russian,"Butter, Meat, Sugar",253,Lunch,Spicy,Satisfied
+Masala Dosa,Brazilian,"Eggs, Seafood, Sugar",938,Dinner,Umami,Happy
+Jollof Rice,Vietnamese,"Eggs, Rice, Spices",629,Snack,Aromatic,Nostalgic
+Kebab,Caribbean,"Eggs, Vegetables, Spices",887,Dinner,Umami,Nostalgic
+Laksa,Russian,"Herbs, Seafood, Sauce",631,Snack,Umami,Nostalgic
+Fried Rice,Thai,"Vegetables, Butter, Sugar",232,Snack,Umami,Excited
+Kimchi Stew,Russian,"Sugar, Butter, Rice",575,Lunch,Aromatic,Happy
+Tandoori Chicken,Fusion,"Seafood, Flour, Cheese",739,Snack,Savory,Relaxed
+Moussaka,Korean,"Seafood, Flour, Butter",919,Snack,Spicy,Happy
+Shawarma,Indian,"Eggs, Seafood, Spices",792,Dinner,Aromatic,Comforting
+Masala Dosa,Caribbean,"Meat, Sugar, Vegetables",907,Snack,Creamy,Comforting
+Biryani,Vietnamese,"Milk, Spices, Cheese",886,Dinner,Savory,Excited
+Tamales,Turkish,"Eggs, Butter, Cheese",750,Dinner,Spicy,Happy
+Bobotie,Vietnamese,"Milk, Sauce, Meat",776,Lunch,Aromatic,Relaxed
+Sushi Roll,Korean,"Sugar, Spices, Cheese",827,Dinner,Sweet,Nostalgic
+Kimchi Stew,African,"Cheese, Flour, Butter",327,Snack,Aromatic,Excited
+Poutine,Turkish,"Sauce, Milk, Eggs",936,Lunch,Savory,Nostalgic
+Moussaka,African,"Milk, Cheese, Rice",799,Lunch,Umami,Comforting
+Peking Duck,Indian,"Sugar, Sauce, Herbs",770,Dinner,Creamy,Excited
+Tamales,African,"Eggs, Butter, Flour",878,Lunch,Creamy,Excited
+Clam Chowder,Vietnamese,"Spices, Herbs, Butter",235,Dinner,Sweet,Satisfied
+Baba Ganoush,Mediterranean,"Spices, Milk, Butter",411,Dinner,Sweet,Satisfied
+Kebab,African,"Herbs, Meat, Cheese",446,Snack,Tangy,Relaxed
+Butter Chicken,Korean,"Sauce, Herbs, Meat",917,Lunch,Creamy,Excited
+Biryani,Middle Eastern,"Spices, Meat, Vegetables",956,Dinner,Savory,Excited
+Ceviche,Thai,"Butter, Vegetables, Spices",694,Breakfast,Sweet,Nostalgic
+Ceviche,Russian,"Herbs, Vegetables, Meat",277,Snack,Savory,Excited
+Baklava,Turkish,"Milk, Sauce, Sugar",756,Breakfast,Spicy,Comforting
+Miso Soup,African,"Herbs, Eggs, Sauce",454,Lunch,Savory,Comforting
+Ratatouille,Vietnamese,"Flour, Rice, Spices",573,Dinner,Sweet,Relaxed
+Bibimbap,Greek,"Butter, Vegetables, Sauce",630,Lunch,Spicy,Happy
+Goulash,African,"Spices, Butter, Sauce",472,Snack,Savory,Happy
+Moussaka,Turkish,"Herbs, Seafood, Milk",506,Snack,Creamy,Nostalgic
+Tandoori Chicken,Russian,"Sugar, Butter, Eggs",419,Dinner,Spicy,Comforting
+Laksa,Vietnamese,"Flour, Spices, Herbs",262,Dinner,Creamy,Satisfied
+Arepas,Greek,"Flour, Seafood, Milk",216,Dinner,Sweet,Relaxed
+Goulash,Turkish,"Flour, Cheese, Spices",577,Dinner,Spicy,Nostalgic
+Jollof Rice,Greek,"Butter, Flour, Sauce",459,Lunch,Savory,Comforting
+Chimichanga,Brazilian,"Flour, Rice, Sugar",679,Dinner,Spicy,Happy
+Clam Chowder,Vietnamese,"Butter, Rice, Sugar",815,Breakfast,Tangy,Nostalgic
+Empanadas,Greek,"Vegetables, Cheese, Eggs",559,Breakfast,Tangy,Happy
+Dal Tadka,Indian,"Rice, Butter, Eggs",846,Dinner,Savory,Excited
+Hummus,Russian,"Milk, Butter, Vegetables",484,Breakfast,Sweet,Happy
+Clam Chowder,Indian,"Rice, Vegetables, Flour",453,Lunch,Savory,Relaxed
+Jollof Rice,Turkish,"Seafood, Rice, Herbs",755,Lunch,Aromatic,Satisfied
+Churrasco,Greek,"Milk, Eggs, Sugar",604,Lunch,Umami,Nostalgic
+Butter Chicken,Korean,"Milk, Eggs, Herbs",603,Breakfast,Spicy,Happy
+Chimichanga,Brazilian,"Cheese, Spices, Butter",679,Breakfast,Tangy,Satisfied
+Masala Dosa,Mediterranean,"Sauce, Meat, Herbs",831,Snack,Spicy,Relaxed
+Churrasco,Fusion,"Meat, Vegetables, Butter",628,Snack,Savory,Comforting
+Tacos,Middle Eastern,"Sugar, Herbs, Vegetables",589,Snack,Tangy,Comforting
+Tacos,Korean,"Vegetables, Cheese, Seafood",576,Snack,Savory,Satisfied
+Paneer Butter Masala,Middle Eastern,"Rice, Seafood, Sauce",236,Breakfast,Savory,Excited
+Moussaka,Brazilian,"Meat, Vegetables, Rice",292,Snack,Tangy,Happy
+Dim Sum,Russian,"Meat, Cheese, Sauce",507,Lunch,Spicy,Relaxed
+Bibimbap,African,"Cheese, Milk, Sugar",770,Dinner,Tangy,Nostalgic
+Moussaka,Mediterranean,"Herbs, Spices, Seafood",785,Breakfast,Savory,Nostalgic
+Poutine,Caribbean,"Sugar, Spices, Eggs",663,Snack,Umami,Relaxed
+Poutine,Thai,"Seafood, Butter, Sauce",696,Breakfast,Spicy,Excited
+Ceviche,Mediterranean,"Seafood, Butter, Milk",390,Snack,Tangy,Nostalgic
+Tamales,Turkish,"Spices, Seafood, Vegetables",249,Dinner,Creamy,Nostalgic
+Rogan Josh,Fusion,"Seafood, Butter, Cheese",403,Dinner,Sweet,Relaxed
+Bibimbap,Vietnamese,"Cheese, Butter, Meat",466,Dinner,Aromatic,Nostalgic
+Shawarma,African,"Meat, Milk, Eggs",734,Dinner,Spicy,Satisfied
+Poutine,Mediterranean,"Sauce, Herbs, Eggs",316,Lunch,Aromatic,Relaxed
+Paella,Brazilian,"Eggs, Sugar, Meat",264,Snack,Tangy,Relaxed
+Bobotie,Russian,"Seafood, Milk, Cheese",641,Breakfast,Tangy,Nostalgic
+Pad Thai,Mediterranean,"Sugar, Milk, Seafood",817,Breakfast,Tangy,Satisfied
+Paella,Indian,"Meat, Seafood, Eggs",444,Dinner,Tangy,Relaxed
+Pho,African,"Spices, Flour, Sugar",485,Snack,Spicy,Nostalgic
+Shawarma,Middle Eastern,"Cheese, Rice, Eggs",498,Snack,Sweet,Nostalgic
+Paella,African,"Butter, Sauce, Sugar",525,Snack,Creamy,Relaxed
+Gumbo,Middle Eastern,"Herbs, Sugar, Butter",904,Snack,Spicy,Happy
+Paella,Indian,"Cheese, Seafood, Butter",340,Dinner,Spicy,Excited
+Jollof Rice,Indian,"Cheese, Herbs, Spices",258,Breakfast,Savory,Excited
+Gumbo,Fusion,"Butter, Vegetables, Seafood",933,Snack,Tangy,Excited
+Dim Sum,Fusion,"Sugar, Milk, Vegetables",326,Lunch,Tangy,Relaxed
+Pad Thai,Thai,"Cheese, Spices, Butter",982,Snack,Spicy,Comforting
+Bobotie,Middle Eastern,"Cheese, Vegetables, Meat",951,Lunch,Savory,Happy
+Goulash,Thai,"Meat, Flour, Milk",854,Dinner,Aromatic,Nostalgic
+Hummus,Indian,"Spices, Cheese, Rice",297,Breakfast,Creamy,Relaxed
+Fried Rice,Thai,"Eggs, Cheese, Sugar",378,Lunch,Tangy,Comforting
+Jollof Rice,Turkish,"Milk, Sauce, Eggs",693,Breakfast,Tangy,Comforting
+Fried Rice,African,"Sugar, Spices, Vegetables",803,Snack,Umami,Comforting
+Kimchi Stew,African,"Flour, Spices, Vegetables",672,Dinner,Aromatic,Satisfied
+Peking Duck,Thai,"Seafood, Butter, Meat",482,Lunch,Spicy,Happy
+Shawarma,Brazilian,"Sauce, Spices, Rice",882,Lunch,Savory,Happy
+Sushi Roll,Thai,"Milk, Vegetables, Sugar",446,Snack,Spicy,Happy
+Tamales,African,"Rice, Sauce, Seafood",999,Snack,Sweet,Relaxed
+Curry Laksa,Indian,"Sauce, Rice, Meat",691,Lunch,Spicy,Comforting
+Bibimbap,Brazilian,"Herbs, Seafood, Flour",963,Snack,Aromatic,Comforting
+Tandoori Chicken,Mediterranean,"Meat, Cheese, Eggs",704,Breakfast,Creamy,Comforting
+Paella,Indian,"Herbs, Meat, Spices",678,Snack,Creamy,Excited
+Churrasco,Korean,"Eggs, Milk, Sugar",260,Breakfast,Creamy,Excited
+Curry Laksa,Vietnamese,"Milk, Meat, Sugar",718,Dinner,Sweet,Nostalgic
+Pho,Indian,"Rice, Cheese, Eggs",612,Lunch,Savory,Relaxed
+Tandoori Chicken,Middle Eastern,"Spices, Butter, Sugar",272,Snack,Spicy,Happy
+Kebab,Fusion,"Meat, Rice, Vegetables",670,Snack,Creamy,Happy
+Moussaka,Brazilian,"Sauce, Milk, Cheese",978,Lunch,Savory,Happy
+Falafel,Korean,"Flour, Meat, Sauce",326,Breakfast,Tangy,Relaxed
+Masala Dosa,African,"Eggs, Sugar, Rice",989,Lunch,Creamy,Comforting
+Kebab,Mediterranean,"Rice, Sugar, Butter",261,Lunch,Spicy,Satisfied
+Ceviche,Russian,"Rice, Sugar, Butter",911,Dinner,Sweet,Comforting
+Kebab,Greek,"Meat, Milk, Herbs",244,Snack,Umami,Happy
+Goulash,Vietnamese,"Rice, Seafood, Sugar",356,Lunch,Creamy,Happy
+Dim Sum,African,"Vegetables, Meat, Herbs",551,Dinner,Tangy,Nostalgic
+Fried Rice,Caribbean,"Flour, Sugar, Eggs",547,Dinner,Tangy,Satisfied
+Bibimbap,Vietnamese,"Sugar, Meat, Vegetables",299,Lunch,Umami,Comforting
+Empanadas,Russian,"Seafood, Herbs, Spices",773,Breakfast,Umami,Relaxed
+Gumbo,Brazilian,"Sauce, Flour, Vegetables",446,Dinner,Spicy,Comforting
+Bobotie,Russian,"Meat, Sugar, Milk",857,Snack,Aromatic,Comforting
+Curry Laksa,Mediterranean,"Meat, Eggs, Herbs",284,Dinner,Umami,Comforting
+Tacos,Middle Eastern,"Sugar, Flour, Cheese",414,Snack,Savory,Excited
+Hummus,Turkish,"Seafood, Meat, Butter",334,Snack,Umami,Satisfied
+Tacos,Brazilian,"Flour, Sugar, Seafood",346,Snack,Creamy,Comforting
+Pasta Alfredo,Thai,"Seafood, Eggs, Flour",837,Lunch,Savory,Satisfied
+Ratatouille,Mediterranean,"Meat, Herbs, Eggs",721,Breakfast,Tangy,Excited
+Laksa,Thai,"Herbs, Milk, Flour",779,Breakfast,Creamy,Relaxed
+Pasta Alfredo,Russian,"Sauce, Meat, Sugar",765,Snack,Sweet,Excited
+Samosa,Fusion,"Eggs, Sugar, Herbs",671,Snack,Sweet,Nostalgic
+Bobotie,Thai,"Herbs, Spices, Sugar",770,Dinner,Tangy,Nostalgic
+Goulash,Brazilian,"Spices, Meat, Sauce",653,Lunch,Savory,Nostalgic
+Kimchi Stew,Thai,"Cheese, Butter, Spices",543,Lunch,Sweet,Excited
+Clam Chowder,Korean,"Flour, Butter, Rice",816,Lunch,Spicy,Comforting
+Ratatouille,Vietnamese,"Cheese, Sauce, Meat",572,Breakfast,Creamy,Nostalgic
+Laksa,Indian,"Sauce, Seafood, Sugar",406,Dinner,Tangy,Happy
+Jollof Rice,Russian,"Rice, Seafood, Milk",875,Snack,Spicy,Nostalgic
+Clam Chowder,Caribbean,"Meat, Eggs, Herbs",839,Lunch,Creamy,Happy
+Paella,Fusion,"Meat, Sauce, Milk",681,Breakfast,Umami,Excited
+Pho,Vietnamese,"Spices, Flour, Sugar",211,Dinner,Sweet,Nostalgic
+Sushi Roll,Middle Eastern,"Rice, Milk, Cheese",648,Breakfast,Tangy,Happy
+Butter Chicken,Mediterranean,"Rice, Seafood, Spices",529,Breakfast,Creamy,Nostalgic
+Miso Soup,Russian,"Meat, Spices, Cheese",314,Snack,Spicy,Satisfied
+Shawarma,Caribbean,"Sugar, Butter, Flour",277,Dinner,Sweet,Comforting
+Dal Tadka,Middle Eastern,"Sugar, Cheese, Spices",500,Dinner,Aromatic,Excited
+Tandoori Chicken,Brazilian,"Meat, Rice, Flour",332,Lunch,Sweet,Happy
+Peking Duck,Korean,"Milk, Eggs, Rice",308,Lunch,Sweet,Excited
+Kimchi Stew,Brazilian,"Meat, Herbs, Spices",468,Snack,Spicy,Comforting
+Biryani,Turkish,"Milk, Meat, Sugar",814,Snack,Umami,Relaxed
+Jollof Rice,African,"Herbs, Flour, Meat",871,Snack,Creamy,Nostalgic
+Jollof Rice,Mediterranean,"Meat, Herbs, Butter",377,Snack,Sweet,Relaxed
+Goulash,Russian,"Sauce, Flour, Cheese",646,Dinner,Sweet,Excited
+Hummus,Greek,"Butter, Seafood, Sauce",334,Dinner,Savory,Comforting
+Paella,African,"Eggs, Sauce, Butter",709,Breakfast,Spicy,Excited
+Tamales,Vietnamese,"Rice, Meat, Flour",811,Snack,Aromatic,Comforting
+Butter Chicken,Fusion,"Meat, Seafood, Herbs",951,Lunch,Creamy,Excited
+Moussaka,Thai,"Meat, Flour, Spices",360,Dinner,Umami,Excited
+Poutine,Turkish,"Seafood, Cheese, Sauce",765,Snack,Creamy,Happy
+Sushi Roll,Russian,"Herbs, Rice, Seafood",529,Dinner,Creamy,Nostalgic
+Curry Laksa,Middle Eastern,"Milk, Sugar, Cheese",951,Dinner,Creamy,Nostalgic
+Samosa,Fusion,"Meat, Milk, Spices",984,Snack,Savory,Happy
+Dal Tadka,Middle Eastern,"Herbs, Vegetables, Flour",713,Breakfast,Spicy,Happy
+Miso Soup,Middle Eastern,"Milk, Flour, Cheese",321,Snack,Spicy,Nostalgic
+Jollof Rice,Caribbean,"Meat, Eggs, Sugar",420,Dinner,Savory,Nostalgic
+Falafel,Korean,"Herbs, Spices, Meat",410,Lunch,Umami,Comforting
+Miso Soup,African,"Rice, Milk, Flour",756,Dinner,Tangy,Comforting
+Dal Tadka,Vietnamese,"Sauce, Milk, Cheese",654,Dinner,Tangy,Satisfied
+Pad Thai,Fusion,"Eggs, Milk, Cheese",876,Dinner,Creamy,Happy
+Baba Ganoush,Brazilian,"Vegetables, Herbs, Milk",931,Dinner,Umami,Happy
+Clam Chowder,Middle Eastern,"Milk, Sugar, Herbs",445,Snack,Umami,Nostalgic
+Tacos,Turkish,"Herbs, Eggs, Cheese",639,Dinner,Spicy,Excited
+Masala Dosa,Fusion,"Butter, Milk, Sugar",674,Breakfast,Umami,Relaxed
+Peking Duck,Greek,"Sugar, Vegetables, Sauce",259,Snack,Aromatic,Comforting
+Paneer Butter Masala,Caribbean,"Meat, Sugar, Spices",475,Dinner,Creamy,Excited
+Tamales,Greek,"Cheese, Spices, Herbs",514,Lunch,Savory,Happy
+Gumbo,Turkish,"Herbs, Meat, Milk",457,Dinner,Sweet,Happy
+Tamales,Thai,"Sauce, Flour, Meat",847,Lunch,Aromatic,Happy
+Tamales,Russian,"Sugar, Rice, Spices",568,Lunch,Sweet,Nostalgic
+Kebab,Thai,"Vegetables, Meat, Cheese",886,Snack,Spicy,Satisfied
+Tacos,Caribbean,"Spices, Flour, Butter",708,Breakfast,Tangy,Satisfied
+Fried Rice,Turkish,"Cheese, Sugar, Seafood",708,Snack,Savory,Excited
+Masala Dosa,Middle Eastern,"Cheese, Rice, Meat",794,Breakfast,Umami,Nostalgic
+Curry Laksa,Middle Eastern,"Sauce, Seafood, Meat",758,Snack,Umami,Nostalgic
+Pho,Vietnamese,"Eggs, Rice, Spices",387,Breakfast,Tangy,Relaxed
+Kimchi Stew,Indian,"Eggs, Sauce, Butter",512,Breakfast,Sweet,Comforting
+Empanadas,Greek,"Vegetables, Sugar, Rice",911,Snack,Umami,Satisfied
+Kebab,Greek,"Sauce, Herbs, Milk",597,Snack,Savory,Nostalgic
+Kebab,Turkish,"Herbs, Flour, Vegetables",284,Dinner,Savory,Satisfied
+Empanadas,Thai,"Sauce, Sugar, Meat",469,Dinner,Aromatic,Nostalgic
+Moussaka,Turkish,"Flour, Sauce, Spices",526,Breakfast,Sweet,Relaxed
+Gumbo,Brazilian,"Rice, Vegetables, Cheese",564,Dinner,Savory,Relaxed
+Tandoori Chicken,Turkish,"Eggs, Sauce, Seafood",788,Lunch,Aromatic,Relaxed
+Gumbo,Indian,"Seafood, Flour, Sugar",898,Snack,Creamy,Nostalgic
+Jollof Rice,African,"Spices, Seafood, Milk",232,Breakfast,Umami,Nostalgic
+Paella,Mediterranean,"Rice, Flour, Sugar",947,Breakfast,Tangy,Excited
+Baba Ganoush,African,"Cheese, Vegetables, Milk",917,Lunch,Creamy,Nostalgic
+Pad Thai,Middle Eastern,"Sauce, Vegetables, Meat",262,Dinner,Spicy,Relaxed
+Ceviche,Fusion,"Eggs, Milk, Rice",813,Snack,Tangy,Nostalgic
+Bobotie,Russian,"Eggs, Flour, Milk",454,Dinner,Tangy,Happy
+Pho,African,"Milk, Flour, Rice",508,Snack,Umami,Excited
+Kimchi Stew,Mediterranean,"Spices, Vegetables, Sugar",343,Breakfast,Creamy,Comforting
+Hummus,African,"Milk, Sugar, Flour",695,Breakfast,Umami,Satisfied
+Peking Duck,Korean,"Herbs, Vegetables, Meat",251,Breakfast,Sweet,Satisfied
+Jollof Rice,Thai,"Seafood, Vegetables, Sauce",730,Lunch,Sweet,Excited
+Sushi Roll,Turkish,"Spices, Milk, Cheese",707,Lunch,Sweet,Nostalgic
+Butter Chicken,African,"Seafood, Meat, Eggs",597,Snack,Umami,Excited
+Fried Rice,Greek,"Meat, Cheese, Butter",816,Snack,Aromatic,Comforting
+Paella,Russian,"Herbs, Flour, Eggs",567,Breakfast,Spicy,Relaxed
+Gumbo,Middle Eastern,"Sugar, Rice, Seafood",689,Breakfast,Umami,Nostalgic
+Kimchi Stew,Vietnamese,"Spices, Meat, Eggs",748,Lunch,Umami,Happy
+Chimichanga,Greek,"Eggs, Butter, Flour",912,Breakfast,Tangy,Satisfied
+Masala Dosa,Brazilian,"Seafood, Eggs, Herbs",384,Breakfast,Savory,Nostalgic
+Goulash,Caribbean,"Cheese, Sugar, Seafood",720,Dinner,Tangy,Satisfied
+Fried Rice,Korean,"Sauce, Herbs, Cheese",877,Snack,Sweet,Happy
+Tandoori Chicken,Fusion,"Sauce, Milk, Butter",540,Breakfast,Creamy,Excited
+Tandoori Chicken,Middle Eastern,"Sauce, Herbs, Butter",895,Dinner,Spicy,Excited
+Pad Thai,Thai,"Meat, Cheese, Milk",320,Snack,Tangy,Satisfied
+Ratatouille,Caribbean,"Rice, Vegetables, Herbs",972,Lunch,Spicy,Nostalgic
+Tandoori Chicken,Korean,"Rice, Flour, Spices",478,Breakfast,Savory,Excited
+Dal Tadka,Vietnamese,"Seafood, Milk, Spices",490,Lunch,Savory,Nostalgic
+Moussaka,Greek,"Eggs, Vegetables, Cheese",751,Dinner,Sweet,Happy
+Moussaka,Greek,"Herbs, Butter, Eggs",369,Snack,Tangy,Comforting
+Fried Rice,Thai,"Cheese, Milk, Sugar",836,Snack,Sweet,Excited
+Bobotie,Middle Eastern,"Milk, Cheese, Vegetables",257,Lunch,Sweet,Happy
+Fried Rice,Korean,"Vegetables, Cheese, Flour",959,Lunch,Sweet,Excited
+Shawarma,Brazilian,"Milk, Spices, Eggs",905,Breakfast,Sweet,Comforting
+Baklava,Korean,"Flour, Eggs, Sugar",662,Breakfast,Aromatic,Excited
+Tamales,Greek,"Herbs, Butter, Sugar",451,Lunch,Aromatic,Comforting
+Peking Duck,Turkish,"Sugar, Butter, Seafood",547,Breakfast,Aromatic,Relaxed
+Pasta Alfredo,Fusion,"Flour, Herbs, Rice",691,Lunch,Savory,Nostalgic
+Arepas,African,"Flour, Sugar, Eggs",824,Lunch,Spicy,Comforting
+Moussaka,Middle Eastern,"Cheese, Spices, Eggs",372,Dinner,Creamy,Happy
+Falafel,Greek,"Spices, Flour, Eggs",376,Breakfast,Sweet,Happy
+Tandoori Chicken,Mediterranean,"Butter, Flour, Meat",615,Lunch,Sweet,Happy
+Poutine,Turkish,"Milk, Vegetables, Flour",580,Dinner,Umami,Relaxed
+Jollof Rice,Vietnamese,"Rice, Sauce, Spices",885,Dinner,Creamy,Excited
+Baklava,African,"Meat, Sauce, Spices",314,Lunch,Sweet,Excited
+Pad Thai,Indian,"Herbs, Butter, Eggs",967,Snack,Creamy,Excited
+Moussaka,Middle Eastern,"Butter, Sugar, Rice",513,Breakfast,Savory,Nostalgic
+Samosa,Indian,"Flour, Milk, Butter",220,Dinner,Aromatic,Excited
+Hummus,Turkish,"Eggs, Rice, Herbs",436,Dinner,Aromatic,Excited
+Paneer Butter Masala,Thai,"Sugar, Flour, Spices",724,Dinner,Spicy,Comforting
+Jollof Rice,Caribbean,"Cheese, Milk, Spices",991,Dinner,Tangy,Happy
+Samosa,Middle Eastern,"Cheese, Milk, Herbs",281,Snack,Spicy,Comforting
+Dim Sum,Russian,"Butter, Seafood, Spices",870,Lunch,Sweet,Comforting
+Ratatouille,Caribbean,"Sauce, Rice, Spices",410,Lunch,Aromatic,Comforting
+Baklava,Middle Eastern,"Sauce, Butter, Vegetables",649,Dinner,Aromatic,Comforting
+Ceviche,Turkish,"Milk, Sugar, Butter",855,Lunch,Creamy,Comforting
+Curry Laksa,Korean,"Sugar, Sauce, Flour",949,Snack,Umami,Excited
+Moussaka,Fusion,"Seafood, Butter, Rice",709,Snack,Aromatic,Nostalgic
+Fried Rice,Fusion,"Vegetables, Rice, Butter",487,Dinner,Tangy,Relaxed
+Bobotie,Indian,"Cheese, Sugar, Spices",390,Breakfast,Tangy,Excited
+Moussaka,Mediterranean,"Eggs, Seafood, Meat",228,Snack,Tangy,Excited
+Sushi Roll,Fusion,"Eggs, Meat, Butter",957,Breakfast,Sweet,Nostalgic
+Sushi Roll,Vietnamese,"Eggs, Sugar, Herbs",316,Breakfast,Umami,Satisfied
+Miso Soup,Middle Eastern,"Meat, Flour, Rice",630,Lunch,Aromatic,Happy
+Dal Tadka,Greek,"Eggs, Cheese, Sauce",700,Snack,Aromatic,Excited
+Baklava,Indian,"Milk, Spices, Butter",307,Breakfast,Creamy,Satisfied
+Paella,Thai,"Seafood, Milk, Herbs",463,Lunch,Tangy,Nostalgic
+Paneer Butter Masala,Mediterranean,"Vegetables, Rice, Flour",926,Snack,Savory,Excited
+Ratatouille,Korean,"Butter, Sauce, Herbs",595,Snack,Creamy,Excited
+Goulash,Mediterranean,"Spices, Herbs, Sauce",952,Breakfast,Umami,Nostalgic
+Butter Chicken,Brazilian,"Milk, Spices, Meat",685,Breakfast,Umami,Nostalgic
+Masala Dosa,Greek,"Sauce, Milk, Spices",467,Breakfast,Umami,Comforting
+Biryani,Thai,"Vegetables, Sugar, Flour",574,Lunch,Spicy,Relaxed
+Ceviche,Turkish,"Sugar, Spices, Meat",338,Snack,Sweet,Comforting
+Empanadas,Korean,"Cheese, Meat, Rice",219,Breakfast,Spicy,Excited
+Ratatouille,Thai,"Flour, Sauce, Herbs",340,Snack,Tangy,Happy
+Goulash,Caribbean,"Spices, Seafood, Sugar",828,Breakfast,Tangy,Relaxed
+Laksa,Fusion,"Vegetables, Seafood, Meat",545,Snack,Aromatic,Excited
+Empanadas,Indian,"Vegetables, Herbs, Flour",336,Lunch,Aromatic,Nostalgic
+Ratatouille,African,"Meat, Eggs, Spices",280,Lunch,Creamy,Excited
+Tamales,Russian,"Eggs, Butter, Spices",473,Snack,Sweet,Comforting
+Shawarma,Indian,"Seafood, Eggs, Meat",211,Breakfast,Tangy,Relaxed
+Curry Laksa,Greek,"Milk, Meat, Sauce",754,Snack,Sweet,Happy
+Jollof Rice,Russian,"Butter, Vegetables, Cheese",983,Snack,Spicy,Satisfied
+Moussaka,Middle Eastern,"Cheese, Herbs, Vegetables",275,Snack,Spicy,Nostalgic
+Paneer Butter Masala,Brazilian,"Sauce, Milk, Vegetables",761,Dinner,Umami,Happy
+Baklava,Fusion,"Eggs, Vegetables, Meat",466,Snack,Tangy,Satisfied
+Poutine,Mediterranean,"Seafood, Spices, Butter",307,Snack,Savory,Relaxed
+Bobotie,Caribbean,"Vegetables, Sauce, Seafood",432,Snack,Savory,Satisfied
+Ceviche,Fusion,"Sauce, Spices, Flour",578,Lunch,Umami,Excited
+Goulash,Greek,"Herbs, Milk, Cheese",908,Lunch,Creamy,Excited
+Miso Soup,Korean,"Vegetables, Butter, Milk",707,Lunch,Sweet,Relaxed
+Moussaka,African,"Sauce, Eggs, Meat",795,Snack,Aromatic,Satisfied
+Chimichanga,Middle Eastern,"Herbs, Spices, Cheese",217,Dinner,Spicy,Happy
+Rogan Josh,Mediterranean,"Cheese, Herbs, Sauce",523,Dinner,Creamy,Satisfied
+Hummus,Vietnamese,"Herbs, Flour, Vegetables",242,Lunch,Umami,Satisfied
+Clam Chowder,Turkish,"Seafood, Vegetables, Eggs",905,Dinner,Umami,Comforting
+Butter Chicken,Turkish,"Butter, Seafood, Sugar",958,Snack,Sweet,Nostalgic
+Tandoori Chicken,Indian,"Milk, Cheese, Rice",547,Dinner,Sweet,Happy
+Moussaka,Greek,"Rice, Herbs, Seafood",397,Dinner,Sweet,Nostalgic
+Miso Soup,Fusion,"Cheese, Butter, Spices",562,Lunch,Sweet,Nostalgic
+Dal Tadka,Turkish,"Milk, Eggs, Meat",942,Breakfast,Spicy,Relaxed
+Arepas,Korean,"Flour, Sugar, Eggs",765,Snack,Aromatic,Satisfied
+Arepas,Indian,"Cheese, Seafood, Spices",286,Breakfast,Umami,Relaxed
+Tandoori Chicken,Russian,"Meat, Eggs, Herbs",943,Lunch,Savory,Relaxed
+Masala Dosa,Brazilian,"Flour, Eggs, Rice",372,Lunch,Savory,Comforting
+Masala Dosa,Fusion,"Rice, Sugar, Spices",703,Lunch,Sweet,Relaxed
+Dal Tadka,African,"Meat, Sauce, Milk",295,Dinner,Aromatic,Excited
+Baba Ganoush,Thai,"Herbs, Sugar, Sauce",768,Breakfast,Umami,Excited
+Baklava,Fusion,"Vegetables, Spices, Sugar",381,Dinner,Aromatic,Happy
+Chimichanga,Russian,"Spices, Milk, Herbs",387,Dinner,Tangy,Satisfied
+Paneer Butter Masala,Russian,"Eggs, Flour, Rice",814,Dinner,Tangy,Happy
+Churrasco,Turkish,"Spices, Rice, Cheese",675,Snack,Umami,Nostalgic
+Shawarma,Middle Eastern,"Eggs, Cheese, Sugar",493,Dinner,Umami,Happy
+Bibimbap,Korean,"Meat, Sugar, Eggs",887,Lunch,Savory,Excited
+Bobotie,Mediterranean,"Rice, Milk, Sugar",200,Lunch,Umami,Satisfied
+Rogan Josh,Thai,"Rice, Flour, Herbs",268,Snack,Savory,Happy
+Tamales,Thai,"Flour, Cheese, Eggs",663,Breakfast,Creamy,Satisfied
+Paella,Mediterranean,"Sugar, Rice, Eggs",943,Dinner,Savory,Happy
+Hummus,African,"Seafood, Meat, Rice",750,Snack,Savory,Excited
+Tacos,Greek,"Milk, Butter, Sugar",323,Breakfast,Savory,Nostalgic
+Arepas,Korean,"Sauce, Herbs, Milk",817,Snack,Sweet,Relaxed
+Bibimbap,Middle Eastern,"Butter, Herbs, Seafood",901,Lunch,Savory,Happy
+Bobotie,Middle Eastern,"Eggs, Sauce, Butter",229,Dinner,Savory,Relaxed
+Bibimbap,Turkish,"Eggs, Butter, Sugar",665,Lunch,Tangy,Nostalgic
+Empanadas,Russian,"Spices, Rice, Sauce",488,Dinner,Umami,Comforting
+Tacos,Greek,"Spices, Butter, Rice",512,Dinner,Umami,Comforting
+Tamales,African,"Cheese, Sauce, Rice",340,Dinner,Umami,Happy
+Paella,African,"Cheese, Butter, Spices",905,Lunch,Spicy,Satisfied
+Clam Chowder,African,"Spices, Sugar, Milk",843,Breakfast,Spicy,Happy
+Churrasco,Vietnamese,"Cheese, Milk, Rice",916,Lunch,Tangy,Comforting
+Pho,Mediterranean,"Milk, Vegetables, Sugar",905,Snack,Aromatic,Happy
+Pasta Alfredo,Fusion,"Meat, Milk, Cheese",731,Lunch,Aromatic,Happy
+Goulash,Vietnamese,"Butter, Seafood, Vegetables",988,Snack,Aromatic,Nostalgic
+Churrasco,Mediterranean,"Sugar, Spices, Seafood",452,Dinner,Aromatic,Nostalgic
+Jollof Rice,Caribbean,"Sugar, Sauce, Spices",982,Snack,Aromatic,Happy
+Jollof Rice,Vietnamese,"Butter, Cheese, Meat",785,Snack,Sweet,Comforting
+Shawarma,African,"Eggs, Milk, Cheese",887,Dinner,Sweet,Nostalgic
+Jollof Rice,Thai,"Vegetables, Spices, Flour",858,Lunch,Umami,Satisfied
+Masala Dosa,Fusion,"Seafood, Cheese, Rice",219,Dinner,Aromatic,Happy
+Gumbo,Caribbean,"Spices, Rice, Seafood",256,Dinner,Creamy,Relaxed
+Pad Thai,Middle Eastern,"Rice, Meat, Spices",585,Breakfast,Aromatic,Relaxed
+Curry Laksa,Indian,"Milk, Meat, Sauce",864,Snack,Spicy,Excited
+Pasta Alfredo,Korean,"Butter, Herbs, Meat",735,Dinner,Spicy,Happy
+Ceviche,Brazilian,"Rice, Vegetables, Eggs",275,Dinner,Savory,Nostalgic
+Clam Chowder,Vietnamese,"Sauce, Flour, Sugar",898,Breakfast,Tangy,Relaxed
+Ratatouille,Brazilian,"Herbs, Sauce, Vegetables",316,Breakfast,Spicy,Comforting
+Tandoori Chicken,Korean,"Milk, Cheese, Seafood",217,Snack,Umami,Relaxed
+Bibimbap,Russian,"Herbs, Sauce, Spices",654,Dinner,Savory,Relaxed
+Hummus,Vietnamese,"Rice, Milk, Sugar",948,Snack,Sweet,Satisfied
+Moussaka,Thai,"Butter, Sugar, Meat",599,Dinner,Aromatic,Nostalgic
+Masala Dosa,African,"Butter, Seafood, Flour",390,Breakfast,Spicy,Happy
+Clam Chowder,Indian,"Spices, Eggs, Vegetables",217,Breakfast,Savory,Happy
+Empanadas,Thai,"Sauce, Sugar, Milk",726,Snack,Creamy,Relaxed
+Baba Ganoush,Mediterranean,"Rice, Cheese, Spices",886,Breakfast,Umami,Relaxed
+Tandoori Chicken,Korean,"Spices, Flour, Milk",835,Lunch,Umami,Excited
+Curry Laksa,Mediterranean,"Vegetables, Flour, Milk",847,Dinner,Aromatic,Excited
+Samosa,African,"Vegetables, Rice, Flour",487,Dinner,Sweet,Satisfied
+Ratatouille,Indian,"Vegetables, Sugar, Rice",350,Lunch,Savory,Satisfied
+Ceviche,African,"Rice, Sauce, Herbs",748,Breakfast,Umami,Satisfied
+Chimichanga,Korean,"Sauce, Butter, Herbs",392,Dinner,Spicy,Relaxed
+Pho,Caribbean,"Rice, Herbs, Meat",603,Dinner,Savory,Relaxed
+Paella,Vietnamese,"Vegetables, Sugar, Cheese",662,Dinner,Savory,Excited
+Rogan Josh,Fusion,"Spices, Flour, Herbs",909,Dinner,Aromatic,Satisfied
+Churrasco,Indian,"Flour, Cheese, Rice",293,Lunch,Sweet,Excited
+Tacos,Mediterranean,"Meat, Rice, Flour",846,Snack,Creamy,Relaxed
+Bobotie,Russian,"Rice, Sauce, Milk",751,Lunch,Spicy,Relaxed
+Goulash,Fusion,"Milk, Spices, Sugar",932,Dinner,Sweet,Nostalgic
+Masala Dosa,Thai,"Cheese, Sauce, Sugar",354,Dinner,Savory,Nostalgic
+Samosa,African,"Flour, Eggs, Sauce",838,Dinner,Tangy,Nostalgic
+Ratatouille,Vietnamese,"Vegetables, Sauce, Herbs",626,Dinner,Savory,Satisfied
+Poutine,Greek,"Spices, Milk, Eggs",372,Snack,Tangy,Relaxed
+Peking Duck,Korean,"Cheese, Butter, Seafood",265,Dinner,Tangy,Relaxed
+Tamales,Russian,"Meat, Sauce, Herbs",257,Snack,Creamy,Comforting
+Shawarma,Indian,"Eggs, Spices, Herbs",301,Snack,Creamy,Nostalgic
+Tamales,Vietnamese,"Butter, Meat, Sugar",956,Lunch,Tangy,Happy
+Dal Tadka,Indian,"Seafood, Meat, Cheese",735,Dinner,Spicy,Excited
+Gumbo,Caribbean,"Sugar, Cheese, Milk",659,Snack,Sweet,Comforting
+Shawarma,Thai,"Milk, Sugar, Sauce",732,Lunch,Savory,Happy
+Masala Dosa,Fusion,"Vegetables, Seafood, Herbs",930,Breakfast,Umami,Satisfied
+Clam Chowder,Brazilian,"Herbs, Sauce, Eggs",293,Lunch,Aromatic,Relaxed
+Hummus,Turkish,"Herbs, Eggs, Sauce",926,Breakfast,Sweet,Satisfied
+Ratatouille,Turkish,"Rice, Spices, Herbs",312,Breakfast,Umami,Satisfied
+Churrasco,Thai,"Milk, Cheese, Butter",781,Breakfast,Aromatic,Comforting
+Curry Laksa,Turkish,"Sauce, Meat, Herbs",659,Snack,Sweet,Relaxed
+Ceviche,Greek,"Herbs, Milk, Sauce",343,Dinner,Spicy,Happy
+Ratatouille,Fusion,"Milk, Meat, Flour",699,Dinner,Sweet,Happy
+Butter Chicken,Korean,"Meat, Seafood, Herbs",652,Breakfast,Creamy,Satisfied
+Hummus,Korean,"Sauce, Cheese, Flour",303,Snack,Sweet,Comforting
+Jollof Rice,Middle Eastern,"Seafood, Sauce, Spices",914,Snack,Spicy,Excited
+Ratatouille,Vietnamese,"Flour, Rice, Sauce",568,Dinner,Savory,Comforting
+Pasta Alfredo,Fusion,"Flour, Eggs, Herbs",650,Snack,Umami,Satisfied
+Miso Soup,Vietnamese,"Flour, Vegetables, Meat",451,Lunch,Spicy,Comforting
+Tamales,Mediterranean,"Sauce, Rice, Butter",262,Snack,Spicy,Happy
+Masala Dosa,Greek,"Meat, Seafood, Rice",358,Snack,Savory,Satisfied
+Baba Ganoush,Mediterranean,"Butter, Spices, Seafood",839,Lunch,Sweet,Nostalgic
+Biryani,Vietnamese,"Vegetables, Milk, Cheese",279,Breakfast,Sweet,Nostalgic
+Bibimbap,Thai,"Seafood, Milk, Cheese",825,Breakfast,Tangy,Excited
+Chimichanga,Russian,"Sugar, Seafood, Meat",297,Dinner,Sweet,Comforting
+Dal Tadka,Brazilian,"Rice, Flour, Eggs",970,Lunch,Aromatic,Nostalgic
+Ratatouille,Mediterranean,"Spices, Sugar, Herbs",928,Snack,Tangy,Satisfied
+Sushi Roll,Thai,"Eggs, Vegetables, Seafood",755,Lunch,Savory,Satisfied
+Falafel,Greek,"Sugar, Vegetables, Rice",504,Breakfast,Savory,Comforting
+Masala Dosa,Vietnamese,"Rice, Milk, Spices",973,Lunch,Savory,Relaxed
+Kimchi Stew,Turkish,"Butter, Spices, Herbs",881,Lunch,Savory,Relaxed
+Masala Dosa,Brazilian,"Flour, Seafood, Herbs",371,Dinner,Tangy,Satisfied
+Hummus,Middle Eastern,"Eggs, Spices, Sugar",998,Dinner,Aromatic,Satisfied
+Miso Soup,Middle Eastern,"Rice, Vegetables, Butter",697,Breakfast,Aromatic,Nostalgic
+Laksa,Mediterranean,"Meat, Sauce, Herbs",269,Dinner,Spicy,Nostalgic
+Masala Dosa,Middle Eastern,"Butter, Eggs, Sugar",539,Lunch,Umami,Nostalgic
+Biryani,Thai,"Flour, Herbs, Sauce",691,Snack,Spicy,Excited
+Curry Laksa,Turkish,"Sauce, Herbs, Seafood",289,Snack,Savory,Satisfied
+Dim Sum,Korean,"Sauce, Eggs, Herbs",903,Snack,Tangy,Comforting
+Churrasco,Korean,"Cheese, Seafood, Spices",411,Lunch,Sweet,Excited
+Hummus,Turkish,"Seafood, Rice, Vegetables",288,Breakfast,Tangy,Comforting
+Biryani,African,"Vegetables, Flour, Herbs",694,Lunch,Tangy,Relaxed
+Paneer Butter Masala,Caribbean,"Milk, Vegetables, Flour",784,Dinner,Umami,Happy
+Pad Thai,Russian,"Spices, Meat, Vegetables",846,Dinner,Creamy,Happy
+Baba Ganoush,Thai,"Flour, Herbs, Rice",361,Breakfast,Savory,Satisfied
+Paneer Butter Masala,Korean,"Sugar, Spices, Flour",357,Dinner,Spicy,Satisfied
+Curry Laksa,Middle Eastern,"Butter, Meat, Herbs",794,Breakfast,Creamy,Nostalgic
+Laksa,Korean,"Flour, Vegetables, Milk",711,Lunch,Savory,Comforting
+Curry Laksa,Caribbean,"Flour, Eggs, Sugar",687,Dinner,Creamy,Relaxed
+Rogan Josh,Fusion,"Seafood, Flour, Spices",441,Dinner,Creamy,Happy
+Shawarma,Indian,"Sauce, Herbs, Eggs",938,Snack,Spicy,Relaxed
+Masala Dosa,Mediterranean,"Butter, Flour, Sauce",510,Dinner,Spicy,Happy
+Kimchi Stew,Brazilian,"Seafood, Cheese, Herbs",900,Snack,Sweet,Nostalgic
+Pasta Alfredo,Turkish,"Flour, Meat, Sugar",356,Breakfast,Tangy,Excited
+Rogan Josh,Fusion,"Seafood, Spices, Herbs",813,Dinner,Umami,Excited
+Masala Dosa,African,"Rice, Seafood, Spices",770,Lunch,Creamy,Comforting
+Baba Ganoush,Middle Eastern,"Spices, Rice, Butter",390,Dinner,Spicy,Excited
+Tandoori Chicken,Fusion,"Eggs, Milk, Spices",229,Lunch,Savory,Nostalgic
+Goulash,Turkish,"Vegetables, Sauce, Eggs",448,Snack,Tangy,Nostalgic
+Peking Duck,Russian,"Milk, Rice, Vegetables",705,Dinner,Tangy,Relaxed
+Biryani,Brazilian,"Herbs, Flour, Eggs",802,Dinner,Sweet,Comforting
+Goulash,Greek,"Eggs, Seafood, Butter",642,Lunch,Umami,Nostalgic
+Tandoori Chicken,Thai,"Rice, Meat, Sauce",967,Lunch,Umami,Relaxed
+Paneer Butter Masala,Greek,"Butter, Sugar, Flour",950,Breakfast,Creamy,Satisfied
+Poutine,Russian,"Sugar, Meat, Vegetables",566,Snack,Tangy,Happy
+Paneer Butter Masala,Turkish,"Milk, Butter, Meat",881,Dinner,Umami,Comforting
+Masala Dosa,Korean,"Eggs, Rice, Butter",251,Snack,Savory,Happy
+Dal Tadka,Fusion,"Spices, Seafood, Flour",643,Breakfast,Savory,Happy
+Pasta Alfredo,Turkish,"Flour, Meat, Milk",992,Snack,Aromatic,Comforting
+Falafel,Mediterranean,"Eggs, Spices, Sugar",886,Breakfast,Savory,Satisfied
+Baklava,Vietnamese,"Sugar, Eggs, Vegetables",872,Dinner,Tangy,Excited
+Baba Ganoush,Greek,"Milk, Sugar, Seafood",990,Lunch,Aromatic,Excited
+Peking Duck,Greek,"Rice, Spices, Herbs",390,Lunch,Savory,Happy
+Butter Chicken,Vietnamese,"Herbs, Sugar, Butter",420,Snack,Savory,Satisfied
+Masala Dosa,Brazilian,"Flour, Sauce, Sugar",229,Breakfast,Creamy,Satisfied
+Ratatouille,Fusion,"Sugar, Cheese, Eggs",478,Breakfast,Aromatic,Excited
+Clam Chowder,Mediterranean,"Cheese, Spices, Herbs",810,Snack,Savory,Excited
+Paella,Vietnamese,"Sauce, Vegetables, Butter",412,Dinner,Creamy,Happy
+Clam Chowder,Fusion,"Eggs, Vegetables, Sugar",769,Snack,Creamy,Nostalgic
+Chimichanga,Russian,"Seafood, Eggs, Rice",385,Breakfast,Tangy,Relaxed
+Dal Tadka,Brazilian,"Butter, Rice, Spices",529,Lunch,Tangy,Comforting
+Bobotie,Korean,"Milk, Meat, Sauce",332,Snack,Sweet,Satisfied
+Poutine,Mediterranean,"Butter, Vegetables, Milk",960,Lunch,Spicy,Relaxed
+Bibimbap,Middle Eastern,"Sauce, Sugar, Spices",387,Lunch,Sweet,Happy
+Butter Chicken,Vietnamese,"Sauce, Cheese, Butter",307,Breakfast,Savory,Comforting
+Tandoori Chicken,Vietnamese,"Butter, Sugar, Sauce",649,Breakfast,Creamy,Excited
+Pho,Thai,"Cheese, Seafood, Butter",363,Lunch,Savory,Nostalgic
+Bibimbap,Turkish,"Sauce, Butter, Vegetables",794,Snack,Creamy,Comforting
+Moussaka,Mediterranean,"Meat, Rice, Cheese",730,Lunch,Creamy,Satisfied
+Laksa,Caribbean,"Sauce, Cheese, Seafood",487,Lunch,Aromatic,Comforting
+Ceviche,Korean,"Eggs, Sauce, Vegetables",460,Breakfast,Sweet,Nostalgic
+Dim Sum,African,"Herbs, Vegetables, Seafood",795,Snack,Creamy,Nostalgic
+Peking Duck,Brazilian,"Cheese, Seafood, Butter",302,Dinner,Creamy,Nostalgic
+Bibimbap,Indian,"Flour, Vegetables, Rice",955,Breakfast,Sweet,Excited
+Moussaka,Brazilian,"Seafood, Eggs, Sugar",774,Snack,Savory,Happy
+Tacos,Thai,"Sugar, Sauce, Eggs",762,Snack,Aromatic,Relaxed
+Moussaka,Russian,"Eggs, Herbs, Cheese",298,Dinner,Umami,Excited
+Goulash,Mediterranean,"Sauce, Flour, Herbs",616,Snack,Umami,Happy
+Poutine,Turkish,"Spices, Rice, Eggs",454,Snack,Tangy,Satisfied
+Tacos,Turkish,"Butter, Cheese, Meat",602,Lunch,Sweet,Relaxed
+Peking Duck,Indian,"Herbs, Eggs, Rice",577,Dinner,Savory,Happy
+Pho,Korean,"Sugar, Rice, Eggs",226,Lunch,Tangy,Happy
+Kimchi Stew,Middle Eastern,"Seafood, Cheese, Rice",996,Breakfast,Spicy,Satisfied
+Sushi Roll,Thai,"Eggs, Herbs, Milk",480,Snack,Sweet,Excited
+Ceviche,Indian,"Seafood, Sauce, Meat",209,Dinner,Sweet,Satisfied
+Chimichanga,Turkish,"Seafood, Butter, Sauce",431,Snack,Creamy,Comforting
+Hummus,Turkish,"Butter, Vegetables, Cheese",470,Breakfast,Creamy,Satisfied
+Gumbo,Turkish,"Herbs, Sugar, Vegetables",805,Lunch,Creamy,Happy
+Paella,Thai,"Vegetables, Cheese, Spices",533,Dinner,Sweet,Comforting
+Miso Soup,Korean,"Meat, Flour, Spices",293,Dinner,Tangy,Nostalgic
+Moussaka,Middle Eastern,"Rice, Flour, Vegetables",834,Snack,Umami,Comforting
+Dal Tadka,Caribbean,"Butter, Cheese, Milk",975,Dinner,Tangy,Comforting
+Laksa,Middle Eastern,"Herbs, Cheese, Eggs",834,Snack,Creamy,Excited
+Tamales,Middle Eastern,"Milk, Spices, Sugar",947,Lunch,Tangy,Comforting
+Ratatouille,Russian,"Spices, Rice, Flour",905,Dinner,Spicy,Happy
+Peking Duck,Thai,"Rice, Milk, Eggs",396,Breakfast,Creamy,Comforting
+Moussaka,Russian,"Sauce, Butter, Herbs",352,Breakfast,Creamy,Nostalgic
+Pad Thai,African,"Sauce, Milk, Cheese",703,Lunch,Spicy,Excited
+Bibimbap,Fusion,"Sauce, Cheese, Butter",377,Lunch,Spicy,Satisfied
+Butter Chicken,African,"Seafood, Spices, Herbs",412,Dinner,Spicy,Relaxed
+Curry Laksa,Russian,"Spices, Eggs, Sauce",703,Breakfast,Umami,Relaxed
+Curry Laksa,Turkish,"Meat, Herbs, Vegetables",876,Breakfast,Aromatic,Excited
+Poutine,Russian,"Seafood, Sauce, Eggs",998,Breakfast,Aromatic,Comforting
+Butter Chicken,Russian,"Milk, Sugar, Sauce",331,Breakfast,Tangy,Happy
+Peking Duck,Indian,"Flour, Spices, Butter",675,Dinner,Spicy,Excited
+Pad Thai,Mediterranean,"Milk, Spices, Seafood",936,Dinner,Aromatic,Relaxed
+Butter Chicken,Vietnamese,"Sugar, Spices, Seafood",320,Lunch,Tangy,Happy
+Samosa,Mediterranean,"Milk, Herbs, Sauce",276,Snack,Savory,Comforting
+Bibimbap,Brazilian,"Rice, Flour, Milk",405,Dinner,Spicy,Satisfied
+Moussaka,Vietnamese,"Spices, Flour, Vegetables",473,Dinner,Spicy,Excited
+Kimchi Stew,Korean,"Sauce, Cheese, Sugar",606,Lunch,Creamy,Comforting
+Tandoori Chicken,Brazilian,"Butter, Cheese, Meat",467,Snack,Tangy,Comforting
+Kimchi Stew,Thai,"Flour, Seafood, Butter",592,Dinner,Tangy,Satisfied
+Dal Tadka,Fusion,"Butter, Milk, Vegetables",896,Snack,Aromatic,Excited
+Ceviche,Greek,"Cheese, Herbs, Meat",652,Lunch,Tangy,Excited
+Paella,Korean,"Eggs, Flour, Butter",620,Dinner,Savory,Excited
+Goulash,Middle Eastern,"Cheese, Meat, Seafood",221,Snack,Umami,Happy
+Pho,Russian,"Flour, Herbs, Cheese",524,Breakfast,Sweet,Satisfied
+Samosa,African,"Meat, Cheese, Spices",941,Snack,Creamy,Relaxed
+Miso Soup,Mediterranean,"Spices, Eggs, Flour",693,Dinner,Spicy,Satisfied
+Baklava,Indian,"Flour, Meat, Eggs",838,Breakfast,Tangy,Comforting
+Pho,Middle Eastern,"Seafood, Flour, Rice",621,Lunch,Sweet,Happy
+Tamales,Brazilian,"Milk, Cheese, Sauce",713,Breakfast,Tangy,Relaxed
+Goulash,Indian,"Vegetables, Sauce, Rice",264,Lunch,Aromatic,Satisfied
+Butter Chicken,Brazilian,"Cheese, Flour, Spices",335,Breakfast,Savory,Excited
+Bobotie,African,"Milk, Flour, Seafood",977,Lunch,Aromatic,Nostalgic
+Ratatouille,Turkish,"Sauce, Flour, Vegetables",486,Snack,Savory,Happy
+Paneer Butter Masala,Mediterranean,"Flour, Meat, Seafood",231,Dinner,Umami,Nostalgic
+Empanadas,African,"Vegetables, Butter, Flour",807,Lunch,Aromatic,Nostalgic
+Kebab,Korean,"Milk, Eggs, Sauce",967,Snack,Spicy,Happy
+Biryani,Thai,"Meat, Milk, Sauce",848,Dinner,Sweet,Excited
+Tandoori Chicken,Indian,"Meat, Eggs, Sauce",388,Breakfast,Tangy,Nostalgic
+Ratatouille,Brazilian,"Seafood, Cheese, Flour",969,Lunch,Tangy,Comforting
+Churrasco,Fusion,"Cheese, Sauce, Meat",682,Breakfast,Spicy,Comforting
+Paella,Korean,"Herbs, Eggs, Spices",586,Snack,Sweet,Satisfied
+Baklava,Thai,"Eggs, Sauce, Herbs",568,Dinner,Sweet,Happy
+Pho,Fusion,"Spices, Milk, Butter",822,Snack,Umami,Nostalgic
+Clam Chowder,Mediterranean,"Butter, Herbs, Rice",258,Dinner,Savory,Nostalgic
+Pho,Middle Eastern,"Vegetables, Milk, Rice",555,Breakfast,Umami,Comforting
+Moussaka,Korean,"Spices, Cheese, Eggs",909,Lunch,Aromatic,Nostalgic
+Bobotie,Mediterranean,"Vegetables, Sauce, Rice",756,Lunch,Sweet,Relaxed
+Pad Thai,Fusion,"Herbs, Sauce, Rice",835,Snack,Savory,Relaxed
+Tandoori Chicken,Greek,"Flour, Butter, Herbs",478,Lunch,Aromatic,Satisfied
+Empanadas,Russian,"Meat, Butter, Herbs",912,Lunch,Umami,Nostalgic
+Pad Thai,Fusion,"Spices, Meat, Eggs",740,Snack,Spicy,Comforting
+Shawarma,Korean,"Meat, Cheese, Butter",352,Dinner,Aromatic,Nostalgic
+Butter Chicken,Brazilian,"Spices, Butter, Flour",622,Dinner,Tangy,Happy
+Laksa,Turkish,"Sugar, Rice, Milk",866,Breakfast,Sweet,Relaxed
+Peking Duck,Indian,"Sugar, Vegetables, Milk",378,Breakfast,Aromatic,Satisfied
+Samosa,African,"Butter, Cheese, Flour",277,Lunch,Spicy,Relaxed
+Clam Chowder,Brazilian,"Butter, Milk, Flour",376,Dinner,Creamy,Satisfied
+Falafel,Russian,"Seafood, Herbs, Flour",632,Breakfast,Spicy,Comforting
+Kimchi Stew,Mediterranean,"Milk, Cheese, Spices",357,Breakfast,Spicy,Nostalgic
+Jollof Rice,Korean,"Herbs, Seafood, Meat",750,Lunch,Creamy,Comforting
+Curry Laksa,Indian,"Milk, Herbs, Rice",270,Breakfast,Sweet,Happy
+Baklava,Fusion,"Butter, Meat, Sugar",929,Dinner,Spicy,Happy
+Laksa,Turkish,"Eggs, Milk, Rice",632,Breakfast,Aromatic,Nostalgic
+Pho,Fusion,"Meat, Butter, Flour",251,Lunch,Savory,Happy
+Biryani,African,"Cheese, Seafood, Butter",338,Breakfast,Savory,Happy
+Hummus,Greek,"Milk, Eggs, Sugar",995,Lunch,Sweet,Happy
+Jollof Rice,Russian,"Meat, Eggs, Rice",589,Breakfast,Spicy,Satisfied
+Arepas,Indian,"Herbs, Spices, Cheese",553,Dinner,Savory,Satisfied
+Ratatouille,Indian,"Sauce, Vegetables, Flour",437,Dinner,Aromatic,Comforting
+Rogan Josh,Mediterranean,"Sugar, Vegetables, Rice",841,Lunch,Tangy,Nostalgic
+Kebab,Caribbean,"Meat, Milk, Vegetables",683,Snack,Creamy,Excited
+Kimchi Stew,Thai,"Milk, Sugar, Cheese",257,Snack,Umami,Relaxed
+Shawarma,Indian,"Seafood, Herbs, Sugar",554,Snack,Sweet,Comforting
+Hummus,Vietnamese,"Meat, Cheese, Eggs",451,Snack,Tangy,Relaxed
+Dim Sum,Mediterranean,"Rice, Herbs, Spices",608,Lunch,Savory,Satisfied
+Kimchi Stew,Middle Eastern,"Rice, Milk, Flour",867,Lunch,Aromatic,Satisfied
+Baklava,Vietnamese,"Seafood, Vegetables, Sugar",825,Lunch,Creamy,Relaxed
+Curry Laksa,Russian,"Rice, Eggs, Sugar",988,Snack,Savory,Nostalgic
+Peking Duck,Middle Eastern,"Sauce, Butter, Milk",687,Snack,Umami,Satisfied
+Miso Soup,Indian,"Sugar, Sauce, Flour",668,Lunch,Tangy,Nostalgic
+Tandoori Chicken,Greek,"Cheese, Meat, Sauce",974,Dinner,Spicy,Excited
+Peking Duck,Indian,"Flour, Sauce, Eggs",429,Dinner,Aromatic,Relaxed
+Clam Chowder,Greek,"Seafood, Milk, Herbs",706,Lunch,Creamy,Satisfied
+Goulash,Fusion,"Meat, Spices, Rice",628,Breakfast,Sweet,Relaxed
+Samosa,Middle Eastern,"Sauce, Butter, Milk",556,Lunch,Creamy,Relaxed
+Dim Sum,Greek,"Meat, Sugar, Cheese",443,Lunch,Tangy,Happy
+Fried Rice,Greek,"Cheese, Eggs, Spices",260,Lunch,Creamy,Happy
+Ceviche,Vietnamese,"Spices, Seafood, Vegetables",540,Lunch,Creamy,Relaxed
+Samosa,Middle Eastern,"Milk, Cheese, Vegetables",892,Snack,Savory,Happy
+Butter Chicken,African,"Meat, Eggs, Herbs",321,Lunch,Spicy,Nostalgic
+Rogan Josh,Korean,"Rice, Meat, Sugar",295,Dinner,Sweet,Nostalgic
+Curry Laksa,Middle Eastern,"Flour, Milk, Vegetables",264,Dinner,Savory,Satisfied
+Sushi Roll,Korean,"Sugar, Seafood, Eggs",512,Dinner,Sweet,Comforting
+Poutine,Fusion,"Flour, Sauce, Vegetables",392,Snack,Umami,Satisfied
+Fried Rice,Caribbean,"Sugar, Herbs, Flour",454,Dinner,Sweet,Relaxed
+Chimichanga,Korean,"Flour, Milk, Meat",591,Dinner,Spicy,Nostalgic
+Fried Rice,Vietnamese,"Eggs, Cheese, Herbs",766,Breakfast,Savory,Satisfied
+Rogan Josh,Russian,"Rice, Sugar, Spices",796,Lunch,Spicy,Happy
+Biryani,Indian,"Spices, Butter, Rice",215,Snack,Creamy,Comforting
+Jollof Rice,Mediterranean,"Sugar, Vegetables, Eggs",816,Dinner,Savory,Happy
+Rogan Josh,Vietnamese,"Spices, Butter, Seafood",275,Snack,Creamy,Excited
+Kimchi Stew,Middle Eastern,"Sauce, Flour, Cheese",905,Snack,Umami,Satisfied
+Baba Ganoush,Thai,"Sugar, Cheese, Herbs",203,Breakfast,Creamy,Happy
+Masala Dosa,Thai,"Butter, Cheese, Sugar",600,Dinner,Sweet,Comforting
+Pasta Alfredo,Middle Eastern,"Butter, Herbs, Seafood",416,Dinner,Spicy,Excited
+Pho,Fusion,"Meat, Herbs, Spices",708,Lunch,Tangy,Satisfied
+Rogan Josh,Fusion,"Butter, Spices, Eggs",824,Breakfast,Sweet,Comforting
+Paneer Butter Masala,Korean,"Butter, Sugar, Milk",998,Dinner,Tangy,Excited
+Ceviche,Russian,"Sugar, Seafood, Vegetables",692,Dinner,Sweet,Nostalgic
+Biryani,Middle Eastern,"Seafood, Cheese, Spices",888,Snack,Umami,Nostalgic
+Biryani,Greek,"Vegetables, Herbs, Milk",466,Dinner,Sweet,Happy
+Empanadas,Middle Eastern,"Vegetables, Herbs, Eggs",624,Dinner,Savory,Relaxed
+Ratatouille,Middle Eastern,"Spices, Flour, Milk",764,Lunch,Savory,Excited
+Rogan Josh,Turkish,"Spices, Milk, Vegetables",557,Breakfast,Spicy,Excited
+Baklava,Fusion,"Meat, Sauce, Flour",269,Dinner,Creamy,Relaxed
+Empanadas,Mediterranean,"Eggs, Rice, Sauce",978,Snack,Sweet,Happy
+Dal Tadka,Greek,"Herbs, Rice, Vegetables",968,Lunch,Creamy,Comforting
+Tacos,Fusion,"Milk, Spices, Meat",791,Dinner,Tangy,Relaxed
+Ceviche,African,"Vegetables, Flour, Spices",572,Lunch,Umami,Excited
+Biryani,Middle Eastern,"Butter, Milk, Cheese",612,Snack,Aromatic,Comforting
+Empanadas,Middle Eastern,"Eggs, Butter, Sugar",263,Breakfast,Aromatic,Nostalgic
+Pho,Caribbean,"Vegetables, Spices, Sugar",702,Lunch,Aromatic,Nostalgic
+Chimichanga,Brazilian,"Vegetables, Milk, Meat",773,Dinner,Umami,Nostalgic
+Dim Sum,Greek,"Seafood, Sugar, Rice",269,Breakfast,Tangy,Comforting
+Dal Tadka,Mediterranean,"Vegetables, Herbs, Flour",769,Breakfast,Savory,Comforting
